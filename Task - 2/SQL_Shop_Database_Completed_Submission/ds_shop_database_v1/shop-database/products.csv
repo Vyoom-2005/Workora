@@ -1,0 +1,61 @@
+product_id,product_name,category,list_price
+P001,Steel lunch box,Kitchen,549
+P002,Ceramic mug set,Kitchen,699
+P003,Non-stick frying pan,Kitchen,1199
+P004,Spice box,Kitchen,449
+P005,Glass storage jars,Kitchen,799
+P006,Chopping board,Kitchen,349
+P007,Pressure cooker 3 litre,Kitchen,1899
+P008,Tea strainer,Kitchen,99
+P009,Water bottle 1 litre,Kitchen,399
+P010,Knife set,Kitchen,999
+P011,Cotton bedsheet set,Home,1299
+P012,Cushion covers (pair),Home,499
+P013,Wall clock,Home,899
+P014,Table lamp,Home,1099
+P015,Door mat,Home,299
+P016,Curtain pair,Home,1499
+P017,Photo frame set,Home,649
+P018,Laundry basket,Home,599
+P019,Bath towel set,Home,899
+P020,Indoor plant pot,Home,349
+P021,Notebook pack,Stationery,249
+P022,Gel pen set,Stationery,149
+P023,Desk organiser,Stationery,399
+P024,Sticky notes,Stationery,99
+P025,A4 paper ream,Stationery,329
+P026,Geometry box,Stationery,199
+P027,Planner,Stationery,449
+P028,Highlighter set,Stationery,179
+P029,School backpack,Stationery,1299
+P030,Calculator,Stationery,699
+P031,Hair dryer,Personal care,1499
+P032,Beard trimmer,Personal care,1299
+P033,Bamboo toothbrush pack,Personal care,199
+P034,Cotton face towels,Personal care,249
+P035,Travel pouch,Personal care,349
+P036,Comb set,Personal care,129
+P037,Steel tongue cleaner,Personal care,79
+P038,Hand mirror,Personal care,299
+P039,Nail care kit,Personal care,399
+P040,Hot water bag,Personal care,349
+P041,USB-C charger,Electronics,899
+P042,Power bank,Electronics,1499
+P043,Wired earphones,Electronics,499
+P044,Bluetooth speaker,Electronics,1999
+P045,Phone stand,Electronics,299
+P046,HDMI cable,Electronics,349
+P047,Extension board,Electronics,699
+P048,Wireless mouse,Electronics,649
+P049,LED bulb pack,Electronics,449
+P050,Laptop sleeve,Electronics,799
+P051,Yoga mat,Fitness,799
+P052,Skipping rope,Fitness,249
+P053,Dumbbell pair 2 kg,Fitness,999
+P054,Resistance bands,Fitness,599
+P055,Shaker bottle,Fitness,299
+P056,Gym bag,Fitness,1099
+P057,Foam roller,Fitness,899
+P058,Sports socks pack,Fitness,349
+P059,Water bottle 750 ml,Fitness,449
+P060,Fitness band,Fitness,2499
