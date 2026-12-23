@@ -1,0 +1,4805 @@
+learner_id,course_id,course_title,category,rating
+L001,CR16,Personal Finance,Business,5
+L001,CR18,Digital Marketing,Business,3
+L001,CR21,Spoken English,Languages,3
+L001,CR22,Beginner German,Languages,3
+L001,CR26,Public Speaking,Communication,3
+L001,CR27,Interview Skills,Communication,4
+L001,CR28,Storytelling,Communication,4
+L001,CR29,Negotiation Basics,Communication,3
+L001,CR30,Writing Emails That Work,Communication,4
+L002,CR01,Spreadsheet Basics,Data,2
+L002,CR02,SQL for Beginners,Data,3
+L002,CR06,Intro to Programming,Coding,3
+L002,CR08,JavaScript Essentials,Coding,5
+L002,CR11,Design Basics,Design,4
+L002,CR12,Figma for Beginners,Design,4
+L002,CR13,Typography,Design,5
+L002,CR14,Photo Editing,Design,4
+L002,CR17,Business Writing,Business,3
+L002,CR23,Beginner Japanese,Languages,2
+L002,CR26,Public Speaking,Communication,1
+L002,CR28,Storytelling,Communication,3
+L002,CR32,Healthy Cooking,Wellbeing,3
+L002,CR35,Running for Beginners,Wellbeing,2
+L002,CR36,Guitar for Beginners,Creative,3
+L002,CR39,Photography Basics,Creative,2
+L003,CR01,Spreadsheet Basics,Data,4
+L003,CR02,SQL for Beginners,Data,5
+L003,CR03,Statistics Made Simple,Data,4
+L003,CR04,Data Visualisation,Data,3
+L003,CR05,Python for Data,Data,5
+L003,CR06,Intro to Programming,Coding,3
+L003,CR07,Web Pages with HTML and CSS,Coding,4
+L003,CR08,JavaScript Essentials,Coding,3
+L003,CR09,Git and GitHub,Coding,4
+L003,CR10,Build a Mobile App,Coding,3
+L003,CR12,Figma for Beginners,Design,3
+L003,CR13,Typography,Design,3
+L003,CR14,Photo Editing,Design,3
+L003,CR16,Personal Finance,Business,2
+L003,CR19,Starting a Small Business,Business,3
+L003,CR21,Spoken English,Languages,2
+L003,CR35,Running for Beginners,Wellbeing,1
+L003,CR40,Creative Writing,Creative,1
+L004,CR05,Python for Data,Data,4
+L004,CR11,Design Basics,Design,4
+L004,CR16,Personal Finance,Business,4
+L004,CR17,Business Writing,Business,4
+L004,CR18,Digital Marketing,Business,3
+L004,CR20,Excel for Business,Business,3
+L004,CR21,Spoken English,Languages,3
+L004,CR22,Beginner German,Languages,2
+L004,CR26,Public Speaking,Communication,4
+L004,CR27,Interview Skills,Communication,5
+L004,CR28,Storytelling,Communication,4
+L004,CR29,Negotiation Basics,Communication,4
+L004,CR30,Writing Emails That Work,Communication,4
+L004,CR37,Music Theory,Creative,3
+L005,CR01,Spreadsheet Basics,Data,2
+L005,CR09,Git and GitHub,Coding,3
+L005,CR11,Design Basics,Design,4
+L005,CR12,Figma for Beginners,Design,5
+L005,CR13,Typography,Design,5
+L005,CR14,Photo Editing,Design,3
+L005,CR15,Drawing for Beginners,Design,3
+L005,CR16,Personal Finance,Business,4
+L005,CR17,Business Writing,Business,3
+L005,CR21,Spoken English,Languages,3
+L005,CR30,Writing Emails That Work,Communication,3
+L005,CR35,Running for Beginners,Wellbeing,5
+L005,CR36,Guitar for Beginners,Creative,5
+L005,CR37,Music Theory,Creative,4
+L005,CR38,Video Editing,Creative,5
+L005,CR39,Photography Basics,Creative,5
+L006,CR01,Spreadsheet Basics,Data,5
+L006,CR02,SQL for Beginners,Data,5
+L006,CR03,Statistics Made Simple,Data,5
+L006,CR05,Python for Data,Data,4
+L006,CR06,Intro to Programming,Coding,5
+L006,CR07,Web Pages with HTML and CSS,Coding,5
+L006,CR10,Build a Mobile App,Coding,5
+L006,CR12,Figma for Beginners,Design,3
+L006,CR14,Photo Editing,Design,3
+L006,CR23,Beginner Japanese,Languages,5
+L006,CR24,Beginner French,Languages,3
+L006,CR25,Hindi Grammar Refresher,Languages,2
+L006,CR29,Negotiation Basics,Communication,3
+L006,CR34,Mindful Study Habits,Wellbeing,4
+L006,CR35,Running for Beginners,Wellbeing,3
+L006,CR39,Photography Basics,Creative,3
+L006,CR40,Creative Writing,Creative,2
+L007,CR01,Spreadsheet Basics,Data,1
+L007,CR10,Build a Mobile App,Coding,3
+L007,CR16,Personal Finance,Business,5
+L007,CR19,Starting a Small Business,Business,5
+L007,CR20,Excel for Business,Business,4
+L007,CR21,Spoken English,Languages,2
+L007,CR26,Public Speaking,Communication,2
+L007,CR27,Interview Skills,Communication,4
+L007,CR28,Storytelling,Communication,3
+L007,CR29,Negotiation Basics,Communication,3
+L007,CR30,Writing Emails That Work,Communication,4
+L007,CR35,Running for Beginners,Wellbeing,3
+L007,CR36,Guitar for Beginners,Creative,3
+L008,CR01,Spreadsheet Basics,Data,4
+L008,CR03,Statistics Made Simple,Data,2
+L008,CR10,Build a Mobile App,Coding,3
+L008,CR13,Typography,Design,3
+L008,CR15,Drawing for Beginners,Design,4
+L008,CR16,Personal Finance,Business,3
+L008,CR18,Digital Marketing,Business,2
+L008,CR22,Beginner German,Languages,3
+L008,CR26,Public Speaking,Communication,4
+L008,CR27,Interview Skills,Communication,5
+L008,CR28,Storytelling,Communication,5
+L008,CR29,Negotiation Basics,Communication,5
+L008,CR30,Writing Emails That Work,Communication,5
+L008,CR32,Healthy Cooking,Wellbeing,5
+L008,CR33,Sleep Better,Wellbeing,4
+L008,CR34,Mindful Study Habits,Wellbeing,4
+L008,CR35,Running for Beginners,Wellbeing,3
+L009,CR01,Spreadsheet Basics,Data,4
+L009,CR11,Design Basics,Design,3
+L009,CR16,Personal Finance,Business,5
+L009,CR17,Business Writing,Business,4
+L009,CR18,Digital Marketing,Business,3
+L009,CR20,Excel for Business,Business,5
+L009,CR23,Beginner Japanese,Languages,4
+L009,CR26,Public Speaking,Communication,3
+L009,CR28,Storytelling,Communication,3
+L009,CR32,Healthy Cooking,Wellbeing,4
+L009,CR36,Guitar for Beginners,Creative,5
+L009,CR37,Music Theory,Creative,4
+L009,CR38,Video Editing,Creative,5
+L009,CR39,Photography Basics,Creative,5
+L009,CR40,Creative Writing,Creative,3
+L010,CR01,Spreadsheet Basics,Data,2
+L010,CR06,Intro to Programming,Coding,2
+L010,CR08,JavaScript Essentials,Coding,3
+L010,CR11,Design Basics,Design,2
+L010,CR13,Typography,Design,3
+L010,CR16,Personal Finance,Business,5
+L010,CR17,Business Writing,Business,5
+L010,CR19,Starting a Small Business,Business,4
+L010,CR22,Beginner German,Languages,2
+L010,CR26,Public Speaking,Communication,4
+L010,CR27,Interview Skills,Communication,4
+L010,CR28,Storytelling,Communication,3
+L010,CR29,Negotiation Basics,Communication,3
+L010,CR30,Writing Emails That Work,Communication,4
+L010,CR37,Music Theory,Creative,1
+L010,CR39,Photography Basics,Creative,2
+L011,CR07,Web Pages with HTML and CSS,Coding,3
+L011,CR12,Figma for Beginners,Design,3
+L011,CR27,Interview Skills,Communication,5
+L011,CR28,Storytelling,Communication,3
+L011,CR29,Negotiation Basics,Communication,3
+L011,CR30,Writing Emails That Work,Communication,5
+L011,CR36,Guitar for Beginners,Creative,4
+L012,CR03,Statistics Made Simple,Data,2
+L012,CR09,Git and GitHub,Coding,1
+L012,CR12,Figma for Beginners,Design,4
+L012,CR22,Beginner German,Languages,2
+L012,CR36,Guitar for Beginners,Creative,3
+L012,CR38,Video Editing,Creative,5
+L012,CR40,Creative Writing,Creative,3
+L013,CR01,Spreadsheet Basics,Data,4
+L013,CR02,SQL for Beginners,Data,3
+L013,CR03,Statistics Made Simple,Data,4
+L013,CR04,Data Visualisation,Data,4
+L013,CR05,Python for Data,Data,4
+L013,CR06,Intro to Programming,Coding,3
+L013,CR07,Web Pages with HTML and CSS,Coding,3
+L013,CR08,JavaScript Essentials,Coding,4
+L013,CR09,Git and GitHub,Coding,3
+L013,CR11,Design Basics,Design,3
+L013,CR13,Typography,Design,2
+L013,CR21,Spoken English,Languages,3
+L013,CR22,Beginner German,Languages,3
+L013,CR30,Writing Emails That Work,Communication,2
+L014,CR16,Personal Finance,Business,4
+L014,CR18,Digital Marketing,Business,4
+L014,CR19,Starting a Small Business,Business,4
+L014,CR29,Negotiation Basics,Communication,4
+L014,CR30,Writing Emails That Work,Communication,5
+L014,CR32,Healthy Cooking,Wellbeing,3
+L014,CR40,Creative Writing,Creative,2
+L015,CR01,Spreadsheet Basics,Data,4
+L015,CR03,Statistics Made Simple,Data,3
+L015,CR11,Design Basics,Design,5
+L015,CR12,Figma for Beginners,Design,5
+L015,CR14,Photo Editing,Design,4
+L015,CR15,Drawing for Beginners,Design,5
+L015,CR16,Personal Finance,Business,4
+L015,CR21,Spoken English,Languages,3
+L015,CR26,Public Speaking,Communication,3
+L015,CR27,Interview Skills,Communication,4
+L015,CR28,Storytelling,Communication,3
+L015,CR34,Mindful Study Habits,Wellbeing,4
+L015,CR36,Guitar for Beginners,Creative,4
+L015,CR37,Music Theory,Creative,4
+L015,CR38,Video Editing,Creative,5
+L015,CR40,Creative Writing,Creative,4
+L016,CR14,Photo Editing,Design,3
+L016,CR21,Spoken English,Languages,4
+L016,CR22,Beginner German,Languages,5
+L016,CR23,Beginner Japanese,Languages,4
+L016,CR24,Beginner French,Languages,5
+L016,CR30,Writing Emails That Work,Communication,4
+L016,CR34,Mindful Study Habits,Wellbeing,4
+L016,CR36,Guitar for Beginners,Creative,3
+L017,CR01,Spreadsheet Basics,Data,3
+L017,CR02,SQL for Beginners,Data,3
+L017,CR06,Intro to Programming,Coding,4
+L017,CR08,JavaScript Essentials,Coding,5
+L017,CR10,Build a Mobile App,Coding,5
+L017,CR18,Digital Marketing,Business,2
+L017,CR26,Public Speaking,Communication,2
+L017,CR28,Storytelling,Communication,2
+L017,CR40,Creative Writing,Creative,2
+L018,CR05,Python for Data,Data,3
+L018,CR06,Intro to Programming,Coding,3
+L018,CR08,JavaScript Essentials,Coding,4
+L018,CR09,Git and GitHub,Coding,4
+L018,CR10,Build a Mobile App,Coding,5
+L018,CR12,Figma for Beginners,Design,3
+L018,CR13,Typography,Design,3
+L018,CR14,Photo Editing,Design,3
+L018,CR15,Drawing for Beginners,Design,3
+L018,CR16,Personal Finance,Business,3
+L018,CR36,Guitar for Beginners,Creative,3
+L019,CR06,Intro to Programming,Coding,2
+L019,CR18,Digital Marketing,Business,2
+L019,CR21,Spoken English,Languages,3
+L019,CR22,Beginner German,Languages,4
+L019,CR26,Public Speaking,Communication,3
+L019,CR27,Interview Skills,Communication,5
+L019,CR28,Storytelling,Communication,4
+L019,CR29,Negotiation Basics,Communication,4
+L019,CR37,Music Theory,Creative,4
+L019,CR40,Creative Writing,Creative,3
+L020,CR06,Intro to Programming,Coding,2
+L020,CR17,Business Writing,Business,4
+L020,CR18,Digital Marketing,Business,3
+L020,CR19,Starting a Small Business,Business,4
+L020,CR20,Excel for Business,Business,3
+L020,CR21,Spoken English,Languages,4
+L020,CR22,Beginner German,Languages,4
+L020,CR35,Running for Beginners,Wellbeing,3
+L020,CR37,Music Theory,Creative,2
+L021,CR02,SQL for Beginners,Data,3
+L021,CR08,JavaScript Essentials,Coding,3
+L021,CR11,Design Basics,Design,3
+L021,CR12,Figma for Beginners,Design,2
+L021,CR13,Typography,Design,3
+L021,CR16,Personal Finance,Business,4
+L021,CR17,Business Writing,Business,5
+L021,CR18,Digital Marketing,Business,4
+L021,CR19,Starting a Small Business,Business,4
+L021,CR21,Spoken English,Languages,3
+L021,CR23,Beginner Japanese,Languages,3
+L021,CR27,Interview Skills,Communication,2
+L021,CR28,Storytelling,Communication,2
+L021,CR30,Writing Emails That Work,Communication,3
+L021,CR33,Sleep Better,Wellbeing,2
+L021,CR36,Guitar for Beginners,Creative,2
+L022,CR13,Typography,Design,4
+L022,CR30,Writing Emails That Work,Communication,3
+L022,CR37,Music Theory,Creative,3
+L022,CR38,Video Editing,Creative,5
+L022,CR39,Photography Basics,Creative,4
+L022,CR40,Creative Writing,Creative,4
+L023,CR03,Statistics Made Simple,Data,2
+L023,CR11,Design Basics,Design,3
+L023,CR17,Business Writing,Business,4
+L023,CR19,Starting a Small Business,Business,5
+L023,CR20,Excel for Business,Business,4
+L023,CR26,Public Speaking,Communication,4
+L023,CR28,Storytelling,Communication,3
+L023,CR29,Negotiation Basics,Communication,3
+L023,CR30,Writing Emails That Work,Communication,4
+L024,CR04,Data Visualisation,Data,3
+L024,CR16,Personal Finance,Business,5
+L024,CR17,Business Writing,Business,5
+L024,CR19,Starting a Small Business,Business,5
+L024,CR20,Excel for Business,Business,4
+L024,CR26,Public Speaking,Communication,3
+L024,CR27,Interview Skills,Communication,4
+L024,CR29,Negotiation Basics,Communication,4
+L024,CR30,Writing Emails That Work,Communication,5
+L024,CR39,Photography Basics,Creative,4
+L025,CR08,JavaScript Essentials,Coding,4
+L025,CR11,Design Basics,Design,5
+L025,CR12,Figma for Beginners,Design,4
+L025,CR13,Typography,Design,4
+L025,CR14,Photo Editing,Design,4
+L025,CR30,Writing Emails That Work,Communication,3
+L025,CR36,Guitar for Beginners,Creative,4
+L025,CR37,Music Theory,Creative,5
+L025,CR38,Video Editing,Creative,5
+L025,CR39,Photography Basics,Creative,4
+L025,CR40,Creative Writing,Creative,3
+L026,CR16,Personal Finance,Business,3
+L026,CR22,Beginner German,Languages,3
+L026,CR23,Beginner Japanese,Languages,5
+L026,CR35,Running for Beginners,Wellbeing,3
+L026,CR36,Guitar for Beginners,Creative,5
+L026,CR37,Music Theory,Creative,4
+L026,CR39,Photography Basics,Creative,3
+L027,CR01,Spreadsheet Basics,Data,3
+L027,CR11,Design Basics,Design,3
+L027,CR13,Typography,Design,3
+L027,CR16,Personal Finance,Business,4
+L027,CR17,Business Writing,Business,4
+L027,CR18,Digital Marketing,Business,3
+L027,CR19,Starting a Small Business,Business,4
+L027,CR20,Excel for Business,Business,4
+L027,CR26,Public Speaking,Communication,2
+L027,CR27,Interview Skills,Communication,3
+L027,CR31,Yoga at Home,Wellbeing,4
+L027,CR32,Healthy Cooking,Wellbeing,5
+L027,CR34,Mindful Study Habits,Wellbeing,5
+L027,CR35,Running for Beginners,Wellbeing,4
+L027,CR36,Guitar for Beginners,Creative,3
+L028,CR01,Spreadsheet Basics,Data,3
+L028,CR02,SQL for Beginners,Data,4
+L028,CR03,Statistics Made Simple,Data,4
+L028,CR04,Data Visualisation,Data,2
+L028,CR16,Personal Finance,Business,5
+L028,CR17,Business Writing,Business,5
+L028,CR18,Digital Marketing,Business,5
+L028,CR20,Excel for Business,Business,4
+L028,CR23,Beginner Japanese,Languages,3
+L028,CR26,Public Speaking,Communication,4
+L028,CR27,Interview Skills,Communication,4
+L028,CR31,Yoga at Home,Wellbeing,3
+L029,CR09,Git and GitHub,Coding,3
+L029,CR11,Design Basics,Design,5
+L029,CR12,Figma for Beginners,Design,4
+L029,CR13,Typography,Design,5
+L029,CR20,Excel for Business,Business,2
+L029,CR23,Beginner Japanese,Languages,4
+L029,CR26,Public Speaking,Communication,2
+L029,CR28,Storytelling,Communication,2
+L029,CR29,Negotiation Basics,Communication,4
+L029,CR30,Writing Emails That Work,Communication,3
+L029,CR32,Healthy Cooking,Wellbeing,4
+L029,CR34,Mindful Study Habits,Wellbeing,4
+L029,CR35,Running for Beginners,Wellbeing,4
+L029,CR40,Creative Writing,Creative,2
+L030,CR13,Typography,Design,4
+L030,CR14,Photo Editing,Design,3
+L030,CR15,Drawing for Beginners,Design,4
+L030,CR18,Digital Marketing,Business,3
+L030,CR21,Spoken English,Languages,4
+L030,CR22,Beginner German,Languages,4
+L030,CR23,Beginner Japanese,Languages,4
+L030,CR24,Beginner French,Languages,4
+L030,CR35,Running for Beginners,Wellbeing,3
+L031,CR01,Spreadsheet Basics,Data,4
+L031,CR08,JavaScript Essentials,Coding,5
+L031,CR09,Git and GitHub,Coding,5
+L031,CR17,Business Writing,Business,4
+L031,CR26,Public Speaking,Communication,3
+L031,CR32,Healthy Cooking,Wellbeing,5
+L031,CR33,Sleep Better,Wellbeing,3
+L032,CR06,Intro to Programming,Coding,4
+L032,CR08,JavaScript Essentials,Coding,3
+L032,CR09,Git and GitHub,Coding,2
+L032,CR19,Starting a Small Business,Business,5
+L032,CR26,Public Speaking,Communication,3
+L032,CR27,Interview Skills,Communication,4
+L032,CR28,Storytelling,Communication,3
+L032,CR29,Negotiation Basics,Communication,5
+L032,CR30,Writing Emails That Work,Communication,5
+L032,CR31,Yoga at Home,Wellbeing,3
+L032,CR38,Video Editing,Creative,4
+L033,CR01,Spreadsheet Basics,Data,4
+L033,CR02,SQL for Beginners,Data,4
+L033,CR03,Statistics Made Simple,Data,5
+L033,CR05,Python for Data,Data,5
+L033,CR06,Intro to Programming,Coding,2
+L033,CR08,JavaScript Essentials,Coding,4
+L033,CR11,Design Basics,Design,3
+L033,CR12,Figma for Beginners,Design,2
+L033,CR14,Photo Editing,Design,3
+L033,CR16,Personal Finance,Business,3
+L033,CR19,Starting a Small Business,Business,2
+L033,CR22,Beginner German,Languages,1
+L033,CR23,Beginner Japanese,Languages,2
+L033,CR28,Storytelling,Communication,2
+L033,CR32,Healthy Cooking,Wellbeing,4
+L033,CR34,Mindful Study Habits,Wellbeing,4
+L033,CR38,Video Editing,Creative,3
+L034,CR16,Personal Finance,Business,4
+L034,CR21,Spoken English,Languages,5
+L034,CR22,Beginner German,Languages,5
+L034,CR23,Beginner Japanese,Languages,5
+L034,CR24,Beginner French,Languages,5
+L034,CR29,Negotiation Basics,Communication,2
+L034,CR32,Healthy Cooking,Wellbeing,5
+L034,CR33,Sleep Better,Wellbeing,3
+L035,CR01,Spreadsheet Basics,Data,4
+L035,CR04,Data Visualisation,Data,5
+L035,CR05,Python for Data,Data,5
+L035,CR06,Intro to Programming,Coding,3
+L035,CR09,Git and GitHub,Coding,3
+L035,CR12,Figma for Beginners,Design,3
+L035,CR13,Typography,Design,3
+L035,CR18,Digital Marketing,Business,3
+L035,CR21,Spoken English,Languages,2
+L035,CR22,Beginner German,Languages,3
+L035,CR28,Storytelling,Communication,2
+L035,CR29,Negotiation Basics,Communication,2
+L035,CR30,Writing Emails That Work,Communication,4
+L035,CR33,Sleep Better,Wellbeing,3
+L036,CR01,Spreadsheet Basics,Data,3
+L036,CR08,JavaScript Essentials,Coding,3
+L036,CR10,Build a Mobile App,Coding,4
+L036,CR11,Design Basics,Design,4
+L036,CR13,Typography,Design,2
+L036,CR16,Personal Finance,Business,5
+L036,CR17,Business Writing,Business,5
+L036,CR18,Digital Marketing,Business,3
+L036,CR19,Starting a Small Business,Business,4
+L036,CR20,Excel for Business,Business,4
+L036,CR26,Public Speaking,Communication,3
+L036,CR27,Interview Skills,Communication,4
+L036,CR28,Storytelling,Communication,4
+L036,CR29,Negotiation Basics,Communication,4
+L036,CR30,Writing Emails That Work,Communication,4
+L036,CR37,Music Theory,Creative,3
+L036,CR38,Video Editing,Creative,4
+L036,CR40,Creative Writing,Creative,2
+L037,CR03,Statistics Made Simple,Data,2
+L037,CR06,Intro to Programming,Coding,4
+L037,CR07,Web Pages with HTML and CSS,Coding,4
+L037,CR08,JavaScript Essentials,Coding,5
+L037,CR09,Git and GitHub,Coding,4
+L037,CR12,Figma for Beginners,Design,3
+L037,CR13,Typography,Design,3
+L037,CR14,Photo Editing,Design,1
+L037,CR17,Business Writing,Business,4
+L037,CR19,Starting a Small Business,Business,3
+L037,CR21,Spoken English,Languages,2
+L037,CR22,Beginner German,Languages,2
+L037,CR32,Healthy Cooking,Wellbeing,3
+L037,CR35,Running for Beginners,Wellbeing,3
+L037,CR36,Guitar for Beginners,Creative,4
+L037,CR38,Video Editing,Creative,4
+L037,CR39,Photography Basics,Creative,4
+L037,CR40,Creative Writing,Creative,3
+L038,CR05,Python for Data,Data,4
+L038,CR06,Intro to Programming,Coding,4
+L038,CR07,Web Pages with HTML and CSS,Coding,4
+L038,CR12,Figma for Beginners,Design,4
+L038,CR13,Typography,Design,4
+L038,CR16,Personal Finance,Business,3
+L038,CR21,Spoken English,Languages,5
+L038,CR22,Beginner German,Languages,4
+L038,CR23,Beginner Japanese,Languages,5
+L038,CR24,Beginner French,Languages,5
+L038,CR25,Hindi Grammar Refresher,Languages,5
+L038,CR35,Running for Beginners,Wellbeing,3
+L038,CR36,Guitar for Beginners,Creative,4
+L038,CR39,Photography Basics,Creative,4
+L038,CR40,Creative Writing,Creative,3
+L039,CR04,Data Visualisation,Data,2
+L039,CR05,Python for Data,Data,3
+L039,CR06,Intro to Programming,Coding,1
+L039,CR11,Design Basics,Design,4
+L039,CR12,Figma for Beginners,Design,4
+L039,CR13,Typography,Design,4
+L039,CR14,Photo Editing,Design,5
+L039,CR15,Drawing for Beginners,Design,5
+L039,CR19,Starting a Small Business,Business,4
+L039,CR26,Public Speaking,Communication,2
+L039,CR28,Storytelling,Communication,3
+L039,CR29,Negotiation Basics,Communication,2
+L039,CR30,Writing Emails That Work,Communication,3
+L039,CR32,Healthy Cooking,Wellbeing,3
+L039,CR33,Sleep Better,Wellbeing,3
+L039,CR35,Running for Beginners,Wellbeing,3
+L040,CR03,Statistics Made Simple,Data,3
+L040,CR06,Intro to Programming,Coding,2
+L040,CR11,Design Basics,Design,4
+L040,CR13,Typography,Design,3
+L040,CR14,Photo Editing,Design,2
+L040,CR23,Beginner Japanese,Languages,2
+L040,CR29,Negotiation Basics,Communication,2
+L040,CR30,Writing Emails That Work,Communication,3
+L040,CR32,Healthy Cooking,Wellbeing,3
+L040,CR33,Sleep Better,Wellbeing,3
+L040,CR36,Guitar for Beginners,Creative,4
+L040,CR37,Music Theory,Creative,3
+L040,CR38,Video Editing,Creative,5
+L040,CR39,Photography Basics,Creative,4
+L040,CR40,Creative Writing,Creative,3
+L041,CR01,Spreadsheet Basics,Data,3
+L041,CR02,SQL for Beginners,Data,3
+L041,CR03,Statistics Made Simple,Data,4
+L041,CR05,Python for Data,Data,4
+L041,CR09,Git and GitHub,Coding,3
+L041,CR11,Design Basics,Design,3
+L041,CR12,Figma for Beginners,Design,2
+L041,CR16,Personal Finance,Business,4
+L041,CR17,Business Writing,Business,3
+L041,CR19,Starting a Small Business,Business,4
+L041,CR20,Excel for Business,Business,2
+L041,CR22,Beginner German,Languages,2
+L041,CR29,Negotiation Basics,Communication,2
+L041,CR30,Writing Emails That Work,Communication,3
+L041,CR32,Healthy Cooking,Wellbeing,3
+L041,CR33,Sleep Better,Wellbeing,1
+L041,CR36,Guitar for Beginners,Creative,2
+L042,CR02,SQL for Beginners,Data,4
+L042,CR03,Statistics Made Simple,Data,4
+L042,CR05,Python for Data,Data,4
+L042,CR06,Intro to Programming,Coding,4
+L042,CR07,Web Pages with HTML and CSS,Coding,5
+L042,CR08,JavaScript Essentials,Coding,5
+L042,CR09,Git and GitHub,Coding,4
+L042,CR14,Photo Editing,Design,3
+L042,CR16,Personal Finance,Business,3
+L042,CR24,Beginner French,Languages,3
+L042,CR25,Hindi Grammar Refresher,Languages,3
+L042,CR30,Writing Emails That Work,Communication,4
+L043,CR02,SQL for Beginners,Data,4
+L043,CR03,Statistics Made Simple,Data,4
+L043,CR11,Design Basics,Design,4
+L043,CR12,Figma for Beginners,Design,4
+L043,CR13,Typography,Design,4
+L043,CR14,Photo Editing,Design,5
+L043,CR15,Drawing for Beginners,Design,4
+L043,CR22,Beginner German,Languages,3
+L043,CR23,Beginner Japanese,Languages,3
+L043,CR24,Beginner French,Languages,4
+L043,CR26,Public Speaking,Communication,3
+L043,CR30,Writing Emails That Work,Communication,3
+L043,CR33,Sleep Better,Wellbeing,3
+L043,CR34,Mindful Study Habits,Wellbeing,3
+L043,CR36,Guitar for Beginners,Creative,4
+L043,CR37,Music Theory,Creative,5
+L043,CR38,Video Editing,Creative,5
+L043,CR39,Photography Basics,Creative,4
+L044,CR01,Spreadsheet Basics,Data,4
+L044,CR02,SQL for Beginners,Data,4
+L044,CR05,Python for Data,Data,4
+L044,CR06,Intro to Programming,Coding,2
+L044,CR09,Git and GitHub,Coding,2
+L044,CR11,Design Basics,Design,5
+L044,CR12,Figma for Beginners,Design,5
+L044,CR13,Typography,Design,5
+L044,CR14,Photo Editing,Design,5
+L044,CR15,Drawing for Beginners,Design,5
+L044,CR23,Beginner Japanese,Languages,4
+L044,CR28,Storytelling,Communication,2
+L044,CR32,Healthy Cooking,Wellbeing,3
+L044,CR37,Music Theory,Creative,3
+L044,CR38,Video Editing,Creative,3
+L045,CR11,Design Basics,Design,5
+L045,CR12,Figma for Beginners,Design,4
+L045,CR13,Typography,Design,3
+L045,CR14,Photo Editing,Design,4
+L045,CR15,Drawing for Beginners,Design,5
+L045,CR16,Personal Finance,Business,2
+L045,CR19,Starting a Small Business,Business,4
+L045,CR26,Public Speaking,Communication,2
+L045,CR28,Storytelling,Communication,3
+L045,CR30,Writing Emails That Work,Communication,3
+L045,CR31,Yoga at Home,Wellbeing,4
+L045,CR35,Running for Beginners,Wellbeing,4
+L045,CR36,Guitar for Beginners,Creative,5
+L045,CR37,Music Theory,Creative,4
+L045,CR38,Video Editing,Creative,5
+L045,CR39,Photography Basics,Creative,5
+L045,CR40,Creative Writing,Creative,3
+L046,CR11,Design Basics,Design,4
+L046,CR13,Typography,Design,3
+L046,CR14,Photo Editing,Design,3
+L046,CR20,Excel for Business,Business,3
+L046,CR26,Public Speaking,Communication,2
+L046,CR30,Writing Emails That Work,Communication,3
+L046,CR35,Running for Beginners,Wellbeing,2
+L046,CR36,Guitar for Beginners,Creative,5
+L046,CR37,Music Theory,Creative,4
+L046,CR38,Video Editing,Creative,4
+L046,CR39,Photography Basics,Creative,5
+L046,CR40,Creative Writing,Creative,3
+L047,CR05,Python for Data,Data,3
+L047,CR11,Design Basics,Design,4
+L047,CR12,Figma for Beginners,Design,4
+L047,CR19,Starting a Small Business,Business,3
+L047,CR36,Guitar for Beginners,Creative,5
+L047,CR39,Photography Basics,Creative,3
+L048,CR06,Intro to Programming,Coding,3
+L048,CR16,Personal Finance,Business,5
+L048,CR17,Business Writing,Business,5
+L048,CR18,Digital Marketing,Business,3
+L048,CR19,Starting a Small Business,Business,5
+L048,CR20,Excel for Business,Business,4
+L048,CR26,Public Speaking,Communication,4
+L048,CR27,Interview Skills,Communication,4
+L048,CR29,Negotiation Basics,Communication,4
+L048,CR30,Writing Emails That Work,Communication,4
+L049,CR03,Statistics Made Simple,Data,5
+L049,CR09,Git and GitHub,Coding,4
+L049,CR12,Figma for Beginners,Design,3
+L049,CR14,Photo Editing,Design,4
+L049,CR16,Personal Finance,Business,2
+L049,CR22,Beginner German,Languages,2
+L049,CR28,Storytelling,Communication,2
+L049,CR33,Sleep Better,Wellbeing,3
+L050,CR05,Python for Data,Data,3
+L050,CR17,Business Writing,Business,3
+L050,CR19,Starting a Small Business,Business,4
+L050,CR23,Beginner Japanese,Languages,5
+L050,CR25,Hindi Grammar Refresher,Languages,5
+L050,CR27,Interview Skills,Communication,5
+L051,CR01,Spreadsheet Basics,Data,2
+L051,CR02,SQL for Beginners,Data,3
+L051,CR11,Design Basics,Design,5
+L051,CR14,Photo Editing,Design,4
+L051,CR15,Drawing for Beginners,Design,4
+L051,CR17,Business Writing,Business,5
+L051,CR23,Beginner Japanese,Languages,3
+L051,CR32,Healthy Cooking,Wellbeing,3
+L051,CR36,Guitar for Beginners,Creative,5
+L051,CR37,Music Theory,Creative,4
+L051,CR38,Video Editing,Creative,5
+L052,CR06,Intro to Programming,Coding,3
+L052,CR08,JavaScript Essentials,Coding,4
+L052,CR17,Business Writing,Business,3
+L052,CR25,Hindi Grammar Refresher,Languages,3
+L052,CR26,Public Speaking,Communication,3
+L052,CR27,Interview Skills,Communication,4
+L052,CR30,Writing Emails That Work,Communication,4
+L052,CR36,Guitar for Beginners,Creative,4
+L052,CR37,Music Theory,Creative,5
+L052,CR38,Video Editing,Creative,4
+L053,CR02,SQL for Beginners,Data,3
+L053,CR12,Figma for Beginners,Design,2
+L053,CR16,Personal Finance,Business,4
+L053,CR17,Business Writing,Business,4
+L053,CR18,Digital Marketing,Business,3
+L053,CR19,Starting a Small Business,Business,4
+L053,CR23,Beginner Japanese,Languages,3
+L053,CR24,Beginner French,Languages,3
+L053,CR26,Public Speaking,Communication,4
+L053,CR27,Interview Skills,Communication,4
+L053,CR28,Storytelling,Communication,4
+L053,CR30,Writing Emails That Work,Communication,4
+L053,CR33,Sleep Better,Wellbeing,1
+L053,CR35,Running for Beginners,Wellbeing,2
+L053,CR39,Photography Basics,Creative,2
+L054,CR01,Spreadsheet Basics,Data,3
+L054,CR03,Statistics Made Simple,Data,3
+L054,CR05,Python for Data,Data,5
+L054,CR06,Intro to Programming,Coding,3
+L054,CR11,Design Basics,Design,5
+L054,CR12,Figma for Beginners,Design,5
+L054,CR13,Typography,Design,4
+L054,CR16,Personal Finance,Business,4
+L054,CR21,Spoken English,Languages,2
+L054,CR26,Public Speaking,Communication,4
+L054,CR27,Interview Skills,Communication,5
+L054,CR29,Negotiation Basics,Communication,3
+L054,CR30,Writing Emails That Work,Communication,5
+L054,CR39,Photography Basics,Creative,3
+L055,CR01,Spreadsheet Basics,Data,3
+L055,CR03,Statistics Made Simple,Data,3
+L055,CR11,Design Basics,Design,4
+L055,CR13,Typography,Design,4
+L055,CR15,Drawing for Beginners,Design,3
+L055,CR18,Digital Marketing,Business,2
+L055,CR22,Beginner German,Languages,1
+L055,CR25,Hindi Grammar Refresher,Languages,3
+L055,CR27,Interview Skills,Communication,3
+L055,CR29,Negotiation Basics,Communication,4
+L055,CR37,Music Theory,Creative,4
+L055,CR38,Video Editing,Creative,4
+L055,CR39,Photography Basics,Creative,5
+L055,CR40,Creative Writing,Creative,2
+L056,CR01,Spreadsheet Basics,Data,2
+L056,CR06,Intro to Programming,Coding,4
+L056,CR07,Web Pages with HTML and CSS,Coding,3
+L056,CR09,Git and GitHub,Coding,3
+L056,CR11,Design Basics,Design,4
+L056,CR12,Figma for Beginners,Design,4
+L056,CR13,Typography,Design,4
+L056,CR16,Personal Finance,Business,5
+L056,CR17,Business Writing,Business,4
+L056,CR18,Digital Marketing,Business,4
+L056,CR19,Starting a Small Business,Business,5
+L056,CR20,Excel for Business,Business,5
+L056,CR21,Spoken English,Languages,2
+L056,CR22,Beginner German,Languages,3
+L056,CR29,Negotiation Basics,Communication,4
+L056,CR33,Sleep Better,Wellbeing,3
+L056,CR35,Running for Beginners,Wellbeing,4
+L056,CR39,Photography Basics,Creative,4
+L057,CR02,SQL for Beginners,Data,3
+L057,CR06,Intro to Programming,Coding,3
+L057,CR07,Web Pages with HTML and CSS,Coding,5
+L057,CR08,JavaScript Essentials,Coding,5
+L057,CR09,Git and GitHub,Coding,5
+L057,CR12,Figma for Beginners,Design,3
+L057,CR14,Photo Editing,Design,2
+L057,CR19,Starting a Small Business,Business,5
+L057,CR21,Spoken English,Languages,3
+L057,CR22,Beginner German,Languages,3
+L057,CR26,Public Speaking,Communication,3
+L057,CR28,Storytelling,Communication,2
+L057,CR29,Negotiation Basics,Communication,2
+L057,CR34,Mindful Study Habits,Wellbeing,3
+L057,CR36,Guitar for Beginners,Creative,4
+L057,CR37,Music Theory,Creative,4
+L057,CR38,Video Editing,Creative,4
+L057,CR40,Creative Writing,Creative,3
+L058,CR19,Starting a Small Business,Business,3
+L058,CR20,Excel for Business,Business,2
+L058,CR24,Beginner French,Languages,2
+L058,CR26,Public Speaking,Communication,1
+L058,CR32,Healthy Cooking,Wellbeing,5
+L058,CR33,Sleep Better,Wellbeing,4
+L058,CR34,Mindful Study Habits,Wellbeing,5
+L058,CR35,Running for Beginners,Wellbeing,4
+L058,CR38,Video Editing,Creative,3
+L058,CR39,Photography Basics,Creative,3
+L059,CR01,Spreadsheet Basics,Data,4
+L059,CR03,Statistics Made Simple,Data,5
+L059,CR05,Python for Data,Data,5
+L059,CR09,Git and GitHub,Coding,4
+L059,CR27,Interview Skills,Communication,4
+L059,CR33,Sleep Better,Wellbeing,2
+L060,CR11,Design Basics,Design,4
+L060,CR12,Figma for Beginners,Design,3
+L060,CR13,Typography,Design,4
+L060,CR14,Photo Editing,Design,4
+L060,CR15,Drawing for Beginners,Design,4
+L060,CR16,Personal Finance,Business,2
+L060,CR23,Beginner Japanese,Languages,3
+L060,CR26,Public Speaking,Communication,2
+L060,CR30,Writing Emails That Work,Communication,3
+L060,CR36,Guitar for Beginners,Creative,4
+L060,CR37,Music Theory,Creative,5
+L060,CR38,Video Editing,Creative,5
+L060,CR40,Creative Writing,Creative,3
+L061,CR01,Spreadsheet Basics,Data,3
+L061,CR05,Python for Data,Data,3
+L061,CR08,JavaScript Essentials,Coding,3
+L061,CR09,Git and GitHub,Coding,3
+L061,CR11,Design Basics,Design,4
+L061,CR17,Business Writing,Business,2
+L061,CR25,Hindi Grammar Refresher,Languages,2
+L061,CR27,Interview Skills,Communication,2
+L061,CR33,Sleep Better,Wellbeing,3
+L061,CR36,Guitar for Beginners,Creative,4
+L061,CR37,Music Theory,Creative,3
+L061,CR38,Video Editing,Creative,5
+L061,CR39,Photography Basics,Creative,4
+L061,CR40,Creative Writing,Creative,3
+L062,CR02,SQL for Beginners,Data,4
+L062,CR03,Statistics Made Simple,Data,3
+L062,CR05,Python for Data,Data,5
+L062,CR06,Intro to Programming,Coding,3
+L062,CR07,Web Pages with HTML and CSS,Coding,4
+L062,CR09,Git and GitHub,Coding,4
+L062,CR10,Build a Mobile App,Coding,5
+L062,CR12,Figma for Beginners,Design,3
+L062,CR19,Starting a Small Business,Business,2
+L062,CR23,Beginner Japanese,Languages,3
+L062,CR28,Storytelling,Communication,2
+L062,CR35,Running for Beginners,Wellbeing,2
+L062,CR36,Guitar for Beginners,Creative,3
+L062,CR37,Music Theory,Creative,3
+L063,CR01,Spreadsheet Basics,Data,3
+L063,CR05,Python for Data,Data,3
+L063,CR11,Design Basics,Design,5
+L063,CR16,Personal Finance,Business,5
+L063,CR18,Digital Marketing,Business,4
+L063,CR19,Starting a Small Business,Business,4
+L064,CR06,Intro to Programming,Coding,4
+L064,CR09,Git and GitHub,Coding,5
+L064,CR10,Build a Mobile App,Coding,5
+L064,CR11,Design Basics,Design,4
+L064,CR16,Personal Finance,Business,5
+L064,CR19,Starting a Small Business,Business,5
+L064,CR20,Excel for Business,Business,5
+L064,CR27,Interview Skills,Communication,5
+L064,CR31,Yoga at Home,Wellbeing,4
+L064,CR33,Sleep Better,Wellbeing,3
+L064,CR37,Music Theory,Creative,3
+L065,CR03,Statistics Made Simple,Data,3
+L065,CR07,Web Pages with HTML and CSS,Coding,3
+L065,CR17,Business Writing,Business,4
+L065,CR18,Digital Marketing,Business,3
+L065,CR19,Starting a Small Business,Business,5
+L065,CR22,Beginner German,Languages,3
+L065,CR26,Public Speaking,Communication,4
+L065,CR27,Interview Skills,Communication,5
+L065,CR29,Negotiation Basics,Communication,5
+L065,CR32,Healthy Cooking,Wellbeing,3
+L065,CR40,Creative Writing,Creative,2
+L066,CR01,Spreadsheet Basics,Data,2
+L066,CR06,Intro to Programming,Coding,4
+L066,CR07,Web Pages with HTML and CSS,Coding,4
+L066,CR08,JavaScript Essentials,Coding,4
+L066,CR09,Git and GitHub,Coding,4
+L066,CR15,Drawing for Beginners,Design,2
+L066,CR17,Business Writing,Business,3
+L066,CR21,Spoken English,Languages,2
+L066,CR22,Beginner German,Languages,3
+L066,CR25,Hindi Grammar Refresher,Languages,2
+L066,CR27,Interview Skills,Communication,2
+L066,CR28,Storytelling,Communication,2
+L066,CR31,Yoga at Home,Wellbeing,5
+L066,CR32,Healthy Cooking,Wellbeing,3
+L066,CR33,Sleep Better,Wellbeing,4
+L066,CR34,Mindful Study Habits,Wellbeing,5
+L066,CR35,Running for Beginners,Wellbeing,4
+L066,CR37,Music Theory,Creative,1
+L067,CR06,Intro to Programming,Coding,3
+L067,CR07,Web Pages with HTML and CSS,Coding,3
+L067,CR11,Design Basics,Design,4
+L067,CR13,Typography,Design,5
+L067,CR21,Spoken English,Languages,2
+L067,CR36,Guitar for Beginners,Creative,5
+L067,CR37,Music Theory,Creative,5
+L067,CR39,Photography Basics,Creative,5
+L067,CR40,Creative Writing,Creative,4
+L068,CR01,Spreadsheet Basics,Data,2
+L068,CR12,Figma for Beginners,Design,2
+L068,CR14,Photo Editing,Design,2
+L068,CR16,Personal Finance,Business,5
+L068,CR17,Business Writing,Business,5
+L068,CR18,Digital Marketing,Business,3
+L068,CR19,Starting a Small Business,Business,5
+L068,CR20,Excel for Business,Business,4
+L068,CR22,Beginner German,Languages,3
+L068,CR26,Public Speaking,Communication,4
+L068,CR27,Interview Skills,Communication,4
+L068,CR28,Storytelling,Communication,4
+L068,CR29,Negotiation Basics,Communication,4
+L068,CR30,Writing Emails That Work,Communication,4
+L068,CR32,Healthy Cooking,Wellbeing,3
+L068,CR39,Photography Basics,Creative,2
+L069,CR02,SQL for Beginners,Data,3
+L069,CR10,Build a Mobile App,Coding,4
+L069,CR11,Design Basics,Design,5
+L069,CR12,Figma for Beginners,Design,4
+L069,CR13,Typography,Design,5
+L069,CR14,Photo Editing,Design,4
+L069,CR17,Business Writing,Business,4
+L069,CR22,Beginner German,Languages,3
+L069,CR27,Interview Skills,Communication,2
+L069,CR29,Negotiation Basics,Communication,4
+L069,CR30,Writing Emails That Work,Communication,4
+L069,CR32,Healthy Cooking,Wellbeing,3
+L069,CR34,Mindful Study Habits,Wellbeing,3
+L069,CR36,Guitar for Beginners,Creative,4
+L069,CR37,Music Theory,Creative,4
+L069,CR38,Video Editing,Creative,5
+L069,CR39,Photography Basics,Creative,4
+L069,CR40,Creative Writing,Creative,4
+L070,CR08,JavaScript Essentials,Coding,4
+L070,CR11,Design Basics,Design,5
+L070,CR12,Figma for Beginners,Design,5
+L070,CR13,Typography,Design,5
+L070,CR14,Photo Editing,Design,4
+L070,CR19,Starting a Small Business,Business,4
+L070,CR32,Healthy Cooking,Wellbeing,5
+L070,CR35,Running for Beginners,Wellbeing,3
+L070,CR39,Photography Basics,Creative,3
+L071,CR01,Spreadsheet Basics,Data,4
+L071,CR02,SQL for Beginners,Data,4
+L071,CR04,Data Visualisation,Data,5
+L071,CR05,Python for Data,Data,5
+L071,CR06,Intro to Programming,Coding,2
+L071,CR13,Typography,Design,3
+L071,CR29,Negotiation Basics,Communication,3
+L071,CR31,Yoga at Home,Wellbeing,3
+L071,CR36,Guitar for Beginners,Creative,4
+L071,CR37,Music Theory,Creative,5
+L071,CR38,Video Editing,Creative,4
+L072,CR05,Python for Data,Data,3
+L072,CR12,Figma for Beginners,Design,5
+L072,CR13,Typography,Design,5
+L072,CR14,Photo Editing,Design,4
+L072,CR16,Personal Finance,Business,3
+L072,CR21,Spoken English,Languages,3
+L072,CR22,Beginner German,Languages,3
+L072,CR23,Beginner Japanese,Languages,3
+L072,CR25,Hindi Grammar Refresher,Languages,3
+L072,CR28,Storytelling,Communication,2
+L072,CR30,Writing Emails That Work,Communication,5
+L072,CR34,Mindful Study Habits,Wellbeing,4
+L072,CR36,Guitar for Beginners,Creative,2
+L072,CR38,Video Editing,Creative,4
+L072,CR39,Photography Basics,Creative,4
+L072,CR40,Creative Writing,Creative,3
+L073,CR06,Intro to Programming,Coding,2
+L073,CR12,Figma for Beginners,Design,3
+L073,CR13,Typography,Design,4
+L073,CR14,Photo Editing,Design,3
+L073,CR15,Drawing for Beginners,Design,3
+L073,CR22,Beginner German,Languages,1
+L073,CR30,Writing Emails That Work,Communication,2
+L073,CR36,Guitar for Beginners,Creative,3
+L073,CR37,Music Theory,Creative,4
+L073,CR38,Video Editing,Creative,4
+L073,CR39,Photography Basics,Creative,5
+L073,CR40,Creative Writing,Creative,3
+L074,CR01,Spreadsheet Basics,Data,4
+L074,CR02,SQL for Beginners,Data,5
+L074,CR03,Statistics Made Simple,Data,4
+L074,CR04,Data Visualisation,Data,4
+L074,CR05,Python for Data,Data,5
+L074,CR06,Intro to Programming,Coding,4
+L074,CR07,Web Pages with HTML and CSS,Coding,3
+L074,CR08,JavaScript Essentials,Coding,4
+L074,CR09,Git and GitHub,Coding,5
+L074,CR10,Build a Mobile App,Coding,3
+L074,CR12,Figma for Beginners,Design,3
+L074,CR13,Typography,Design,4
+L074,CR14,Photo Editing,Design,3
+L074,CR19,Starting a Small Business,Business,3
+L074,CR21,Spoken English,Languages,2
+L074,CR28,Storytelling,Communication,3
+L074,CR33,Sleep Better,Wellbeing,3
+L075,CR02,SQL for Beginners,Data,4
+L075,CR03,Statistics Made Simple,Data,4
+L075,CR04,Data Visualisation,Data,4
+L075,CR05,Python for Data,Data,5
+L075,CR06,Intro to Programming,Coding,4
+L075,CR12,Figma for Beginners,Design,2
+L075,CR22,Beginner German,Languages,3
+L075,CR25,Hindi Grammar Refresher,Languages,3
+L075,CR35,Running for Beginners,Wellbeing,3
+L076,CR01,Spreadsheet Basics,Data,2
+L076,CR17,Business Writing,Business,3
+L076,CR22,Beginner German,Languages,2
+L076,CR34,Mindful Study Habits,Wellbeing,5
+L076,CR36,Guitar for Beginners,Creative,4
+L076,CR39,Photography Basics,Creative,5
+L077,CR21,Spoken English,Languages,5
+L077,CR22,Beginner German,Languages,4
+L077,CR23,Beginner Japanese,Languages,5
+L077,CR26,Public Speaking,Communication,3
+L077,CR27,Interview Skills,Communication,4
+L077,CR28,Storytelling,Communication,4
+L077,CR30,Writing Emails That Work,Communication,4
+L077,CR33,Sleep Better,Wellbeing,3
+L078,CR01,Spreadsheet Basics,Data,3
+L078,CR03,Statistics Made Simple,Data,3
+L078,CR05,Python for Data,Data,4
+L078,CR06,Intro to Programming,Coding,4
+L078,CR09,Git and GitHub,Coding,5
+L078,CR12,Figma for Beginners,Design,3
+L078,CR17,Business Writing,Business,2
+L078,CR19,Starting a Small Business,Business,4
+L078,CR21,Spoken English,Languages,2
+L078,CR26,Public Speaking,Communication,4
+L078,CR27,Interview Skills,Communication,5
+L078,CR28,Storytelling,Communication,4
+L078,CR29,Negotiation Basics,Communication,5
+L078,CR30,Writing Emails That Work,Communication,5
+L078,CR32,Healthy Cooking,Wellbeing,3
+L078,CR35,Running for Beginners,Wellbeing,3
+L078,CR39,Photography Basics,Creative,2
+L078,CR40,Creative Writing,Creative,2
+L079,CR06,Intro to Programming,Coding,4
+L079,CR08,JavaScript Essentials,Coding,5
+L079,CR09,Git and GitHub,Coding,5
+L079,CR10,Build a Mobile App,Coding,5
+L079,CR15,Drawing for Beginners,Design,3
+L079,CR16,Personal Finance,Business,3
+L079,CR17,Business Writing,Business,3
+L079,CR26,Public Speaking,Communication,4
+L079,CR28,Storytelling,Communication,4
+L079,CR29,Negotiation Basics,Communication,4
+L079,CR30,Writing Emails That Work,Communication,4
+L080,CR03,Statistics Made Simple,Data,3
+L080,CR09,Git and GitHub,Coding,3
+L080,CR11,Design Basics,Design,5
+L080,CR13,Typography,Design,4
+L080,CR14,Photo Editing,Design,4
+L080,CR15,Drawing for Beginners,Design,3
+L080,CR21,Spoken English,Languages,3
+L080,CR26,Public Speaking,Communication,1
+L080,CR32,Healthy Cooking,Wellbeing,5
+L080,CR33,Sleep Better,Wellbeing,4
+L080,CR34,Mindful Study Habits,Wellbeing,5
+L080,CR35,Running for Beginners,Wellbeing,4
+L081,CR02,SQL for Beginners,Data,3
+L081,CR03,Statistics Made Simple,Data,4
+L081,CR04,Data Visualisation,Data,4
+L081,CR06,Intro to Programming,Coding,4
+L081,CR07,Web Pages with HTML and CSS,Coding,4
+L081,CR08,JavaScript Essentials,Coding,4
+L081,CR17,Business Writing,Business,3
+L081,CR27,Interview Skills,Communication,3
+L081,CR38,Video Editing,Creative,3
+L082,CR04,Data Visualisation,Data,3
+L082,CR11,Design Basics,Design,3
+L082,CR16,Personal Finance,Business,4
+L082,CR17,Business Writing,Business,5
+L082,CR19,Starting a Small Business,Business,5
+L082,CR26,Public Speaking,Communication,3
+L082,CR28,Storytelling,Communication,2
+L082,CR29,Negotiation Basics,Communication,4
+L082,CR37,Music Theory,Creative,3
+L082,CR39,Photography Basics,Creative,3
+L083,CR01,Spreadsheet Basics,Data,4
+L083,CR02,SQL for Beginners,Data,5
+L083,CR05,Python for Data,Data,5
+L083,CR06,Intro to Programming,Coding,4
+L083,CR08,JavaScript Essentials,Coding,3
+L083,CR12,Figma for Beginners,Design,1
+L083,CR22,Beginner German,Languages,2
+L083,CR36,Guitar for Beginners,Creative,3
+L084,CR01,Spreadsheet Basics,Data,3
+L084,CR02,SQL for Beginners,Data,4
+L084,CR03,Statistics Made Simple,Data,4
+L084,CR04,Data Visualisation,Data,3
+L084,CR05,Python for Data,Data,4
+L084,CR06,Intro to Programming,Coding,2
+L084,CR10,Build a Mobile App,Coding,3
+L084,CR11,Design Basics,Design,1
+L084,CR12,Figma for Beginners,Design,3
+L084,CR16,Personal Finance,Business,3
+L084,CR22,Beginner German,Languages,2
+L084,CR23,Beginner Japanese,Languages,3
+L084,CR26,Public Speaking,Communication,2
+L084,CR29,Negotiation Basics,Communication,1
+L084,CR31,Yoga at Home,Wellbeing,4
+L084,CR32,Healthy Cooking,Wellbeing,4
+L084,CR33,Sleep Better,Wellbeing,2
+L084,CR35,Running for Beginners,Wellbeing,3
+L085,CR02,SQL for Beginners,Data,3
+L085,CR06,Intro to Programming,Coding,4
+L085,CR12,Figma for Beginners,Design,3
+L085,CR13,Typography,Design,4
+L085,CR14,Photo Editing,Design,3
+L085,CR21,Spoken English,Languages,2
+L085,CR31,Yoga at Home,Wellbeing,3
+L085,CR36,Guitar for Beginners,Creative,4
+L085,CR38,Video Editing,Creative,4
+L086,CR01,Spreadsheet Basics,Data,4
+L086,CR06,Intro to Programming,Coding,5
+L086,CR07,Web Pages with HTML and CSS,Coding,5
+L086,CR08,JavaScript Essentials,Coding,5
+L086,CR09,Git and GitHub,Coding,5
+L086,CR10,Build a Mobile App,Coding,5
+L086,CR16,Personal Finance,Business,5
+L086,CR17,Business Writing,Business,4
+L086,CR20,Excel for Business,Business,4
+L086,CR21,Spoken English,Languages,3
+L086,CR40,Creative Writing,Creative,2
+L087,CR01,Spreadsheet Basics,Data,3
+L087,CR03,Statistics Made Simple,Data,5
+L087,CR17,Business Writing,Business,4
+L087,CR36,Guitar for Beginners,Creative,4
+L087,CR37,Music Theory,Creative,5
+L087,CR40,Creative Writing,Creative,5
+L088,CR03,Statistics Made Simple,Data,4
+L088,CR15,Drawing for Beginners,Design,3
+L088,CR16,Personal Finance,Business,5
+L088,CR17,Business Writing,Business,5
+L088,CR18,Digital Marketing,Business,4
+L088,CR26,Public Speaking,Communication,4
+L088,CR27,Interview Skills,Communication,5
+L088,CR30,Writing Emails That Work,Communication,5
+L088,CR39,Photography Basics,Creative,3
+L089,CR01,Spreadsheet Basics,Data,2
+L089,CR04,Data Visualisation,Data,3
+L089,CR11,Design Basics,Design,4
+L089,CR12,Figma for Beginners,Design,4
+L089,CR13,Typography,Design,5
+L089,CR14,Photo Editing,Design,2
+L089,CR15,Drawing for Beginners,Design,3
+L089,CR16,Personal Finance,Business,2
+L089,CR22,Beginner German,Languages,2
+L089,CR24,Beginner French,Languages,2
+L089,CR26,Public Speaking,Communication,1
+L089,CR28,Storytelling,Communication,3
+L089,CR29,Negotiation Basics,Communication,2
+L089,CR30,Writing Emails That Work,Communication,2
+L089,CR36,Guitar for Beginners,Creative,5
+L089,CR38,Video Editing,Creative,4
+L089,CR39,Photography Basics,Creative,4
+L089,CR40,Creative Writing,Creative,3
+L090,CR01,Spreadsheet Basics,Data,3
+L090,CR03,Statistics Made Simple,Data,4
+L090,CR06,Intro to Programming,Coding,4
+L090,CR08,JavaScript Essentials,Coding,4
+L090,CR11,Design Basics,Design,3
+L090,CR17,Business Writing,Business,5
+L090,CR18,Digital Marketing,Business,4
+L090,CR23,Beginner Japanese,Languages,4
+L090,CR26,Public Speaking,Communication,2
+L090,CR30,Writing Emails That Work,Communication,4
+L090,CR32,Healthy Cooking,Wellbeing,3
+L091,CR01,Spreadsheet Basics,Data,3
+L091,CR08,JavaScript Essentials,Coding,3
+L091,CR11,Design Basics,Design,4
+L091,CR12,Figma for Beginners,Design,4
+L091,CR14,Photo Editing,Design,4
+L091,CR23,Beginner Japanese,Languages,3
+L091,CR27,Interview Skills,Communication,3
+L091,CR28,Storytelling,Communication,3
+L091,CR33,Sleep Better,Wellbeing,2
+L091,CR36,Guitar for Beginners,Creative,5
+L091,CR37,Music Theory,Creative,5
+L092,CR01,Spreadsheet Basics,Data,4
+L092,CR02,SQL for Beginners,Data,4
+L092,CR03,Statistics Made Simple,Data,5
+L092,CR04,Data Visualisation,Data,5
+L092,CR05,Python for Data,Data,5
+L092,CR06,Intro to Programming,Coding,4
+L092,CR08,JavaScript Essentials,Coding,5
+L092,CR09,Git and GitHub,Coding,4
+L092,CR14,Photo Editing,Design,3
+L092,CR22,Beginner German,Languages,2
+L092,CR23,Beginner Japanese,Languages,2
+L092,CR25,Hindi Grammar Refresher,Languages,3
+L092,CR29,Negotiation Basics,Communication,3
+L092,CR38,Video Editing,Creative,4
+L093,CR04,Data Visualisation,Data,4
+L093,CR10,Build a Mobile App,Coding,4
+L093,CR11,Design Basics,Design,3
+L093,CR25,Hindi Grammar Refresher,Languages,3
+L093,CR27,Interview Skills,Communication,2
+L093,CR36,Guitar for Beginners,Creative,3
+L094,CR02,SQL for Beginners,Data,2
+L094,CR05,Python for Data,Data,3
+L094,CR10,Build a Mobile App,Coding,3
+L094,CR13,Typography,Design,3
+L094,CR21,Spoken English,Languages,4
+L094,CR23,Beginner Japanese,Languages,5
+L094,CR25,Hindi Grammar Refresher,Languages,5
+L094,CR32,Healthy Cooking,Wellbeing,4
+L094,CR33,Sleep Better,Wellbeing,4
+L094,CR35,Running for Beginners,Wellbeing,4
+L094,CR36,Guitar for Beginners,Creative,3
+L094,CR37,Music Theory,Creative,3
+L095,CR05,Python for Data,Data,4
+L095,CR10,Build a Mobile App,Coding,4
+L095,CR11,Design Basics,Design,4
+L095,CR12,Figma for Beginners,Design,3
+L095,CR13,Typography,Design,3
+L095,CR14,Photo Editing,Design,4
+L095,CR29,Negotiation Basics,Communication,4
+L095,CR32,Healthy Cooking,Wellbeing,2
+L095,CR36,Guitar for Beginners,Creative,5
+L095,CR37,Music Theory,Creative,5
+L095,CR38,Video Editing,Creative,5
+L095,CR39,Photography Basics,Creative,4
+L095,CR40,Creative Writing,Creative,4
+L096,CR04,Data Visualisation,Data,4
+L096,CR05,Python for Data,Data,3
+L096,CR07,Web Pages with HTML and CSS,Coding,3
+L096,CR09,Git and GitHub,Coding,2
+L096,CR16,Personal Finance,Business,4
+L096,CR17,Business Writing,Business,4
+L096,CR18,Digital Marketing,Business,3
+L096,CR19,Starting a Small Business,Business,5
+L096,CR20,Excel for Business,Business,3
+L096,CR23,Beginner Japanese,Languages,4
+L096,CR25,Hindi Grammar Refresher,Languages,3
+L096,CR26,Public Speaking,Communication,3
+L096,CR27,Interview Skills,Communication,4
+L096,CR28,Storytelling,Communication,4
+L096,CR29,Negotiation Basics,Communication,3
+L096,CR30,Writing Emails That Work,Communication,5
+L097,CR02,SQL for Beginners,Data,3
+L097,CR09,Git and GitHub,Coding,3
+L097,CR11,Design Basics,Design,4
+L097,CR16,Personal Finance,Business,5
+L097,CR17,Business Writing,Business,5
+L097,CR18,Digital Marketing,Business,5
+L097,CR19,Starting a Small Business,Business,5
+L097,CR20,Excel for Business,Business,5
+L097,CR22,Beginner German,Languages,4
+L097,CR23,Beginner Japanese,Languages,2
+L097,CR26,Public Speaking,Communication,5
+L097,CR27,Interview Skills,Communication,5
+L097,CR28,Storytelling,Communication,4
+L097,CR29,Negotiation Basics,Communication,5
+L097,CR30,Writing Emails That Work,Communication,5
+L097,CR33,Sleep Better,Wellbeing,3
+L097,CR35,Running for Beginners,Wellbeing,3
+L097,CR40,Creative Writing,Creative,2
+L098,CR05,Python for Data,Data,4
+L098,CR06,Intro to Programming,Coding,2
+L098,CR10,Build a Mobile App,Coding,4
+L098,CR13,Typography,Design,3
+L098,CR16,Personal Finance,Business,4
+L098,CR22,Beginner German,Languages,5
+L098,CR23,Beginner Japanese,Languages,5
+L098,CR30,Writing Emails That Work,Communication,4
+L098,CR40,Creative Writing,Creative,3
+L099,CR01,Spreadsheet Basics,Data,4
+L099,CR02,SQL for Beginners,Data,5
+L099,CR03,Statistics Made Simple,Data,5
+L099,CR05,Python for Data,Data,5
+L099,CR06,Intro to Programming,Coding,4
+L099,CR09,Git and GitHub,Coding,4
+L099,CR10,Build a Mobile App,Coding,4
+L099,CR12,Figma for Beginners,Design,2
+L099,CR34,Mindful Study Habits,Wellbeing,2
+L099,CR36,Guitar for Beginners,Creative,3
+L099,CR37,Music Theory,Creative,3
+L100,CR04,Data Visualisation,Data,2
+L100,CR09,Git and GitHub,Coding,2
+L100,CR13,Typography,Design,3
+L100,CR19,Starting a Small Business,Business,3
+L100,CR21,Spoken English,Languages,3
+L100,CR22,Beginner German,Languages,4
+L100,CR23,Beginner Japanese,Languages,3
+L100,CR26,Public Speaking,Communication,3
+L100,CR28,Storytelling,Communication,3
+L100,CR29,Negotiation Basics,Communication,4
+L100,CR30,Writing Emails That Work,Communication,4
+L100,CR33,Sleep Better,Wellbeing,4
+L100,CR36,Guitar for Beginners,Creative,3
+L100,CR37,Music Theory,Creative,2
+L100,CR38,Video Editing,Creative,4
+L101,CR12,Figma for Beginners,Design,3
+L101,CR21,Spoken English,Languages,3
+L101,CR26,Public Speaking,Communication,4
+L101,CR27,Interview Skills,Communication,4
+L101,CR28,Storytelling,Communication,4
+L101,CR29,Negotiation Basics,Communication,5
+L101,CR32,Healthy Cooking,Wellbeing,3
+L101,CR35,Running for Beginners,Wellbeing,4
+L102,CR03,Statistics Made Simple,Data,2
+L102,CR10,Build a Mobile App,Coding,2
+L102,CR13,Typography,Design,3
+L102,CR14,Photo Editing,Design,1
+L102,CR26,Public Speaking,Communication,3
+L102,CR27,Interview Skills,Communication,3
+L102,CR28,Storytelling,Communication,3
+L102,CR29,Negotiation Basics,Communication,3
+L102,CR30,Writing Emails That Work,Communication,4
+L102,CR32,Healthy Cooking,Wellbeing,4
+L102,CR33,Sleep Better,Wellbeing,4
+L102,CR34,Mindful Study Habits,Wellbeing,4
+L102,CR35,Running for Beginners,Wellbeing,3
+L102,CR36,Guitar for Beginners,Creative,2
+L102,CR39,Photography Basics,Creative,3
+L103,CR07,Web Pages with HTML and CSS,Coding,2
+L103,CR11,Design Basics,Design,4
+L103,CR12,Figma for Beginners,Design,4
+L103,CR13,Typography,Design,3
+L103,CR14,Photo Editing,Design,4
+L103,CR19,Starting a Small Business,Business,3
+L103,CR21,Spoken English,Languages,3
+L103,CR32,Healthy Cooking,Wellbeing,2
+L103,CR33,Sleep Better,Wellbeing,2
+L103,CR34,Mindful Study Habits,Wellbeing,2
+L103,CR35,Running for Beginners,Wellbeing,2
+L103,CR36,Guitar for Beginners,Creative,4
+L103,CR37,Music Theory,Creative,5
+L103,CR38,Video Editing,Creative,4
+L103,CR39,Photography Basics,Creative,4
+L103,CR40,Creative Writing,Creative,4
+L104,CR11,Design Basics,Design,5
+L104,CR12,Figma for Beginners,Design,3
+L104,CR13,Typography,Design,4
+L104,CR14,Photo Editing,Design,4
+L104,CR36,Guitar for Beginners,Creative,3
+L104,CR39,Photography Basics,Creative,3
+L105,CR02,SQL for Beginners,Data,4
+L105,CR06,Intro to Programming,Coding,4
+L105,CR08,JavaScript Essentials,Coding,4
+L105,CR10,Build a Mobile App,Coding,5
+L105,CR12,Figma for Beginners,Design,3
+L105,CR16,Personal Finance,Business,3
+L105,CR17,Business Writing,Business,4
+L105,CR30,Writing Emails That Work,Communication,3
+L105,CR31,Yoga at Home,Wellbeing,4
+L105,CR32,Healthy Cooking,Wellbeing,5
+L105,CR33,Sleep Better,Wellbeing,5
+L105,CR34,Mindful Study Habits,Wellbeing,5
+L105,CR37,Music Theory,Creative,2
+L105,CR40,Creative Writing,Creative,4
+L106,CR01,Spreadsheet Basics,Data,3
+L106,CR02,SQL for Beginners,Data,4
+L106,CR06,Intro to Programming,Coding,4
+L106,CR08,JavaScript Essentials,Coding,5
+L106,CR09,Git and GitHub,Coding,4
+L106,CR10,Build a Mobile App,Coding,5
+L106,CR11,Design Basics,Design,3
+L106,CR16,Personal Finance,Business,4
+L106,CR18,Digital Marketing,Business,4
+L106,CR19,Starting a Small Business,Business,4
+L106,CR20,Excel for Business,Business,4
+L106,CR25,Hindi Grammar Refresher,Languages,4
+L106,CR28,Storytelling,Communication,3
+L106,CR33,Sleep Better,Wellbeing,3
+L106,CR37,Music Theory,Creative,3
+L107,CR01,Spreadsheet Basics,Data,3
+L107,CR02,SQL for Beginners,Data,4
+L107,CR03,Statistics Made Simple,Data,4
+L107,CR05,Python for Data,Data,4
+L107,CR06,Intro to Programming,Coding,4
+L107,CR07,Web Pages with HTML and CSS,Coding,3
+L107,CR09,Git and GitHub,Coding,5
+L107,CR10,Build a Mobile App,Coding,4
+L107,CR16,Personal Finance,Business,3
+L107,CR17,Business Writing,Business,3
+L107,CR21,Spoken English,Languages,3
+L107,CR27,Interview Skills,Communication,2
+L107,CR28,Storytelling,Communication,3
+L107,CR31,Yoga at Home,Wellbeing,3
+L107,CR32,Healthy Cooking,Wellbeing,3
+L107,CR33,Sleep Better,Wellbeing,3
+L107,CR35,Running for Beginners,Wellbeing,2
+L108,CR02,SQL for Beginners,Data,3
+L108,CR05,Python for Data,Data,3
+L108,CR12,Figma for Beginners,Design,2
+L108,CR16,Personal Finance,Business,4
+L108,CR17,Business Writing,Business,4
+L108,CR18,Digital Marketing,Business,3
+L108,CR19,Starting a Small Business,Business,5
+L108,CR20,Excel for Business,Business,2
+L108,CR24,Beginner French,Languages,3
+L108,CR26,Public Speaking,Communication,3
+L108,CR27,Interview Skills,Communication,4
+L108,CR28,Storytelling,Communication,4
+L108,CR29,Negotiation Basics,Communication,4
+L108,CR30,Writing Emails That Work,Communication,5
+L108,CR33,Sleep Better,Wellbeing,3
+L108,CR37,Music Theory,Creative,2
+L109,CR09,Git and GitHub,Coding,2
+L109,CR11,Design Basics,Design,4
+L109,CR12,Figma for Beginners,Design,3
+L109,CR13,Typography,Design,4
+L109,CR14,Photo Editing,Design,5
+L109,CR16,Personal Finance,Business,4
+L109,CR17,Business Writing,Business,4
+L109,CR18,Digital Marketing,Business,3
+L109,CR19,Starting a Small Business,Business,3
+L109,CR30,Writing Emails That Work,Communication,3
+L109,CR40,Creative Writing,Creative,2
+L110,CR14,Photo Editing,Design,4
+L110,CR22,Beginner German,Languages,3
+L110,CR31,Yoga at Home,Wellbeing,5
+L110,CR32,Healthy Cooking,Wellbeing,5
+L110,CR34,Mindful Study Habits,Wellbeing,5
+L110,CR35,Running for Beginners,Wellbeing,4
+L110,CR36,Guitar for Beginners,Creative,4
+L110,CR38,Video Editing,Creative,3
+L111,CR01,Spreadsheet Basics,Data,2
+L111,CR02,SQL for Beginners,Data,2
+L111,CR11,Design Basics,Design,5
+L111,CR13,Typography,Design,4
+L111,CR14,Photo Editing,Design,4
+L111,CR16,Personal Finance,Business,3
+L111,CR21,Spoken English,Languages,4
+L111,CR23,Beginner Japanese,Languages,5
+L111,CR24,Beginner French,Languages,4
+L111,CR26,Public Speaking,Communication,3
+L111,CR27,Interview Skills,Communication,3
+L111,CR28,Storytelling,Communication,1
+L111,CR35,Running for Beginners,Wellbeing,2
+L111,CR36,Guitar for Beginners,Creative,3
+L112,CR01,Spreadsheet Basics,Data,2
+L112,CR04,Data Visualisation,Data,3
+L112,CR12,Figma for Beginners,Design,2
+L112,CR13,Typography,Design,3
+L112,CR14,Photo Editing,Design,3
+L112,CR16,Personal Finance,Business,4
+L112,CR18,Digital Marketing,Business,3
+L112,CR19,Starting a Small Business,Business,4
+L112,CR20,Excel for Business,Business,3
+L112,CR21,Spoken English,Languages,2
+L112,CR22,Beginner German,Languages,2
+L112,CR23,Beginner Japanese,Languages,3
+L112,CR25,Hindi Grammar Refresher,Languages,3
+L112,CR27,Interview Skills,Communication,4
+L112,CR28,Storytelling,Communication,3
+L112,CR30,Writing Emails That Work,Communication,5
+L112,CR35,Running for Beginners,Wellbeing,1
+L112,CR37,Music Theory,Creative,2
+L113,CR02,SQL for Beginners,Data,3
+L113,CR07,Web Pages with HTML and CSS,Coding,1
+L113,CR09,Git and GitHub,Coding,3
+L113,CR11,Design Basics,Design,5
+L113,CR12,Figma for Beginners,Design,4
+L113,CR13,Typography,Design,4
+L113,CR14,Photo Editing,Design,4
+L113,CR20,Excel for Business,Business,2
+L113,CR22,Beginner German,Languages,1
+L113,CR25,Hindi Grammar Refresher,Languages,2
+L113,CR26,Public Speaking,Communication,2
+L113,CR28,Storytelling,Communication,2
+L113,CR29,Negotiation Basics,Communication,1
+L113,CR32,Healthy Cooking,Wellbeing,2
+L113,CR35,Running for Beginners,Wellbeing,2
+L113,CR37,Music Theory,Creative,4
+L113,CR38,Video Editing,Creative,4
+L113,CR40,Creative Writing,Creative,2
+L114,CR06,Intro to Programming,Coding,2
+L114,CR11,Design Basics,Design,4
+L114,CR16,Personal Finance,Business,4
+L114,CR17,Business Writing,Business,5
+L114,CR18,Digital Marketing,Business,3
+L114,CR19,Starting a Small Business,Business,5
+L114,CR20,Excel for Business,Business,4
+L114,CR26,Public Speaking,Communication,4
+L114,CR27,Interview Skills,Communication,4
+L114,CR29,Negotiation Basics,Communication,5
+L114,CR30,Writing Emails That Work,Communication,5
+L114,CR34,Mindful Study Habits,Wellbeing,4
+L115,CR01,Spreadsheet Basics,Data,3
+L115,CR03,Statistics Made Simple,Data,5
+L115,CR05,Python for Data,Data,4
+L115,CR06,Intro to Programming,Coding,4
+L115,CR07,Web Pages with HTML and CSS,Coding,4
+L115,CR09,Git and GitHub,Coding,3
+L115,CR10,Build a Mobile App,Coding,5
+L115,CR17,Business Writing,Business,2
+L115,CR21,Spoken English,Languages,3
+L115,CR22,Beginner German,Languages,3
+L115,CR24,Beginner French,Languages,3
+L115,CR27,Interview Skills,Communication,3
+L115,CR33,Sleep Better,Wellbeing,3
+L115,CR36,Guitar for Beginners,Creative,2
+L115,CR37,Music Theory,Creative,1
+L115,CR40,Creative Writing,Creative,3
+L116,CR11,Design Basics,Design,4
+L116,CR12,Figma for Beginners,Design,5
+L116,CR13,Typography,Design,4
+L116,CR15,Drawing for Beginners,Design,3
+L116,CR17,Business Writing,Business,3
+L116,CR37,Music Theory,Creative,4
+L117,CR07,Web Pages with HTML and CSS,Coding,3
+L117,CR12,Figma for Beginners,Design,3
+L117,CR14,Photo Editing,Design,4
+L117,CR19,Starting a Small Business,Business,4
+L117,CR20,Excel for Business,Business,2
+L117,CR21,Spoken English,Languages,5
+L117,CR22,Beginner German,Languages,4
+L117,CR23,Beginner Japanese,Languages,5
+L117,CR24,Beginner French,Languages,5
+L117,CR25,Hindi Grammar Refresher,Languages,5
+L117,CR26,Public Speaking,Communication,3
+L117,CR27,Interview Skills,Communication,4
+L117,CR28,Storytelling,Communication,4
+L117,CR29,Negotiation Basics,Communication,3
+L117,CR30,Writing Emails That Work,Communication,5
+L117,CR31,Yoga at Home,Wellbeing,3
+L117,CR33,Sleep Better,Wellbeing,3
+L117,CR36,Guitar for Beginners,Creative,2
+L118,CR01,Spreadsheet Basics,Data,2
+L118,CR21,Spoken English,Languages,4
+L118,CR25,Hindi Grammar Refresher,Languages,5
+L118,CR26,Public Speaking,Communication,3
+L118,CR27,Interview Skills,Communication,4
+L118,CR29,Negotiation Basics,Communication,4
+L118,CR30,Writing Emails That Work,Communication,4
+L118,CR40,Creative Writing,Creative,2
+L119,CR02,SQL for Beginners,Data,4
+L119,CR06,Intro to Programming,Coding,2
+L119,CR07,Web Pages with HTML and CSS,Coding,2
+L119,CR12,Figma for Beginners,Design,2
+L119,CR21,Spoken English,Languages,3
+L119,CR22,Beginner German,Languages,3
+L119,CR23,Beginner Japanese,Languages,4
+L119,CR24,Beginner French,Languages,4
+L119,CR25,Hindi Grammar Refresher,Languages,4
+L119,CR26,Public Speaking,Communication,2
+L119,CR28,Storytelling,Communication,2
+L119,CR29,Negotiation Basics,Communication,3
+L119,CR30,Writing Emails That Work,Communication,3
+L119,CR32,Healthy Cooking,Wellbeing,3
+L119,CR33,Sleep Better,Wellbeing,2
+L119,CR34,Mindful Study Habits,Wellbeing,3
+L119,CR36,Guitar for Beginners,Creative,2
+L119,CR38,Video Editing,Creative,2
+L120,CR03,Statistics Made Simple,Data,2
+L120,CR11,Design Basics,Design,5
+L120,CR12,Figma for Beginners,Design,5
+L120,CR13,Typography,Design,5
+L120,CR14,Photo Editing,Design,4
+L120,CR15,Drawing for Beginners,Design,3
+L120,CR17,Business Writing,Business,3
+L120,CR19,Starting a Small Business,Business,4
+L120,CR24,Beginner French,Languages,3
+L120,CR26,Public Speaking,Communication,1
+L120,CR36,Guitar for Beginners,Creative,3
+L120,CR37,Music Theory,Creative,4
+L120,CR39,Photography Basics,Creative,4
+L120,CR40,Creative Writing,Creative,3
+L121,CR04,Data Visualisation,Data,2
+L121,CR17,Business Writing,Business,2
+L121,CR26,Public Speaking,Communication,2
+L121,CR30,Writing Emails That Work,Communication,3
+L121,CR32,Healthy Cooking,Wellbeing,5
+L121,CR33,Sleep Better,Wellbeing,4
+L121,CR34,Mindful Study Habits,Wellbeing,5
+L121,CR35,Running for Beginners,Wellbeing,3
+L121,CR37,Music Theory,Creative,4
+L121,CR38,Video Editing,Creative,5
+L121,CR40,Creative Writing,Creative,3
+L122,CR06,Intro to Programming,Coding,3
+L122,CR09,Git and GitHub,Coding,2
+L122,CR11,Design Basics,Design,5
+L122,CR12,Figma for Beginners,Design,3
+L122,CR14,Photo Editing,Design,3
+L122,CR19,Starting a Small Business,Business,2
+L122,CR21,Spoken English,Languages,3
+L122,CR26,Public Speaking,Communication,3
+L122,CR27,Interview Skills,Communication,4
+L122,CR28,Storytelling,Communication,4
+L122,CR29,Negotiation Basics,Communication,4
+L122,CR30,Writing Emails That Work,Communication,5
+L122,CR33,Sleep Better,Wellbeing,2
+L122,CR36,Guitar for Beginners,Creative,3
+L122,CR39,Photography Basics,Creative,4
+L123,CR21,Spoken English,Languages,3
+L123,CR22,Beginner German,Languages,4
+L123,CR23,Beginner Japanese,Languages,4
+L123,CR25,Hindi Grammar Refresher,Languages,5
+L123,CR26,Public Speaking,Communication,3
+L123,CR27,Interview Skills,Communication,5
+L123,CR28,Storytelling,Communication,3
+L123,CR29,Negotiation Basics,Communication,4
+L123,CR30,Writing Emails That Work,Communication,4
+L124,CR05,Python for Data,Data,4
+L124,CR07,Web Pages with HTML and CSS,Coding,4
+L124,CR16,Personal Finance,Business,4
+L124,CR31,Yoga at Home,Wellbeing,5
+L124,CR33,Sleep Better,Wellbeing,4
+L124,CR35,Running for Beginners,Wellbeing,4
+L124,CR36,Guitar for Beginners,Creative,4
+L124,CR37,Music Theory,Creative,4
+L124,CR38,Video Editing,Creative,4
+L124,CR39,Photography Basics,Creative,4
+L125,CR01,Spreadsheet Basics,Data,2
+L125,CR02,SQL for Beginners,Data,3
+L125,CR16,Personal Finance,Business,5
+L125,CR19,Starting a Small Business,Business,5
+L125,CR27,Interview Skills,Communication,5
+L125,CR28,Storytelling,Communication,5
+L125,CR29,Negotiation Basics,Communication,4
+L125,CR30,Writing Emails That Work,Communication,4
+L126,CR05,Python for Data,Data,3
+L126,CR11,Design Basics,Design,4
+L126,CR12,Figma for Beginners,Design,5
+L126,CR14,Photo Editing,Design,4
+L126,CR21,Spoken English,Languages,1
+L126,CR28,Storytelling,Communication,1
+L126,CR33,Sleep Better,Wellbeing,2
+L126,CR36,Guitar for Beginners,Creative,3
+L126,CR37,Music Theory,Creative,4
+L127,CR12,Figma for Beginners,Design,3
+L127,CR13,Typography,Design,3
+L127,CR20,Excel for Business,Business,4
+L127,CR21,Spoken English,Languages,3
+L127,CR26,Public Speaking,Communication,3
+L127,CR27,Interview Skills,Communication,3
+L127,CR28,Storytelling,Communication,3
+L127,CR31,Yoga at Home,Wellbeing,4
+L127,CR32,Healthy Cooking,Wellbeing,5
+L127,CR33,Sleep Better,Wellbeing,4
+L127,CR34,Mindful Study Habits,Wellbeing,4
+L127,CR35,Running for Beginners,Wellbeing,5
+L127,CR36,Guitar for Beginners,Creative,5
+L127,CR37,Music Theory,Creative,4
+L127,CR40,Creative Writing,Creative,3
+L128,CR01,Spreadsheet Basics,Data,3
+L128,CR06,Intro to Programming,Coding,3
+L128,CR07,Web Pages with HTML and CSS,Coding,2
+L128,CR08,JavaScript Essentials,Coding,3
+L128,CR09,Git and GitHub,Coding,2
+L128,CR11,Design Basics,Design,4
+L128,CR12,Figma for Beginners,Design,4
+L128,CR13,Typography,Design,3
+L128,CR14,Photo Editing,Design,4
+L128,CR15,Drawing for Beginners,Design,4
+L128,CR28,Storytelling,Communication,3
+L128,CR36,Guitar for Beginners,Creative,3
+L128,CR37,Music Theory,Creative,4
+L128,CR38,Video Editing,Creative,4
+L129,CR03,Statistics Made Simple,Data,4
+L129,CR08,JavaScript Essentials,Coding,4
+L129,CR17,Business Writing,Business,4
+L129,CR18,Digital Marketing,Business,4
+L129,CR19,Starting a Small Business,Business,4
+L129,CR26,Public Speaking,Communication,3
+L129,CR27,Interview Skills,Communication,5
+L129,CR28,Storytelling,Communication,4
+L129,CR29,Negotiation Basics,Communication,4
+L129,CR30,Writing Emails That Work,Communication,5
+L130,CR01,Spreadsheet Basics,Data,3
+L130,CR02,SQL for Beginners,Data,3
+L130,CR06,Intro to Programming,Coding,4
+L130,CR07,Web Pages with HTML and CSS,Coding,3
+L130,CR08,JavaScript Essentials,Coding,4
+L130,CR10,Build a Mobile App,Coding,5
+L130,CR23,Beginner Japanese,Languages,3
+L130,CR26,Public Speaking,Communication,1
+L130,CR32,Healthy Cooking,Wellbeing,3
+L131,CR02,SQL for Beginners,Data,3
+L131,CR06,Intro to Programming,Coding,2
+L131,CR08,JavaScript Essentials,Coding,4
+L131,CR16,Personal Finance,Business,4
+L131,CR19,Starting a Small Business,Business,5
+L131,CR21,Spoken English,Languages,3
+L131,CR22,Beginner German,Languages,5
+L131,CR23,Beginner Japanese,Languages,5
+L131,CR25,Hindi Grammar Refresher,Languages,5
+L131,CR26,Public Speaking,Communication,3
+L131,CR27,Interview Skills,Communication,3
+L131,CR30,Writing Emails That Work,Communication,3
+L131,CR35,Running for Beginners,Wellbeing,2
+L131,CR37,Music Theory,Creative,4
+L132,CR05,Python for Data,Data,3
+L132,CR12,Figma for Beginners,Design,3
+L132,CR16,Personal Finance,Business,2
+L132,CR18,Digital Marketing,Business,2
+L132,CR25,Hindi Grammar Refresher,Languages,3
+L132,CR26,Public Speaking,Communication,3
+L132,CR27,Interview Skills,Communication,4
+L132,CR28,Storytelling,Communication,3
+L132,CR29,Negotiation Basics,Communication,4
+L132,CR32,Healthy Cooking,Wellbeing,5
+L132,CR33,Sleep Better,Wellbeing,5
+L132,CR34,Mindful Study Habits,Wellbeing,5
+L132,CR35,Running for Beginners,Wellbeing,4
+L132,CR39,Photography Basics,Creative,3
+L133,CR09,Git and GitHub,Coding,4
+L133,CR11,Design Basics,Design,5
+L133,CR13,Typography,Design,2
+L133,CR17,Business Writing,Business,5
+L133,CR23,Beginner Japanese,Languages,3
+L133,CR26,Public Speaking,Communication,4
+L133,CR27,Interview Skills,Communication,5
+L133,CR28,Storytelling,Communication,5
+L133,CR30,Writing Emails That Work,Communication,5
+L133,CR39,Photography Basics,Creative,4
+L134,CR06,Intro to Programming,Coding,3
+L134,CR11,Design Basics,Design,2
+L134,CR15,Drawing for Beginners,Design,3
+L134,CR16,Personal Finance,Business,5
+L134,CR17,Business Writing,Business,5
+L134,CR19,Starting a Small Business,Business,4
+L134,CR21,Spoken English,Languages,2
+L134,CR24,Beginner French,Languages,4
+L134,CR26,Public Speaking,Communication,4
+L134,CR27,Interview Skills,Communication,5
+L134,CR28,Storytelling,Communication,3
+L134,CR29,Negotiation Basics,Communication,5
+L134,CR30,Writing Emails That Work,Communication,5
+L134,CR32,Healthy Cooking,Wellbeing,3
+L134,CR34,Mindful Study Habits,Wellbeing,4
+L134,CR36,Guitar for Beginners,Creative,3
+L135,CR06,Intro to Programming,Coding,2
+L135,CR14,Photo Editing,Design,2
+L135,CR16,Personal Finance,Business,4
+L135,CR17,Business Writing,Business,4
+L135,CR19,Starting a Small Business,Business,4
+L135,CR26,Public Speaking,Communication,4
+L135,CR27,Interview Skills,Communication,4
+L135,CR28,Storytelling,Communication,4
+L135,CR29,Negotiation Basics,Communication,5
+L135,CR30,Writing Emails That Work,Communication,4
+L135,CR35,Running for Beginners,Wellbeing,3
+L136,CR06,Intro to Programming,Coding,2
+L136,CR09,Git and GitHub,Coding,3
+L136,CR11,Design Basics,Design,4
+L136,CR12,Figma for Beginners,Design,4
+L136,CR14,Photo Editing,Design,4
+L136,CR15,Drawing for Beginners,Design,5
+L136,CR30,Writing Emails That Work,Communication,3
+L136,CR33,Sleep Better,Wellbeing,3
+L136,CR34,Mindful Study Habits,Wellbeing,3
+L136,CR35,Running for Beginners,Wellbeing,3
+L136,CR36,Guitar for Beginners,Creative,4
+L136,CR37,Music Theory,Creative,4
+L136,CR38,Video Editing,Creative,5
+L136,CR39,Photography Basics,Creative,4
+L136,CR40,Creative Writing,Creative,4
+L137,CR11,Design Basics,Design,4
+L137,CR16,Personal Finance,Business,5
+L137,CR18,Digital Marketing,Business,3
+L137,CR20,Excel for Business,Business,3
+L137,CR28,Storytelling,Communication,5
+L137,CR29,Negotiation Basics,Communication,4
+L137,CR30,Writing Emails That Work,Communication,5
+L137,CR39,Photography Basics,Creative,3
+L138,CR06,Intro to Programming,Coding,2
+L138,CR08,JavaScript Essentials,Coding,3
+L138,CR14,Photo Editing,Design,3
+L138,CR26,Public Speaking,Communication,3
+L138,CR27,Interview Skills,Communication,5
+L138,CR29,Negotiation Basics,Communication,3
+L138,CR30,Writing Emails That Work,Communication,3
+L138,CR31,Yoga at Home,Wellbeing,4
+L138,CR32,Healthy Cooking,Wellbeing,5
+L138,CR33,Sleep Better,Wellbeing,5
+L138,CR34,Mindful Study Habits,Wellbeing,5
+L138,CR35,Running for Beginners,Wellbeing,4
+L138,CR36,Guitar for Beginners,Creative,3
+L138,CR37,Music Theory,Creative,2
+L138,CR39,Photography Basics,Creative,3
+L139,CR02,SQL for Beginners,Data,3
+L139,CR16,Personal Finance,Business,4
+L139,CR18,Digital Marketing,Business,3
+L139,CR19,Starting a Small Business,Business,4
+L139,CR26,Public Speaking,Communication,5
+L139,CR27,Interview Skills,Communication,4
+L139,CR28,Storytelling,Communication,4
+L139,CR29,Negotiation Basics,Communication,5
+L139,CR30,Writing Emails That Work,Communication,5
+L139,CR37,Music Theory,Creative,3
+L140,CR01,Spreadsheet Basics,Data,5
+L140,CR02,SQL for Beginners,Data,3
+L140,CR05,Python for Data,Data,4
+L140,CR06,Intro to Programming,Coding,4
+L140,CR07,Web Pages with HTML and CSS,Coding,5
+L140,CR08,JavaScript Essentials,Coding,5
+L140,CR16,Personal Finance,Business,4
+L140,CR23,Beginner Japanese,Languages,4
+L140,CR27,Interview Skills,Communication,3
+L140,CR35,Running for Beginners,Wellbeing,3
+L141,CR01,Spreadsheet Basics,Data,3
+L141,CR12,Figma for Beginners,Design,4
+L141,CR14,Photo Editing,Design,4
+L141,CR15,Drawing for Beginners,Design,5
+L141,CR28,Storytelling,Communication,3
+L141,CR39,Photography Basics,Creative,4
+L142,CR06,Intro to Programming,Coding,2
+L142,CR11,Design Basics,Design,4
+L142,CR14,Photo Editing,Design,3
+L142,CR19,Starting a Small Business,Business,3
+L142,CR22,Beginner German,Languages,2
+L142,CR26,Public Speaking,Communication,3
+L142,CR27,Interview Skills,Communication,5
+L142,CR28,Storytelling,Communication,4
+L142,CR30,Writing Emails That Work,Communication,5
+L142,CR38,Video Editing,Creative,4
+L142,CR40,Creative Writing,Creative,1
+L143,CR06,Intro to Programming,Coding,5
+L143,CR07,Web Pages with HTML and CSS,Coding,4
+L143,CR08,JavaScript Essentials,Coding,5
+L143,CR09,Git and GitHub,Coding,4
+L143,CR10,Build a Mobile App,Coding,5
+L143,CR11,Design Basics,Design,4
+L143,CR12,Figma for Beginners,Design,4
+L143,CR13,Typography,Design,3
+L143,CR14,Photo Editing,Design,4
+L143,CR15,Drawing for Beginners,Design,2
+L143,CR19,Starting a Small Business,Business,3
+L143,CR25,Hindi Grammar Refresher,Languages,3
+L143,CR26,Public Speaking,Communication,1
+L143,CR32,Healthy Cooking,Wellbeing,5
+L143,CR35,Running for Beginners,Wellbeing,2
+L143,CR38,Video Editing,Creative,3
+L143,CR40,Creative Writing,Creative,1
+L144,CR02,SQL for Beginners,Data,3
+L144,CR09,Git and GitHub,Coding,3
+L144,CR11,Design Basics,Design,5
+L144,CR12,Figma for Beginners,Design,4
+L144,CR13,Typography,Design,5
+L144,CR14,Photo Editing,Design,4
+L144,CR15,Drawing for Beginners,Design,5
+L144,CR17,Business Writing,Business,3
+L144,CR20,Excel for Business,Business,4
+L144,CR21,Spoken English,Languages,5
+L144,CR23,Beginner Japanese,Languages,5
+L144,CR24,Beginner French,Languages,5
+L144,CR26,Public Speaking,Communication,2
+L144,CR31,Yoga at Home,Wellbeing,4
+L144,CR33,Sleep Better,Wellbeing,5
+L144,CR36,Guitar for Beginners,Creative,3
+L145,CR05,Python for Data,Data,3
+L145,CR11,Design Basics,Design,4
+L145,CR12,Figma for Beginners,Design,4
+L145,CR13,Typography,Design,5
+L145,CR16,Personal Finance,Business,4
+L145,CR18,Digital Marketing,Business,4
+L145,CR21,Spoken English,Languages,3
+L145,CR26,Public Speaking,Communication,2
+L145,CR32,Healthy Cooking,Wellbeing,3
+L146,CR01,Spreadsheet Basics,Data,3
+L146,CR02,SQL for Beginners,Data,5
+L146,CR05,Python for Data,Data,5
+L146,CR21,Spoken English,Languages,3
+L146,CR22,Beginner German,Languages,4
+L146,CR25,Hindi Grammar Refresher,Languages,4
+L146,CR32,Healthy Cooking,Wellbeing,4
+L147,CR01,Spreadsheet Basics,Data,4
+L147,CR02,SQL for Beginners,Data,5
+L147,CR03,Statistics Made Simple,Data,4
+L147,CR04,Data Visualisation,Data,5
+L147,CR05,Python for Data,Data,4
+L147,CR08,JavaScript Essentials,Coding,3
+L147,CR20,Excel for Business,Business,3
+L147,CR30,Writing Emails That Work,Communication,3
+L147,CR31,Yoga at Home,Wellbeing,4
+L147,CR36,Guitar for Beginners,Creative,4
+L148,CR01,Spreadsheet Basics,Data,3
+L148,CR03,Statistics Made Simple,Data,2
+L148,CR09,Git and GitHub,Coding,2
+L148,CR10,Build a Mobile App,Coding,3
+L148,CR11,Design Basics,Design,3
+L148,CR13,Typography,Design,2
+L148,CR16,Personal Finance,Business,3
+L148,CR19,Starting a Small Business,Business,3
+L148,CR20,Excel for Business,Business,3
+L148,CR24,Beginner French,Languages,4
+L148,CR31,Yoga at Home,Wellbeing,5
+L148,CR32,Healthy Cooking,Wellbeing,5
+L148,CR33,Sleep Better,Wellbeing,4
+L148,CR34,Mindful Study Habits,Wellbeing,4
+L148,CR35,Running for Beginners,Wellbeing,5
+L148,CR36,Guitar for Beginners,Creative,3
+L148,CR39,Photography Basics,Creative,1
+L149,CR07,Web Pages with HTML and CSS,Coding,5
+L149,CR08,JavaScript Essentials,Coding,4
+L149,CR09,Git and GitHub,Coding,4
+L149,CR12,Figma for Beginners,Design,4
+L149,CR13,Typography,Design,4
+L149,CR14,Photo Editing,Design,4
+L149,CR15,Drawing for Beginners,Design,4
+L149,CR21,Spoken English,Languages,1
+L149,CR22,Beginner German,Languages,3
+L150,CR05,Python for Data,Data,3
+L150,CR06,Intro to Programming,Coding,3
+L150,CR12,Figma for Beginners,Design,3
+L150,CR17,Business Writing,Business,2
+L150,CR19,Starting a Small Business,Business,4
+L150,CR26,Public Speaking,Communication,4
+L150,CR27,Interview Skills,Communication,4
+L150,CR32,Healthy Cooking,Wellbeing,5
+L150,CR33,Sleep Better,Wellbeing,4
+L150,CR35,Running for Beginners,Wellbeing,5
+L151,CR14,Photo Editing,Design,3
+L151,CR20,Excel for Business,Business,2
+L151,CR22,Beginner German,Languages,2
+L151,CR23,Beginner Japanese,Languages,2
+L151,CR26,Public Speaking,Communication,3
+L151,CR27,Interview Skills,Communication,5
+L151,CR28,Storytelling,Communication,5
+L151,CR29,Negotiation Basics,Communication,4
+L151,CR30,Writing Emails That Work,Communication,4
+L151,CR36,Guitar for Beginners,Creative,3
+L151,CR37,Music Theory,Creative,4
+L152,CR11,Design Basics,Design,5
+L152,CR13,Typography,Design,5
+L152,CR15,Drawing for Beginners,Design,5
+L152,CR17,Business Writing,Business,3
+L152,CR24,Beginner French,Languages,3
+L152,CR27,Interview Skills,Communication,3
+L153,CR02,SQL for Beginners,Data,3
+L153,CR03,Statistics Made Simple,Data,5
+L153,CR04,Data Visualisation,Data,5
+L153,CR05,Python for Data,Data,5
+L153,CR06,Intro to Programming,Coding,4
+L153,CR07,Web Pages with HTML and CSS,Coding,3
+L153,CR08,JavaScript Essentials,Coding,4
+L153,CR09,Git and GitHub,Coding,4
+L153,CR23,Beginner Japanese,Languages,3
+L153,CR30,Writing Emails That Work,Communication,4
+L153,CR34,Mindful Study Habits,Wellbeing,2
+L153,CR36,Guitar for Beginners,Creative,2
+L153,CR37,Music Theory,Creative,2
+L154,CR03,Statistics Made Simple,Data,2
+L154,CR06,Intro to Programming,Coding,5
+L154,CR07,Web Pages with HTML and CSS,Coding,4
+L154,CR08,JavaScript Essentials,Coding,5
+L154,CR10,Build a Mobile App,Coding,5
+L154,CR12,Figma for Beginners,Design,3
+L154,CR19,Starting a Small Business,Business,2
+L154,CR24,Beginner French,Languages,3
+L154,CR26,Public Speaking,Communication,2
+L154,CR32,Healthy Cooking,Wellbeing,4
+L154,CR34,Mindful Study Habits,Wellbeing,3
+L154,CR37,Music Theory,Creative,2
+L154,CR38,Video Editing,Creative,3
+L154,CR39,Photography Basics,Creative,3
+L154,CR40,Creative Writing,Creative,2
+L155,CR01,Spreadsheet Basics,Data,4
+L155,CR02,SQL for Beginners,Data,4
+L155,CR03,Statistics Made Simple,Data,4
+L155,CR05,Python for Data,Data,5
+L155,CR06,Intro to Programming,Coding,4
+L155,CR08,JavaScript Essentials,Coding,3
+L155,CR09,Git and GitHub,Coding,3
+L155,CR10,Build a Mobile App,Coding,4
+L155,CR19,Starting a Small Business,Business,2
+L155,CR22,Beginner German,Languages,2
+L155,CR24,Beginner French,Languages,3
+L155,CR29,Negotiation Basics,Communication,3
+L155,CR30,Writing Emails That Work,Communication,3
+L155,CR31,Yoga at Home,Wellbeing,3
+L155,CR35,Running for Beginners,Wellbeing,2
+L156,CR01,Spreadsheet Basics,Data,2
+L156,CR06,Intro to Programming,Coding,3
+L156,CR07,Web Pages with HTML and CSS,Coding,2
+L156,CR12,Figma for Beginners,Design,3
+L156,CR14,Photo Editing,Design,3
+L156,CR18,Digital Marketing,Business,1
+L156,CR20,Excel for Business,Business,1
+L156,CR23,Beginner Japanese,Languages,3
+L156,CR25,Hindi Grammar Refresher,Languages,4
+L156,CR26,Public Speaking,Communication,3
+L156,CR27,Interview Skills,Communication,5
+L156,CR28,Storytelling,Communication,4
+L156,CR29,Negotiation Basics,Communication,5
+L156,CR30,Writing Emails That Work,Communication,5
+L156,CR33,Sleep Better,Wellbeing,1
+L156,CR36,Guitar for Beginners,Creative,4
+L156,CR37,Music Theory,Creative,4
+L156,CR40,Creative Writing,Creative,3
+L157,CR01,Spreadsheet Basics,Data,2
+L157,CR06,Intro to Programming,Coding,2
+L157,CR12,Figma for Beginners,Design,3
+L157,CR31,Yoga at Home,Wellbeing,5
+L157,CR33,Sleep Better,Wellbeing,5
+L157,CR34,Mindful Study Habits,Wellbeing,5
+L157,CR35,Running for Beginners,Wellbeing,5
+L157,CR36,Guitar for Beginners,Creative,5
+L157,CR38,Video Editing,Creative,5
+L158,CR02,SQL for Beginners,Data,2
+L158,CR21,Spoken English,Languages,2
+L158,CR34,Mindful Study Habits,Wellbeing,5
+L158,CR36,Guitar for Beginners,Creative,4
+L158,CR37,Music Theory,Creative,2
+L158,CR39,Photography Basics,Creative,4
+L159,CR04,Data Visualisation,Data,2
+L159,CR11,Design Basics,Design,5
+L159,CR12,Figma for Beginners,Design,4
+L159,CR14,Photo Editing,Design,4
+L159,CR18,Digital Marketing,Business,4
+L159,CR33,Sleep Better,Wellbeing,4
+L160,CR02,SQL for Beginners,Data,4
+L160,CR03,Statistics Made Simple,Data,4
+L160,CR05,Python for Data,Data,3
+L160,CR13,Typography,Design,4
+L160,CR19,Starting a Small Business,Business,4
+L160,CR30,Writing Emails That Work,Communication,3
+L160,CR32,Healthy Cooking,Wellbeing,5
+L160,CR33,Sleep Better,Wellbeing,4
+L160,CR34,Mindful Study Habits,Wellbeing,5
+L160,CR35,Running for Beginners,Wellbeing,3
+L160,CR36,Guitar for Beginners,Creative,4
+L160,CR40,Creative Writing,Creative,5
+L161,CR28,Storytelling,Communication,4
+L161,CR31,Yoga at Home,Wellbeing,5
+L161,CR32,Healthy Cooking,Wellbeing,5
+L161,CR33,Sleep Better,Wellbeing,4
+L161,CR35,Running for Beginners,Wellbeing,3
+L161,CR36,Guitar for Beginners,Creative,3
+L161,CR39,Photography Basics,Creative,4
+L162,CR03,Statistics Made Simple,Data,4
+L162,CR05,Python for Data,Data,4
+L162,CR16,Personal Finance,Business,3
+L162,CR26,Public Speaking,Communication,4
+L162,CR27,Interview Skills,Communication,4
+L162,CR29,Negotiation Basics,Communication,4
+L162,CR30,Writing Emails That Work,Communication,4
+L162,CR33,Sleep Better,Wellbeing,2
+L163,CR01,Spreadsheet Basics,Data,4
+L163,CR05,Python for Data,Data,5
+L163,CR08,JavaScript Essentials,Coding,4
+L163,CR12,Figma for Beginners,Design,2
+L163,CR17,Business Writing,Business,4
+L163,CR24,Beginner French,Languages,4
+L163,CR32,Healthy Cooking,Wellbeing,5
+L163,CR33,Sleep Better,Wellbeing,4
+L163,CR35,Running for Beginners,Wellbeing,5
+L163,CR39,Photography Basics,Creative,3
+L164,CR06,Intro to Programming,Coding,4
+L164,CR08,JavaScript Essentials,Coding,5
+L164,CR09,Git and GitHub,Coding,4
+L164,CR11,Design Basics,Design,3
+L164,CR13,Typography,Design,3
+L164,CR14,Photo Editing,Design,3
+L164,CR16,Personal Finance,Business,3
+L164,CR22,Beginner German,Languages,2
+L164,CR23,Beginner Japanese,Languages,4
+L164,CR27,Interview Skills,Communication,4
+L164,CR30,Writing Emails That Work,Communication,4
+L164,CR34,Mindful Study Habits,Wellbeing,4
+L164,CR35,Running for Beginners,Wellbeing,3
+L164,CR36,Guitar for Beginners,Creative,5
+L164,CR37,Music Theory,Creative,5
+L164,CR38,Video Editing,Creative,5
+L164,CR39,Photography Basics,Creative,5
+L164,CR40,Creative Writing,Creative,4
+L165,CR03,Statistics Made Simple,Data,3
+L165,CR05,Python for Data,Data,3
+L165,CR16,Personal Finance,Business,5
+L165,CR17,Business Writing,Business,4
+L165,CR19,Starting a Small Business,Business,4
+L165,CR20,Excel for Business,Business,3
+L165,CR23,Beginner Japanese,Languages,5
+L165,CR26,Public Speaking,Communication,3
+L165,CR28,Storytelling,Communication,4
+L165,CR29,Negotiation Basics,Communication,4
+L165,CR30,Writing Emails That Work,Communication,4
+L165,CR35,Running for Beginners,Wellbeing,3
+L166,CR01,Spreadsheet Basics,Data,4
+L166,CR02,SQL for Beginners,Data,5
+L166,CR03,Statistics Made Simple,Data,5
+L166,CR04,Data Visualisation,Data,5
+L166,CR05,Python for Data,Data,5
+L166,CR06,Intro to Programming,Coding,4
+L166,CR07,Web Pages with HTML and CSS,Coding,4
+L166,CR08,JavaScript Essentials,Coding,4
+L166,CR09,Git and GitHub,Coding,5
+L166,CR10,Build a Mobile App,Coding,4
+L166,CR11,Design Basics,Design,4
+L166,CR16,Personal Finance,Business,3
+L166,CR20,Excel for Business,Business,2
+L166,CR34,Mindful Study Habits,Wellbeing,3
+L166,CR36,Guitar for Beginners,Creative,3
+L166,CR39,Photography Basics,Creative,5
+L167,CR05,Python for Data,Data,3
+L167,CR07,Web Pages with HTML and CSS,Coding,2
+L167,CR11,Design Basics,Design,4
+L167,CR14,Photo Editing,Design,2
+L167,CR15,Drawing for Beginners,Design,2
+L167,CR21,Spoken English,Languages,3
+L167,CR22,Beginner German,Languages,4
+L167,CR24,Beginner French,Languages,5
+L167,CR25,Hindi Grammar Refresher,Languages,4
+L167,CR26,Public Speaking,Communication,5
+L167,CR27,Interview Skills,Communication,4
+L167,CR28,Storytelling,Communication,4
+L167,CR30,Writing Emails That Work,Communication,4
+L167,CR34,Mindful Study Habits,Wellbeing,3
+L168,CR06,Intro to Programming,Coding,3
+L168,CR08,JavaScript Essentials,Coding,3
+L168,CR11,Design Basics,Design,5
+L168,CR12,Figma for Beginners,Design,4
+L168,CR13,Typography,Design,4
+L168,CR14,Photo Editing,Design,4
+L168,CR26,Public Speaking,Communication,3
+L168,CR28,Storytelling,Communication,3
+L168,CR30,Writing Emails That Work,Communication,3
+L168,CR35,Running for Beginners,Wellbeing,2
+L169,CR01,Spreadsheet Basics,Data,4
+L169,CR02,SQL for Beginners,Data,5
+L169,CR03,Statistics Made Simple,Data,5
+L169,CR04,Data Visualisation,Data,4
+L169,CR05,Python for Data,Data,5
+L169,CR06,Intro to Programming,Coding,3
+L169,CR08,JavaScript Essentials,Coding,5
+L169,CR09,Git and GitHub,Coding,4
+L169,CR21,Spoken English,Languages,3
+L169,CR23,Beginner Japanese,Languages,4
+L169,CR26,Public Speaking,Communication,2
+L169,CR29,Negotiation Basics,Communication,3
+L169,CR33,Sleep Better,Wellbeing,3
+L169,CR37,Music Theory,Creative,3
+L170,CR01,Spreadsheet Basics,Data,4
+L170,CR02,SQL for Beginners,Data,3
+L170,CR03,Statistics Made Simple,Data,4
+L170,CR05,Python for Data,Data,4
+L170,CR14,Photo Editing,Design,2
+L170,CR17,Business Writing,Business,4
+L170,CR21,Spoken English,Languages,2
+L170,CR24,Beginner French,Languages,3
+L170,CR27,Interview Skills,Communication,4
+L170,CR33,Sleep Better,Wellbeing,4
+L170,CR36,Guitar for Beginners,Creative,5
+L170,CR38,Video Editing,Creative,5
+L170,CR39,Photography Basics,Creative,4
+L170,CR40,Creative Writing,Creative,4
+L171,CR03,Statistics Made Simple,Data,4
+L171,CR05,Python for Data,Data,3
+L171,CR14,Photo Editing,Design,3
+L171,CR15,Drawing for Beginners,Design,3
+L171,CR16,Personal Finance,Business,4
+L171,CR17,Business Writing,Business,4
+L171,CR18,Digital Marketing,Business,4
+L171,CR19,Starting a Small Business,Business,5
+L171,CR24,Beginner French,Languages,2
+L171,CR26,Public Speaking,Communication,4
+L171,CR28,Storytelling,Communication,5
+L171,CR29,Negotiation Basics,Communication,3
+L171,CR30,Writing Emails That Work,Communication,4
+L171,CR31,Yoga at Home,Wellbeing,2
+L171,CR32,Healthy Cooking,Wellbeing,3
+L171,CR33,Sleep Better,Wellbeing,2
+L172,CR01,Spreadsheet Basics,Data,4
+L172,CR05,Python for Data,Data,5
+L172,CR06,Intro to Programming,Coding,3
+L172,CR26,Public Speaking,Communication,3
+L172,CR28,Storytelling,Communication,5
+L172,CR30,Writing Emails That Work,Communication,4
+L172,CR31,Yoga at Home,Wellbeing,3
+L173,CR01,Spreadsheet Basics,Data,3
+L173,CR02,SQL for Beginners,Data,4
+L173,CR03,Statistics Made Simple,Data,3
+L173,CR05,Python for Data,Data,5
+L173,CR11,Design Basics,Design,4
+L173,CR12,Figma for Beginners,Design,4
+L173,CR13,Typography,Design,4
+L173,CR14,Photo Editing,Design,4
+L173,CR15,Drawing for Beginners,Design,3
+L173,CR17,Business Writing,Business,3
+L173,CR20,Excel for Business,Business,2
+L173,CR29,Negotiation Basics,Communication,3
+L173,CR30,Writing Emails That Work,Communication,3
+L173,CR34,Mindful Study Habits,Wellbeing,3
+L173,CR37,Music Theory,Creative,2
+L174,CR02,SQL for Beginners,Data,4
+L174,CR03,Statistics Made Simple,Data,4
+L174,CR04,Data Visualisation,Data,5
+L174,CR05,Python for Data,Data,4
+L174,CR09,Git and GitHub,Coding,3
+L174,CR12,Figma for Beginners,Design,2
+L174,CR16,Personal Finance,Business,2
+L174,CR23,Beginner Japanese,Languages,2
+L174,CR28,Storytelling,Communication,3
+L175,CR11,Design Basics,Design,5
+L175,CR12,Figma for Beginners,Design,3
+L175,CR13,Typography,Design,4
+L175,CR14,Photo Editing,Design,4
+L175,CR15,Drawing for Beginners,Design,4
+L175,CR24,Beginner French,Languages,2
+L175,CR27,Interview Skills,Communication,2
+L175,CR35,Running for Beginners,Wellbeing,1
+L175,CR36,Guitar for Beginners,Creative,5
+L175,CR37,Music Theory,Creative,5
+L175,CR38,Video Editing,Creative,5
+L175,CR39,Photography Basics,Creative,4
+L175,CR40,Creative Writing,Creative,4
+L176,CR02,SQL for Beginners,Data,3
+L176,CR11,Design Basics,Design,4
+L176,CR12,Figma for Beginners,Design,5
+L176,CR13,Typography,Design,4
+L176,CR14,Photo Editing,Design,5
+L176,CR15,Drawing for Beginners,Design,5
+L176,CR17,Business Writing,Business,3
+L176,CR19,Starting a Small Business,Business,4
+L176,CR23,Beginner Japanese,Languages,4
+L176,CR26,Public Speaking,Communication,1
+L176,CR28,Storytelling,Communication,2
+L176,CR29,Negotiation Basics,Communication,3
+L176,CR36,Guitar for Beginners,Creative,3
+L176,CR37,Music Theory,Creative,4
+L176,CR38,Video Editing,Creative,4
+L176,CR40,Creative Writing,Creative,3
+L177,CR01,Spreadsheet Basics,Data,4
+L177,CR02,SQL for Beginners,Data,5
+L177,CR03,Statistics Made Simple,Data,4
+L177,CR04,Data Visualisation,Data,5
+L177,CR05,Python for Data,Data,5
+L177,CR06,Intro to Programming,Coding,4
+L177,CR08,JavaScript Essentials,Coding,5
+L177,CR11,Design Basics,Design,3
+L177,CR13,Typography,Design,4
+L177,CR14,Photo Editing,Design,3
+L177,CR25,Hindi Grammar Refresher,Languages,2
+L177,CR28,Storytelling,Communication,3
+L177,CR34,Mindful Study Habits,Wellbeing,4
+L177,CR35,Running for Beginners,Wellbeing,3
+L178,CR01,Spreadsheet Basics,Data,2
+L178,CR04,Data Visualisation,Data,4
+L178,CR06,Intro to Programming,Coding,3
+L178,CR23,Beginner Japanese,Languages,3
+L178,CR29,Negotiation Basics,Communication,3
+L178,CR30,Writing Emails That Work,Communication,3
+L178,CR32,Healthy Cooking,Wellbeing,5
+L178,CR33,Sleep Better,Wellbeing,5
+L178,CR35,Running for Beginners,Wellbeing,3
+L179,CR05,Python for Data,Data,2
+L179,CR06,Intro to Programming,Coding,2
+L179,CR11,Design Basics,Design,3
+L179,CR12,Figma for Beginners,Design,2
+L179,CR14,Photo Editing,Design,3
+L179,CR18,Digital Marketing,Business,1
+L179,CR21,Spoken English,Languages,3
+L179,CR28,Storytelling,Communication,2
+L179,CR30,Writing Emails That Work,Communication,3
+L179,CR31,Yoga at Home,Wellbeing,4
+L179,CR32,Healthy Cooking,Wellbeing,4
+L179,CR33,Sleep Better,Wellbeing,3
+L179,CR34,Mindful Study Habits,Wellbeing,4
+L179,CR35,Running for Beginners,Wellbeing,4
+L179,CR36,Guitar for Beginners,Creative,5
+L179,CR37,Music Theory,Creative,4
+L179,CR39,Photography Basics,Creative,3
+L179,CR40,Creative Writing,Creative,4
+L180,CR01,Spreadsheet Basics,Data,3
+L180,CR03,Statistics Made Simple,Data,3
+L180,CR21,Spoken English,Languages,2
+L180,CR22,Beginner German,Languages,3
+L180,CR23,Beginner Japanese,Languages,4
+L180,CR25,Hindi Grammar Refresher,Languages,4
+L180,CR26,Public Speaking,Communication,4
+L180,CR27,Interview Skills,Communication,5
+L180,CR29,Negotiation Basics,Communication,4
+L180,CR30,Writing Emails That Work,Communication,5
+L180,CR33,Sleep Better,Wellbeing,2
+L180,CR36,Guitar for Beginners,Creative,2
+L180,CR38,Video Editing,Creative,3
+L180,CR39,Photography Basics,Creative,4
+L181,CR01,Spreadsheet Basics,Data,2
+L181,CR02,SQL for Beginners,Data,4
+L181,CR06,Intro to Programming,Coding,1
+L181,CR09,Git and GitHub,Coding,3
+L181,CR13,Typography,Design,2
+L181,CR19,Starting a Small Business,Business,4
+L181,CR21,Spoken English,Languages,3
+L181,CR24,Beginner French,Languages,3
+L181,CR26,Public Speaking,Communication,3
+L181,CR32,Healthy Cooking,Wellbeing,5
+L181,CR33,Sleep Better,Wellbeing,4
+L181,CR34,Mindful Study Habits,Wellbeing,4
+L181,CR35,Running for Beginners,Wellbeing,5
+L181,CR36,Guitar for Beginners,Creative,3
+L181,CR39,Photography Basics,Creative,4
+L181,CR40,Creative Writing,Creative,3
+L182,CR01,Spreadsheet Basics,Data,4
+L182,CR03,Statistics Made Simple,Data,4
+L182,CR05,Python for Data,Data,5
+L182,CR06,Intro to Programming,Coding,5
+L182,CR11,Design Basics,Design,3
+L182,CR19,Starting a Small Business,Business,3
+L182,CR35,Running for Beginners,Wellbeing,3
+L183,CR05,Python for Data,Data,3
+L183,CR06,Intro to Programming,Coding,3
+L183,CR07,Web Pages with HTML and CSS,Coding,4
+L183,CR09,Git and GitHub,Coding,3
+L183,CR11,Design Basics,Design,5
+L183,CR12,Figma for Beginners,Design,5
+L183,CR13,Typography,Design,5
+L183,CR14,Photo Editing,Design,5
+L183,CR19,Starting a Small Business,Business,3
+L183,CR21,Spoken English,Languages,3
+L183,CR27,Interview Skills,Communication,4
+L183,CR35,Running for Beginners,Wellbeing,3
+L183,CR36,Guitar for Beginners,Creative,3
+L183,CR37,Music Theory,Creative,2
+L183,CR38,Video Editing,Creative,5
+L183,CR39,Photography Basics,Creative,4
+L183,CR40,Creative Writing,Creative,3
+L184,CR04,Data Visualisation,Data,3
+L184,CR23,Beginner Japanese,Languages,4
+L184,CR26,Public Speaking,Communication,3
+L184,CR27,Interview Skills,Communication,4
+L184,CR29,Negotiation Basics,Communication,5
+L184,CR30,Writing Emails That Work,Communication,4
+L185,CR01,Spreadsheet Basics,Data,4
+L185,CR02,SQL for Beginners,Data,5
+L185,CR03,Statistics Made Simple,Data,5
+L185,CR04,Data Visualisation,Data,5
+L185,CR05,Python for Data,Data,4
+L185,CR06,Intro to Programming,Coding,4
+L185,CR07,Web Pages with HTML and CSS,Coding,3
+L185,CR08,JavaScript Essentials,Coding,5
+L185,CR20,Excel for Business,Business,3
+L185,CR25,Hindi Grammar Refresher,Languages,4
+L185,CR36,Guitar for Beginners,Creative,4
+L185,CR38,Video Editing,Creative,3
+L186,CR12,Figma for Beginners,Design,2
+L186,CR13,Typography,Design,2
+L186,CR17,Business Writing,Business,2
+L186,CR19,Starting a Small Business,Business,3
+L186,CR28,Storytelling,Communication,3
+L186,CR33,Sleep Better,Wellbeing,3
+L186,CR34,Mindful Study Habits,Wellbeing,5
+L186,CR36,Guitar for Beginners,Creative,3
+L186,CR37,Music Theory,Creative,3
+L186,CR38,Video Editing,Creative,5
+L186,CR39,Photography Basics,Creative,4
+L187,CR02,SQL for Beginners,Data,4
+L187,CR03,Statistics Made Simple,Data,3
+L187,CR06,Intro to Programming,Coding,5
+L187,CR07,Web Pages with HTML and CSS,Coding,4
+L187,CR21,Spoken English,Languages,2
+L187,CR24,Beginner French,Languages,2
+L187,CR28,Storytelling,Communication,2
+L187,CR33,Sleep Better,Wellbeing,3
+L187,CR39,Photography Basics,Creative,2
+L188,CR01,Spreadsheet Basics,Data,2
+L188,CR10,Build a Mobile App,Coding,4
+L188,CR11,Design Basics,Design,5
+L188,CR12,Figma for Beginners,Design,4
+L188,CR13,Typography,Design,5
+L188,CR14,Photo Editing,Design,5
+L188,CR21,Spoken English,Languages,3
+L188,CR32,Healthy Cooking,Wellbeing,4
+L188,CR36,Guitar for Beginners,Creative,4
+L188,CR37,Music Theory,Creative,3
+L188,CR39,Photography Basics,Creative,4
+L188,CR40,Creative Writing,Creative,4
+L189,CR06,Intro to Programming,Coding,3
+L189,CR07,Web Pages with HTML and CSS,Coding,4
+L189,CR08,JavaScript Essentials,Coding,3
+L189,CR09,Git and GitHub,Coding,4
+L189,CR10,Build a Mobile App,Coding,4
+L189,CR14,Photo Editing,Design,1
+L189,CR17,Business Writing,Business,2
+L189,CR21,Spoken English,Languages,3
+L189,CR22,Beginner German,Languages,3
+L189,CR23,Beginner Japanese,Languages,4
+L189,CR24,Beginner French,Languages,4
+L189,CR25,Hindi Grammar Refresher,Languages,4
+L189,CR40,Creative Writing,Creative,2
+L190,CR02,SQL for Beginners,Data,2
+L190,CR06,Intro to Programming,Coding,5
+L190,CR07,Web Pages with HTML and CSS,Coding,4
+L190,CR08,JavaScript Essentials,Coding,5
+L190,CR09,Git and GitHub,Coding,5
+L190,CR13,Typography,Design,4
+L190,CR22,Beginner German,Languages,2
+L190,CR23,Beginner Japanese,Languages,3
+L190,CR26,Public Speaking,Communication,3
+L190,CR30,Writing Emails That Work,Communication,5
+L190,CR36,Guitar for Beginners,Creative,4
+L190,CR40,Creative Writing,Creative,1
+L191,CR06,Intro to Programming,Coding,3
+L191,CR08,JavaScript Essentials,Coding,4
+L191,CR20,Excel for Business,Business,2
+L191,CR22,Beginner German,Languages,3
+L191,CR26,Public Speaking,Communication,4
+L191,CR27,Interview Skills,Communication,4
+L192,CR13,Typography,Design,5
+L192,CR15,Drawing for Beginners,Design,2
+L192,CR27,Interview Skills,Communication,5
+L192,CR32,Healthy Cooking,Wellbeing,4
+L192,CR36,Guitar for Beginners,Creative,4
+L192,CR37,Music Theory,Creative,4
+L192,CR38,Video Editing,Creative,4
+L193,CR01,Spreadsheet Basics,Data,4
+L193,CR02,SQL for Beginners,Data,4
+L193,CR04,Data Visualisation,Data,4
+L193,CR05,Python for Data,Data,5
+L193,CR09,Git and GitHub,Coding,5
+L193,CR16,Personal Finance,Business,3
+L193,CR18,Digital Marketing,Business,2
+L194,CR06,Intro to Programming,Coding,2
+L194,CR08,JavaScript Essentials,Coding,5
+L194,CR11,Design Basics,Design,5
+L194,CR12,Figma for Beginners,Design,5
+L194,CR13,Typography,Design,4
+L194,CR14,Photo Editing,Design,4
+L194,CR20,Excel for Business,Business,2
+L194,CR21,Spoken English,Languages,4
+L194,CR22,Beginner German,Languages,3
+L194,CR28,Storytelling,Communication,3
+L194,CR30,Writing Emails That Work,Communication,3
+L194,CR32,Healthy Cooking,Wellbeing,3
+L194,CR33,Sleep Better,Wellbeing,3
+L194,CR36,Guitar for Beginners,Creative,2
+L194,CR37,Music Theory,Creative,3
+L194,CR38,Video Editing,Creative,3
+L195,CR01,Spreadsheet Basics,Data,2
+L195,CR02,SQL for Beginners,Data,4
+L195,CR03,Statistics Made Simple,Data,3
+L195,CR05,Python for Data,Data,3
+L195,CR06,Intro to Programming,Coding,3
+L195,CR07,Web Pages with HTML and CSS,Coding,4
+L195,CR08,JavaScript Essentials,Coding,5
+L195,CR09,Git and GitHub,Coding,3
+L195,CR15,Drawing for Beginners,Design,1
+L195,CR18,Digital Marketing,Business,2
+L195,CR24,Beginner French,Languages,3
+L196,CR03,Statistics Made Simple,Data,3
+L196,CR12,Figma for Beginners,Design,3
+L196,CR15,Drawing for Beginners,Design,4
+L196,CR19,Starting a Small Business,Business,4
+L196,CR30,Writing Emails That Work,Communication,3
+L196,CR35,Running for Beginners,Wellbeing,4
+L196,CR36,Guitar for Beginners,Creative,3
+L196,CR38,Video Editing,Creative,5
+L196,CR40,Creative Writing,Creative,4
+L197,CR12,Figma for Beginners,Design,3
+L197,CR17,Business Writing,Business,3
+L197,CR28,Storytelling,Communication,3
+L197,CR32,Healthy Cooking,Wellbeing,4
+L197,CR34,Mindful Study Habits,Wellbeing,5
+L197,CR35,Running for Beginners,Wellbeing,3
+L197,CR39,Photography Basics,Creative,3
+L198,CR01,Spreadsheet Basics,Data,3
+L198,CR12,Figma for Beginners,Design,2
+L198,CR14,Photo Editing,Design,3
+L198,CR16,Personal Finance,Business,5
+L198,CR17,Business Writing,Business,5
+L198,CR18,Digital Marketing,Business,5
+L198,CR19,Starting a Small Business,Business,5
+L198,CR20,Excel for Business,Business,5
+L198,CR21,Spoken English,Languages,2
+L198,CR23,Beginner Japanese,Languages,3
+L198,CR26,Public Speaking,Communication,3
+L198,CR27,Interview Skills,Communication,4
+L198,CR28,Storytelling,Communication,4
+L198,CR29,Negotiation Basics,Communication,4
+L198,CR30,Writing Emails That Work,Communication,5
+L199,CR11,Design Basics,Design,3
+L199,CR16,Personal Finance,Business,4
+L199,CR22,Beginner German,Languages,3
+L199,CR28,Storytelling,Communication,5
+L199,CR31,Yoga at Home,Wellbeing,3
+L199,CR36,Guitar for Beginners,Creative,2
+L199,CR39,Photography Basics,Creative,3
+L200,CR01,Spreadsheet Basics,Data,3
+L200,CR03,Statistics Made Simple,Data,4
+L200,CR04,Data Visualisation,Data,5
+L200,CR05,Python for Data,Data,3
+L200,CR06,Intro to Programming,Coding,4
+L200,CR08,JavaScript Essentials,Coding,4
+L200,CR14,Photo Editing,Design,2
+L200,CR23,Beginner Japanese,Languages,2
+L200,CR30,Writing Emails That Work,Communication,2
+L200,CR32,Healthy Cooking,Wellbeing,3
+L200,CR34,Mindful Study Habits,Wellbeing,3
+L200,CR36,Guitar for Beginners,Creative,3
+L200,CR37,Music Theory,Creative,1
+L201,CR01,Spreadsheet Basics,Data,3
+L201,CR02,SQL for Beginners,Data,5
+L201,CR03,Statistics Made Simple,Data,4
+L201,CR04,Data Visualisation,Data,4
+L201,CR05,Python for Data,Data,4
+L201,CR06,Intro to Programming,Coding,4
+L201,CR07,Web Pages with HTML and CSS,Coding,4
+L201,CR09,Git and GitHub,Coding,4
+L201,CR11,Design Basics,Design,2
+L201,CR12,Figma for Beginners,Design,2
+L201,CR13,Typography,Design,3
+L201,CR16,Personal Finance,Business,4
+L201,CR24,Beginner French,Languages,3
+L201,CR25,Hindi Grammar Refresher,Languages,2
+L201,CR26,Public Speaking,Communication,1
+L201,CR28,Storytelling,Communication,3
+L201,CR34,Mindful Study Habits,Wellbeing,3
+L201,CR40,Creative Writing,Creative,3
+L202,CR11,Design Basics,Design,3
+L202,CR17,Business Writing,Business,4
+L202,CR19,Starting a Small Business,Business,4
+L202,CR20,Excel for Business,Business,4
+L202,CR24,Beginner French,Languages,2
+L202,CR30,Writing Emails That Work,Communication,4
+L202,CR38,Video Editing,Creative,2
+L203,CR05,Python for Data,Data,3
+L203,CR14,Photo Editing,Design,3
+L203,CR19,Starting a Small Business,Business,2
+L203,CR21,Spoken English,Languages,5
+L203,CR22,Beginner German,Languages,5
+L203,CR23,Beginner Japanese,Languages,4
+L203,CR24,Beginner French,Languages,4
+L203,CR25,Hindi Grammar Refresher,Languages,5
+L203,CR26,Public Speaking,Communication,3
+L203,CR27,Interview Skills,Communication,4
+L203,CR28,Storytelling,Communication,5
+L203,CR29,Negotiation Basics,Communication,4
+L203,CR30,Writing Emails That Work,Communication,5
+L203,CR33,Sleep Better,Wellbeing,2
+L203,CR36,Guitar for Beginners,Creative,2
+L203,CR37,Music Theory,Creative,2
+L203,CR38,Video Editing,Creative,3
+L203,CR40,Creative Writing,Creative,3
+L204,CR03,Statistics Made Simple,Data,3
+L204,CR05,Python for Data,Data,2
+L204,CR11,Design Basics,Design,4
+L204,CR12,Figma for Beginners,Design,4
+L204,CR13,Typography,Design,4
+L204,CR14,Photo Editing,Design,4
+L204,CR15,Drawing for Beginners,Design,5
+L204,CR17,Business Writing,Business,3
+L204,CR21,Spoken English,Languages,3
+L204,CR24,Beginner French,Languages,3
+L204,CR26,Public Speaking,Communication,1
+L204,CR28,Storytelling,Communication,2
+L204,CR30,Writing Emails That Work,Communication,3
+L204,CR33,Sleep Better,Wellbeing,2
+L204,CR36,Guitar for Beginners,Creative,3
+L204,CR37,Music Theory,Creative,4
+L204,CR39,Photography Basics,Creative,3
+L205,CR01,Spreadsheet Basics,Data,3
+L205,CR08,JavaScript Essentials,Coding,3
+L205,CR11,Design Basics,Design,4
+L205,CR14,Photo Editing,Design,4
+L205,CR16,Personal Finance,Business,4
+L205,CR17,Business Writing,Business,5
+L205,CR19,Starting a Small Business,Business,5
+L205,CR21,Spoken English,Languages,2
+L205,CR26,Public Speaking,Communication,3
+L205,CR27,Interview Skills,Communication,5
+L205,CR28,Storytelling,Communication,4
+L205,CR33,Sleep Better,Wellbeing,2
+L205,CR35,Running for Beginners,Wellbeing,4
+L205,CR36,Guitar for Beginners,Creative,2
+L205,CR39,Photography Basics,Creative,2
+L206,CR12,Figma for Beginners,Design,2
+L206,CR26,Public Speaking,Communication,3
+L206,CR28,Storytelling,Communication,4
+L206,CR29,Negotiation Basics,Communication,5
+L206,CR30,Writing Emails That Work,Communication,5
+L206,CR32,Healthy Cooking,Wellbeing,4
+L206,CR33,Sleep Better,Wellbeing,3
+L206,CR37,Music Theory,Creative,2
+L207,CR01,Spreadsheet Basics,Data,3
+L207,CR03,Statistics Made Simple,Data,3
+L207,CR06,Intro to Programming,Coding,3
+L207,CR07,Web Pages with HTML and CSS,Coding,4
+L207,CR16,Personal Finance,Business,5
+L207,CR17,Business Writing,Business,5
+L207,CR19,Starting a Small Business,Business,5
+L207,CR20,Excel for Business,Business,3
+L207,CR26,Public Speaking,Communication,3
+L207,CR28,Storytelling,Communication,4
+L207,CR29,Negotiation Basics,Communication,4
+L207,CR36,Guitar for Beginners,Creative,2
+L207,CR39,Photography Basics,Creative,3
+L207,CR40,Creative Writing,Creative,2
+L208,CR01,Spreadsheet Basics,Data,4
+L208,CR02,SQL for Beginners,Data,4
+L208,CR04,Data Visualisation,Data,5
+L208,CR05,Python for Data,Data,5
+L208,CR06,Intro to Programming,Coding,5
+L208,CR07,Web Pages with HTML and CSS,Coding,5
+L208,CR08,JavaScript Essentials,Coding,5
+L208,CR09,Git and GitHub,Coding,5
+L208,CR10,Build a Mobile App,Coding,5
+L208,CR11,Design Basics,Design,4
+L208,CR17,Business Writing,Business,3
+L208,CR18,Digital Marketing,Business,2
+L208,CR23,Beginner Japanese,Languages,3
+L208,CR30,Writing Emails That Work,Communication,2
+L208,CR31,Yoga at Home,Wellbeing,3
+L208,CR34,Mindful Study Habits,Wellbeing,4
+L208,CR36,Guitar for Beginners,Creative,2
+L209,CR03,Statistics Made Simple,Data,4
+L209,CR06,Intro to Programming,Coding,2
+L209,CR13,Typography,Design,2
+L209,CR14,Photo Editing,Design,4
+L209,CR17,Business Writing,Business,4
+L209,CR18,Digital Marketing,Business,5
+L209,CR19,Starting a Small Business,Business,5
+L209,CR20,Excel for Business,Business,3
+L209,CR21,Spoken English,Languages,5
+L209,CR22,Beginner German,Languages,4
+L209,CR23,Beginner Japanese,Languages,4
+L209,CR24,Beginner French,Languages,4
+L209,CR25,Hindi Grammar Refresher,Languages,5
+L209,CR32,Healthy Cooking,Wellbeing,4
+L209,CR38,Video Editing,Creative,4
+L210,CR01,Spreadsheet Basics,Data,3
+L210,CR02,SQL for Beginners,Data,4
+L210,CR03,Statistics Made Simple,Data,4
+L210,CR05,Python for Data,Data,5
+L210,CR06,Intro to Programming,Coding,2
+L210,CR07,Web Pages with HTML and CSS,Coding,4
+L210,CR08,JavaScript Essentials,Coding,4
+L210,CR09,Git and GitHub,Coding,3
+L210,CR10,Build a Mobile App,Coding,5
+L210,CR13,Typography,Design,2
+L210,CR14,Photo Editing,Design,2
+L210,CR21,Spoken English,Languages,2
+L210,CR22,Beginner German,Languages,2
+L210,CR23,Beginner Japanese,Languages,3
+L210,CR26,Public Speaking,Communication,3
+L210,CR30,Writing Emails That Work,Communication,3
+L210,CR33,Sleep Better,Wellbeing,2
+L211,CR02,SQL for Beginners,Data,5
+L211,CR05,Python for Data,Data,4
+L211,CR06,Intro to Programming,Coding,4
+L211,CR08,JavaScript Essentials,Coding,5
+L211,CR12,Figma for Beginners,Design,3
+L211,CR14,Photo Editing,Design,2
+L211,CR26,Public Speaking,Communication,3
+L211,CR40,Creative Writing,Creative,3
+L212,CR01,Spreadsheet Basics,Data,3
+L212,CR12,Figma for Beginners,Design,1
+L212,CR16,Personal Finance,Business,4
+L212,CR17,Business Writing,Business,5
+L212,CR18,Digital Marketing,Business,4
+L212,CR19,Starting a Small Business,Business,5
+L212,CR20,Excel for Business,Business,4
+L212,CR21,Spoken English,Languages,3
+L212,CR24,Beginner French,Languages,2
+L212,CR26,Public Speaking,Communication,3
+L212,CR28,Storytelling,Communication,3
+L212,CR29,Negotiation Basics,Communication,3
+L212,CR30,Writing Emails That Work,Communication,4
+L213,CR01,Spreadsheet Basics,Data,3
+L213,CR02,SQL for Beginners,Data,5
+L213,CR03,Statistics Made Simple,Data,2
+L213,CR05,Python for Data,Data,4
+L213,CR06,Intro to Programming,Coding,4
+L213,CR07,Web Pages with HTML and CSS,Coding,3
+L213,CR08,JavaScript Essentials,Coding,5
+L213,CR09,Git and GitHub,Coding,4
+L213,CR10,Build a Mobile App,Coding,4
+L213,CR12,Figma for Beginners,Design,3
+L213,CR15,Drawing for Beginners,Design,3
+L213,CR17,Business Writing,Business,3
+L213,CR20,Excel for Business,Business,2
+L213,CR21,Spoken English,Languages,2
+L213,CR22,Beginner German,Languages,1
+L213,CR23,Beginner Japanese,Languages,2
+L214,CR02,SQL for Beginners,Data,5
+L214,CR03,Statistics Made Simple,Data,4
+L214,CR04,Data Visualisation,Data,5
+L214,CR05,Python for Data,Data,4
+L214,CR07,Web Pages with HTML and CSS,Coding,4
+L214,CR08,JavaScript Essentials,Coding,5
+L214,CR09,Git and GitHub,Coding,5
+L214,CR39,Photography Basics,Creative,4
+L215,CR06,Intro to Programming,Coding,3
+L215,CR08,JavaScript Essentials,Coding,4
+L215,CR09,Git and GitHub,Coding,4
+L215,CR10,Build a Mobile App,Coding,4
+L215,CR12,Figma for Beginners,Design,4
+L215,CR13,Typography,Design,3
+L215,CR15,Drawing for Beginners,Design,3
+L215,CR17,Business Writing,Business,2
+L215,CR19,Starting a Small Business,Business,2
+L215,CR21,Spoken English,Languages,1
+L215,CR24,Beginner French,Languages,2
+L215,CR27,Interview Skills,Communication,2
+L215,CR29,Negotiation Basics,Communication,1
+L215,CR35,Running for Beginners,Wellbeing,2
+L215,CR39,Photography Basics,Creative,2
+L216,CR01,Spreadsheet Basics,Data,4
+L216,CR02,SQL for Beginners,Data,5
+L216,CR05,Python for Data,Data,4
+L216,CR06,Intro to Programming,Coding,3
+L216,CR08,JavaScript Essentials,Coding,4
+L216,CR26,Public Speaking,Communication,1
+L216,CR30,Writing Emails That Work,Communication,4
+L217,CR05,Python for Data,Data,3
+L217,CR08,JavaScript Essentials,Coding,4
+L217,CR09,Git and GitHub,Coding,3
+L217,CR11,Design Basics,Design,5
+L217,CR12,Figma for Beginners,Design,4
+L217,CR13,Typography,Design,5
+L217,CR14,Photo Editing,Design,4
+L217,CR16,Personal Finance,Business,4
+L217,CR18,Digital Marketing,Business,4
+L217,CR19,Starting a Small Business,Business,5
+L217,CR20,Excel for Business,Business,4
+L217,CR21,Spoken English,Languages,3
+L217,CR22,Beginner German,Languages,2
+L217,CR30,Writing Emails That Work,Communication,4
+L217,CR39,Photography Basics,Creative,3
+L217,CR40,Creative Writing,Creative,3
+L218,CR13,Typography,Design,4
+L218,CR14,Photo Editing,Design,2
+L218,CR16,Personal Finance,Business,5
+L218,CR19,Starting a Small Business,Business,4
+L218,CR27,Interview Skills,Communication,4
+L218,CR30,Writing Emails That Work,Communication,4
+L218,CR35,Running for Beginners,Wellbeing,2
+L218,CR40,Creative Writing,Creative,3
+L219,CR02,SQL for Beginners,Data,3
+L219,CR06,Intro to Programming,Coding,2
+L219,CR07,Web Pages with HTML and CSS,Coding,3
+L219,CR12,Figma for Beginners,Design,3
+L219,CR13,Typography,Design,3
+L219,CR16,Personal Finance,Business,4
+L219,CR17,Business Writing,Business,5
+L219,CR19,Starting a Small Business,Business,5
+L219,CR21,Spoken English,Languages,5
+L219,CR22,Beginner German,Languages,3
+L219,CR23,Beginner Japanese,Languages,5
+L219,CR24,Beginner French,Languages,5
+L219,CR25,Hindi Grammar Refresher,Languages,5
+L219,CR32,Healthy Cooking,Wellbeing,3
+L219,CR36,Guitar for Beginners,Creative,3
+L220,CR01,Spreadsheet Basics,Data,2
+L220,CR04,Data Visualisation,Data,3
+L220,CR05,Python for Data,Data,3
+L220,CR11,Design Basics,Design,4
+L220,CR13,Typography,Design,4
+L220,CR15,Drawing for Beginners,Design,4
+L220,CR18,Digital Marketing,Business,3
+L220,CR23,Beginner Japanese,Languages,2
+L220,CR26,Public Speaking,Communication,1
+L220,CR30,Writing Emails That Work,Communication,2
+L220,CR32,Healthy Cooking,Wellbeing,3
+L220,CR36,Guitar for Beginners,Creative,2
+L220,CR37,Music Theory,Creative,3
+L220,CR38,Video Editing,Creative,3
+L220,CR39,Photography Basics,Creative,3
+L221,CR01,Spreadsheet Basics,Data,2
+L221,CR05,Python for Data,Data,4
+L221,CR16,Personal Finance,Business,5
+L221,CR17,Business Writing,Business,5
+L221,CR19,Starting a Small Business,Business,5
+L221,CR20,Excel for Business,Business,3
+L221,CR26,Public Speaking,Communication,2
+L221,CR27,Interview Skills,Communication,5
+L221,CR29,Negotiation Basics,Communication,4
+L221,CR30,Writing Emails That Work,Communication,5
+L221,CR33,Sleep Better,Wellbeing,3
+L222,CR02,SQL for Beginners,Data,3
+L222,CR10,Build a Mobile App,Coding,3
+L222,CR16,Personal Finance,Business,4
+L222,CR17,Business Writing,Business,5
+L222,CR20,Excel for Business,Business,3
+L222,CR23,Beginner Japanese,Languages,3
+L222,CR26,Public Speaking,Communication,4
+L222,CR28,Storytelling,Communication,5
+L222,CR33,Sleep Better,Wellbeing,3
+L222,CR38,Video Editing,Creative,4
+L222,CR40,Creative Writing,Creative,2
+L223,CR06,Intro to Programming,Coding,3
+L223,CR07,Web Pages with HTML and CSS,Coding,2
+L223,CR10,Build a Mobile App,Coding,4
+L223,CR11,Design Basics,Design,5
+L223,CR13,Typography,Design,5
+L223,CR14,Photo Editing,Design,4
+L223,CR21,Spoken English,Languages,2
+L223,CR23,Beginner Japanese,Languages,4
+L223,CR30,Writing Emails That Work,Communication,3
+L223,CR33,Sleep Better,Wellbeing,3
+L223,CR36,Guitar for Beginners,Creative,5
+L223,CR39,Photography Basics,Creative,4
+L224,CR04,Data Visualisation,Data,2
+L224,CR11,Design Basics,Design,4
+L224,CR12,Figma for Beginners,Design,3
+L224,CR13,Typography,Design,4
+L224,CR15,Drawing for Beginners,Design,4
+L224,CR22,Beginner German,Languages,2
+L224,CR39,Photography Basics,Creative,4
+L225,CR01,Spreadsheet Basics,Data,2
+L225,CR02,SQL for Beginners,Data,1
+L225,CR09,Git and GitHub,Coding,3
+L225,CR11,Design Basics,Design,3
+L225,CR13,Typography,Design,2
+L225,CR16,Personal Finance,Business,1
+L225,CR19,Starting a Small Business,Business,2
+L225,CR21,Spoken English,Languages,3
+L225,CR22,Beginner German,Languages,3
+L225,CR23,Beginner Japanese,Languages,3
+L225,CR24,Beginner French,Languages,4
+L225,CR25,Hindi Grammar Refresher,Languages,4
+L225,CR26,Public Speaking,Communication,3
+L225,CR28,Storytelling,Communication,4
+L225,CR29,Negotiation Basics,Communication,3
+L225,CR30,Writing Emails That Work,Communication,5
+L225,CR36,Guitar for Beginners,Creative,2
+L226,CR14,Photo Editing,Design,3
+L226,CR24,Beginner French,Languages,3
+L226,CR26,Public Speaking,Communication,3
+L226,CR27,Interview Skills,Communication,5
+L226,CR28,Storytelling,Communication,5
+L226,CR30,Writing Emails That Work,Communication,5
+L226,CR36,Guitar for Beginners,Creative,5
+L226,CR37,Music Theory,Creative,5
+L226,CR38,Video Editing,Creative,4
+L227,CR01,Spreadsheet Basics,Data,1
+L227,CR11,Design Basics,Design,4
+L227,CR12,Figma for Beginners,Design,4
+L227,CR13,Typography,Design,3
+L227,CR15,Drawing for Beginners,Design,5
+L227,CR36,Guitar for Beginners,Creative,3
+L227,CR37,Music Theory,Creative,3
+L227,CR38,Video Editing,Creative,4
+L228,CR01,Spreadsheet Basics,Data,4
+L228,CR03,Statistics Made Simple,Data,4
+L228,CR05,Python for Data,Data,5
+L228,CR06,Intro to Programming,Coding,5
+L228,CR08,JavaScript Essentials,Coding,5
+L228,CR09,Git and GitHub,Coding,4
+L228,CR10,Build a Mobile App,Coding,5
+L228,CR12,Figma for Beginners,Design,4
+L228,CR13,Typography,Design,3
+L228,CR14,Photo Editing,Design,3
+L228,CR19,Starting a Small Business,Business,3
+L228,CR23,Beginner Japanese,Languages,3
+L228,CR24,Beginner French,Languages,3
+L228,CR33,Sleep Better,Wellbeing,2
+L228,CR34,Mindful Study Habits,Wellbeing,5
+L228,CR37,Music Theory,Creative,3
+L228,CR38,Video Editing,Creative,3
+L229,CR01,Spreadsheet Basics,Data,2
+L229,CR03,Statistics Made Simple,Data,2
+L229,CR05,Python for Data,Data,3
+L229,CR06,Intro to Programming,Coding,2
+L229,CR11,Design Basics,Design,5
+L229,CR12,Figma for Beginners,Design,3
+L229,CR13,Typography,Design,3
+L229,CR15,Drawing for Beginners,Design,4
+L229,CR16,Personal Finance,Business,2
+L229,CR28,Storytelling,Communication,2
+L229,CR37,Music Theory,Creative,4
+L229,CR40,Creative Writing,Creative,3
+L230,CR01,Spreadsheet Basics,Data,4
+L230,CR02,SQL for Beginners,Data,3
+L230,CR03,Statistics Made Simple,Data,4
+L230,CR04,Data Visualisation,Data,3
+L230,CR05,Python for Data,Data,4
+L230,CR11,Design Basics,Design,4
+L230,CR13,Typography,Design,3
+L230,CR17,Business Writing,Business,3
+L230,CR18,Digital Marketing,Business,2
+L230,CR19,Starting a Small Business,Business,3
+L230,CR24,Beginner French,Languages,3
+L230,CR26,Public Speaking,Communication,2
+L230,CR30,Writing Emails That Work,Communication,3
+L230,CR31,Yoga at Home,Wellbeing,5
+L230,CR32,Healthy Cooking,Wellbeing,5
+L230,CR33,Sleep Better,Wellbeing,5
+L230,CR35,Running for Beginners,Wellbeing,5
+L231,CR01,Spreadsheet Basics,Data,4
+L231,CR02,SQL for Beginners,Data,5
+L231,CR05,Python for Data,Data,4
+L231,CR08,JavaScript Essentials,Coding,2
+L231,CR10,Build a Mobile App,Coding,3
+L231,CR12,Figma for Beginners,Design,3
+L231,CR21,Spoken English,Languages,4
+L231,CR22,Beginner German,Languages,3
+L231,CR23,Beginner Japanese,Languages,3
+L231,CR25,Hindi Grammar Refresher,Languages,4
+L231,CR26,Public Speaking,Communication,3
+L231,CR27,Interview Skills,Communication,4
+L231,CR29,Negotiation Basics,Communication,4
+L231,CR30,Writing Emails That Work,Communication,5
+L231,CR38,Video Editing,Creative,4
+L231,CR40,Creative Writing,Creative,4
+L232,CR01,Spreadsheet Basics,Data,4
+L232,CR04,Data Visualisation,Data,5
+L232,CR05,Python for Data,Data,4
+L232,CR06,Intro to Programming,Coding,4
+L232,CR08,JavaScript Essentials,Coding,5
+L232,CR09,Git and GitHub,Coding,4
+L232,CR20,Excel for Business,Business,3
+L232,CR34,Mindful Study Habits,Wellbeing,4
+L233,CR01,Spreadsheet Basics,Data,3
+L233,CR02,SQL for Beginners,Data,3
+L233,CR04,Data Visualisation,Data,4
+L233,CR05,Python for Data,Data,4
+L233,CR06,Intro to Programming,Coding,4
+L233,CR07,Web Pages with HTML and CSS,Coding,3
+L233,CR08,JavaScript Essentials,Coding,4
+L233,CR09,Git and GitHub,Coding,4
+L233,CR10,Build a Mobile App,Coding,4
+L233,CR18,Digital Marketing,Business,2
+L233,CR22,Beginner German,Languages,2
+L233,CR25,Hindi Grammar Refresher,Languages,4
+L233,CR26,Public Speaking,Communication,2
+L233,CR27,Interview Skills,Communication,2
+L233,CR35,Running for Beginners,Wellbeing,3
+L233,CR38,Video Editing,Creative,3
+L234,CR12,Figma for Beginners,Design,3
+L234,CR13,Typography,Design,5
+L234,CR14,Photo Editing,Design,4
+L234,CR36,Guitar for Beginners,Creative,3
+L234,CR37,Music Theory,Creative,5
+L234,CR38,Video Editing,Creative,4
+L234,CR39,Photography Basics,Creative,5
+L234,CR40,Creative Writing,Creative,4
+L235,CR02,SQL for Beginners,Data,3
+L235,CR05,Python for Data,Data,4
+L235,CR11,Design Basics,Design,3
+L235,CR14,Photo Editing,Design,3
+L235,CR16,Personal Finance,Business,4
+L235,CR17,Business Writing,Business,3
+L235,CR20,Excel for Business,Business,2
+L235,CR21,Spoken English,Languages,4
+L235,CR22,Beginner German,Languages,4
+L235,CR23,Beginner Japanese,Languages,4
+L235,CR24,Beginner French,Languages,5
+L235,CR25,Hindi Grammar Refresher,Languages,5
+L235,CR26,Public Speaking,Communication,4
+L235,CR28,Storytelling,Communication,4
+L235,CR35,Running for Beginners,Wellbeing,4
+L236,CR04,Data Visualisation,Data,3
+L236,CR05,Python for Data,Data,3
+L236,CR08,JavaScript Essentials,Coding,3
+L236,CR16,Personal Finance,Business,5
+L236,CR17,Business Writing,Business,4
+L236,CR18,Digital Marketing,Business,4
+L236,CR19,Starting a Small Business,Business,5
+L236,CR20,Excel for Business,Business,4
+L236,CR24,Beginner French,Languages,2
+L236,CR26,Public Speaking,Communication,3
+L236,CR28,Storytelling,Communication,4
+L236,CR30,Writing Emails That Work,Communication,4
+L236,CR35,Running for Beginners,Wellbeing,2
+L237,CR01,Spreadsheet Basics,Data,2
+L237,CR09,Git and GitHub,Coding,3
+L237,CR14,Photo Editing,Design,3
+L237,CR15,Drawing for Beginners,Design,4
+L237,CR23,Beginner Japanese,Languages,2
+L237,CR36,Guitar for Beginners,Creative,4
+L237,CR37,Music Theory,Creative,4
+L237,CR38,Video Editing,Creative,4
+L237,CR40,Creative Writing,Creative,4
+L238,CR01,Spreadsheet Basics,Data,3
+L238,CR02,SQL for Beginners,Data,4
+L238,CR06,Intro to Programming,Coding,3
+L238,CR11,Design Basics,Design,3
+L238,CR14,Photo Editing,Design,3
+L238,CR32,Healthy Cooking,Wellbeing,2
+L238,CR35,Running for Beginners,Wellbeing,3
+L239,CR17,Business Writing,Business,2
+L239,CR19,Starting a Small Business,Business,4
+L239,CR21,Spoken English,Languages,3
+L239,CR22,Beginner German,Languages,3
+L239,CR23,Beginner Japanese,Languages,4
+L239,CR28,Storytelling,Communication,4
+L239,CR29,Negotiation Basics,Communication,3
+L239,CR31,Yoga at Home,Wellbeing,4
+L239,CR37,Music Theory,Creative,2
+L240,CR05,Python for Data,Data,2
+L240,CR11,Design Basics,Design,4
+L240,CR12,Figma for Beginners,Design,4
+L240,CR13,Typography,Design,4
+L240,CR14,Photo Editing,Design,3
+L240,CR16,Personal Finance,Business,3
+L240,CR21,Spoken English,Languages,1
+L240,CR22,Beginner German,Languages,2
+L240,CR23,Beginner Japanese,Languages,2
+L240,CR30,Writing Emails That Work,Communication,4
+L240,CR32,Healthy Cooking,Wellbeing,5
+L240,CR33,Sleep Better,Wellbeing,3
+L240,CR34,Mindful Study Habits,Wellbeing,4
+L240,CR35,Running for Beginners,Wellbeing,5
+L240,CR40,Creative Writing,Creative,1
+L241,CR03,Statistics Made Simple,Data,3
+L241,CR22,Beginner German,Languages,4
+L241,CR23,Beginner Japanese,Languages,5
+L241,CR31,Yoga at Home,Wellbeing,3
+L241,CR35,Running for Beginners,Wellbeing,3
+L241,CR37,Music Theory,Creative,3
+L242,CR01,Spreadsheet Basics,Data,3
+L242,CR07,Web Pages with HTML and CSS,Coding,2
+L242,CR10,Build a Mobile App,Coding,4
+L242,CR11,Design Basics,Design,3
+L242,CR16,Personal Finance,Business,5
+L242,CR18,Digital Marketing,Business,5
+L242,CR19,Starting a Small Business,Business,5
+L242,CR20,Excel for Business,Business,4
+L242,CR21,Spoken English,Languages,3
+L242,CR26,Public Speaking,Communication,4
+L242,CR27,Interview Skills,Communication,4
+L242,CR28,Storytelling,Communication,4
+L242,CR29,Negotiation Basics,Communication,3
+L242,CR30,Writing Emails That Work,Communication,5
+L242,CR32,Healthy Cooking,Wellbeing,4
+L242,CR40,Creative Writing,Creative,2
+L243,CR12,Figma for Beginners,Design,4
+L243,CR13,Typography,Design,5
+L243,CR14,Photo Editing,Design,3
+L243,CR22,Beginner German,Languages,3
+L243,CR33,Sleep Better,Wellbeing,3
+L243,CR36,Guitar for Beginners,Creative,4
+L244,CR01,Spreadsheet Basics,Data,4
+L244,CR02,SQL for Beginners,Data,3
+L244,CR03,Statistics Made Simple,Data,5
+L244,CR04,Data Visualisation,Data,4
+L244,CR06,Intro to Programming,Coding,4
+L244,CR25,Hindi Grammar Refresher,Languages,3
+L244,CR28,Storytelling,Communication,3
+L244,CR29,Negotiation Basics,Communication,3
+L244,CR35,Running for Beginners,Wellbeing,3
+L245,CR08,JavaScript Essentials,Coding,4
+L245,CR09,Git and GitHub,Coding,5
+L245,CR11,Design Basics,Design,4
+L245,CR19,Starting a Small Business,Business,3
+L245,CR28,Storytelling,Communication,4
+L245,CR35,Running for Beginners,Wellbeing,1
+L245,CR38,Video Editing,Creative,3
+L245,CR40,Creative Writing,Creative,2
+L246,CR02,SQL for Beginners,Data,3
+L246,CR06,Intro to Programming,Coding,5
+L246,CR08,JavaScript Essentials,Coding,5
+L246,CR09,Git and GitHub,Coding,5
+L246,CR10,Build a Mobile App,Coding,5
+L246,CR11,Design Basics,Design,4
+L246,CR12,Figma for Beginners,Design,4
+L246,CR13,Typography,Design,4
+L246,CR15,Drawing for Beginners,Design,5
+L246,CR16,Personal Finance,Business,3
+L246,CR22,Beginner German,Languages,3
+L246,CR28,Storytelling,Communication,2
+L246,CR30,Writing Emails That Work,Communication,4
+L246,CR32,Healthy Cooking,Wellbeing,4
+L246,CR35,Running for Beginners,Wellbeing,2
+L246,CR36,Guitar for Beginners,Creative,3
+L246,CR38,Video Editing,Creative,4
+L246,CR40,Creative Writing,Creative,2
+L247,CR02,SQL for Beginners,Data,2
+L247,CR06,Intro to Programming,Coding,2
+L247,CR09,Git and GitHub,Coding,2
+L247,CR11,Design Basics,Design,3
+L247,CR12,Figma for Beginners,Design,4
+L247,CR14,Photo Editing,Design,4
+L247,CR15,Drawing for Beginners,Design,4
+L247,CR16,Personal Finance,Business,4
+L247,CR17,Business Writing,Business,4
+L247,CR18,Digital Marketing,Business,4
+L247,CR19,Starting a Small Business,Business,4
+L247,CR28,Storytelling,Communication,2
+L247,CR30,Writing Emails That Work,Communication,2
+L247,CR33,Sleep Better,Wellbeing,3
+L247,CR35,Running for Beginners,Wellbeing,3
+L247,CR36,Guitar for Beginners,Creative,3
+L247,CR40,Creative Writing,Creative,1
+L248,CR02,SQL for Beginners,Data,3
+L248,CR09,Git and GitHub,Coding,2
+L248,CR21,Spoken English,Languages,3
+L248,CR22,Beginner German,Languages,4
+L248,CR23,Beginner Japanese,Languages,4
+L248,CR24,Beginner French,Languages,5
+L248,CR25,Hindi Grammar Refresher,Languages,5
+L248,CR26,Public Speaking,Communication,3
+L248,CR27,Interview Skills,Communication,4
+L248,CR30,Writing Emails That Work,Communication,4
+L248,CR33,Sleep Better,Wellbeing,4
+L248,CR35,Running for Beginners,Wellbeing,2
+L248,CR40,Creative Writing,Creative,1
+L249,CR03,Statistics Made Simple,Data,4
+L249,CR08,JavaScript Essentials,Coding,3
+L249,CR14,Photo Editing,Design,4
+L249,CR17,Business Writing,Business,3
+L249,CR21,Spoken English,Languages,5
+L249,CR22,Beginner German,Languages,4
+L249,CR23,Beginner Japanese,Languages,5
+L249,CR24,Beginner French,Languages,5
+L249,CR25,Hindi Grammar Refresher,Languages,4
+L249,CR35,Running for Beginners,Wellbeing,3
+L249,CR37,Music Theory,Creative,4
+L249,CR39,Photography Basics,Creative,4
+L249,CR40,Creative Writing,Creative,4
+L250,CR06,Intro to Programming,Coding,2
+L250,CR07,Web Pages with HTML and CSS,Coding,3
+L250,CR09,Git and GitHub,Coding,2
+L250,CR13,Typography,Design,3
+L250,CR36,Guitar for Beginners,Creative,4
+L250,CR37,Music Theory,Creative,5
+L251,CR01,Spreadsheet Basics,Data,3
+L251,CR04,Data Visualisation,Data,3
+L251,CR06,Intro to Programming,Coding,5
+L251,CR08,JavaScript Essentials,Coding,5
+L251,CR09,Git and GitHub,Coding,4
+L251,CR13,Typography,Design,3
+L251,CR18,Digital Marketing,Business,3
+L251,CR19,Starting a Small Business,Business,4
+L251,CR22,Beginner German,Languages,2
+L251,CR24,Beginner French,Languages,4
+L251,CR28,Storytelling,Communication,3
+L251,CR32,Healthy Cooking,Wellbeing,3
+L251,CR33,Sleep Better,Wellbeing,3
+L251,CR34,Mindful Study Habits,Wellbeing,4
+L251,CR36,Guitar for Beginners,Creative,4
+L252,CR01,Spreadsheet Basics,Data,3
+L252,CR02,SQL for Beginners,Data,4
+L252,CR03,Statistics Made Simple,Data,5
+L252,CR04,Data Visualisation,Data,5
+L252,CR05,Python for Data,Data,5
+L252,CR06,Intro to Programming,Coding,1
+L252,CR11,Design Basics,Design,3
+L252,CR12,Figma for Beginners,Design,2
+L252,CR13,Typography,Design,5
+L252,CR14,Photo Editing,Design,4
+L252,CR16,Personal Finance,Business,3
+L252,CR21,Spoken English,Languages,2
+L252,CR28,Storytelling,Communication,2
+L252,CR30,Writing Emails That Work,Communication,2
+L252,CR34,Mindful Study Habits,Wellbeing,3
+L252,CR35,Running for Beginners,Wellbeing,1
+L252,CR36,Guitar for Beginners,Creative,3
+L252,CR37,Music Theory,Creative,2
+L253,CR04,Data Visualisation,Data,3
+L253,CR06,Intro to Programming,Coding,2
+L253,CR11,Design Basics,Design,4
+L253,CR17,Business Writing,Business,2
+L253,CR26,Public Speaking,Communication,1
+L253,CR36,Guitar for Beginners,Creative,4
+L253,CR37,Music Theory,Creative,4
+L253,CR38,Video Editing,Creative,4
+L253,CR40,Creative Writing,Creative,4
+L254,CR03,Statistics Made Simple,Data,3
+L254,CR11,Design Basics,Design,5
+L254,CR12,Figma for Beginners,Design,5
+L254,CR13,Typography,Design,5
+L254,CR14,Photo Editing,Design,5
+L254,CR23,Beginner Japanese,Languages,2
+L254,CR31,Yoga at Home,Wellbeing,3
+L254,CR36,Guitar for Beginners,Creative,4
+L254,CR38,Video Editing,Creative,4
+L254,CR40,Creative Writing,Creative,4
+L255,CR06,Intro to Programming,Coding,2
+L255,CR11,Design Basics,Design,4
+L255,CR12,Figma for Beginners,Design,3
+L255,CR13,Typography,Design,5
+L255,CR16,Personal Finance,Business,4
+L255,CR22,Beginner German,Languages,3
+L255,CR28,Storytelling,Communication,2
+L255,CR30,Writing Emails That Work,Communication,2
+L255,CR36,Guitar for Beginners,Creative,4
+L255,CR37,Music Theory,Creative,4
+L255,CR38,Video Editing,Creative,4
+L256,CR11,Design Basics,Design,4
+L256,CR12,Figma for Beginners,Design,3
+L256,CR14,Photo Editing,Design,4
+L256,CR17,Business Writing,Business,3
+L256,CR33,Sleep Better,Wellbeing,2
+L256,CR38,Video Editing,Creative,3
+L257,CR11,Design Basics,Design,4
+L257,CR12,Figma for Beginners,Design,4
+L257,CR14,Photo Editing,Design,5
+L257,CR15,Drawing for Beginners,Design,5
+L257,CR17,Business Writing,Business,2
+L257,CR19,Starting a Small Business,Business,5
+L257,CR22,Beginner German,Languages,3
+L257,CR34,Mindful Study Habits,Wellbeing,3
+L257,CR37,Music Theory,Creative,4
+L257,CR39,Photography Basics,Creative,5
+L257,CR40,Creative Writing,Creative,5
+L258,CR06,Intro to Programming,Coding,2
+L258,CR31,Yoga at Home,Wellbeing,4
+L258,CR32,Healthy Cooking,Wellbeing,4
+L258,CR33,Sleep Better,Wellbeing,5
+L258,CR34,Mindful Study Habits,Wellbeing,5
+L258,CR35,Running for Beginners,Wellbeing,4
+L258,CR36,Guitar for Beginners,Creative,4
+L259,CR10,Build a Mobile App,Coding,2
+L259,CR20,Excel for Business,Business,2
+L259,CR30,Writing Emails That Work,Communication,3
+L259,CR32,Healthy Cooking,Wellbeing,5
+L259,CR33,Sleep Better,Wellbeing,5
+L259,CR35,Running for Beginners,Wellbeing,4
+L260,CR01,Spreadsheet Basics,Data,2
+L260,CR05,Python for Data,Data,4
+L260,CR12,Figma for Beginners,Design,3
+L260,CR16,Personal Finance,Business,5
+L260,CR17,Business Writing,Business,5
+L260,CR19,Starting a Small Business,Business,4
+L260,CR20,Excel for Business,Business,3
+L260,CR22,Beginner German,Languages,2
+L260,CR26,Public Speaking,Communication,4
+L260,CR30,Writing Emails That Work,Communication,4
+L260,CR34,Mindful Study Habits,Wellbeing,4
+L260,CR35,Running for Beginners,Wellbeing,2
+L261,CR01,Spreadsheet Basics,Data,2
+L261,CR11,Design Basics,Design,4
+L261,CR12,Figma for Beginners,Design,4
+L261,CR13,Typography,Design,4
+L261,CR14,Photo Editing,Design,4
+L261,CR16,Personal Finance,Business,3
+L261,CR17,Business Writing,Business,3
+L261,CR19,Starting a Small Business,Business,4
+L261,CR20,Excel for Business,Business,3
+L261,CR28,Storytelling,Communication,2
+L261,CR30,Writing Emails That Work,Communication,3
+L261,CR32,Healthy Cooking,Wellbeing,3
+L261,CR37,Music Theory,Creative,3
+L262,CR03,Statistics Made Simple,Data,2
+L262,CR06,Intro to Programming,Coding,3
+L262,CR07,Web Pages with HTML and CSS,Coding,3
+L262,CR08,JavaScript Essentials,Coding,4
+L262,CR09,Git and GitHub,Coding,4
+L262,CR10,Build a Mobile App,Coding,5
+L262,CR11,Design Basics,Design,3
+L262,CR14,Photo Editing,Design,3
+L262,CR16,Personal Finance,Business,3
+L262,CR21,Spoken English,Languages,2
+L262,CR28,Storytelling,Communication,4
+L262,CR31,Yoga at Home,Wellbeing,3
+L262,CR32,Healthy Cooking,Wellbeing,3
+L262,CR33,Sleep Better,Wellbeing,4
+L262,CR35,Running for Beginners,Wellbeing,3
+L263,CR02,SQL for Beginners,Data,3
+L263,CR05,Python for Data,Data,4
+L263,CR06,Intro to Programming,Coding,3
+L263,CR16,Personal Finance,Business,5
+L263,CR17,Business Writing,Business,4
+L263,CR18,Digital Marketing,Business,5
+L263,CR19,Starting a Small Business,Business,5
+L263,CR20,Excel for Business,Business,3
+L263,CR28,Storytelling,Communication,3
+L263,CR32,Healthy Cooking,Wellbeing,5
+L263,CR33,Sleep Better,Wellbeing,4
+L263,CR34,Mindful Study Habits,Wellbeing,5
+L263,CR35,Running for Beginners,Wellbeing,3
+L263,CR38,Video Editing,Creative,4
+L264,CR02,SQL for Beginners,Data,3
+L264,CR06,Intro to Programming,Coding,3
+L264,CR17,Business Writing,Business,5
+L264,CR21,Spoken English,Languages,3
+L264,CR28,Storytelling,Communication,3
+L264,CR29,Negotiation Basics,Communication,3
+L264,CR33,Sleep Better,Wellbeing,3
+L265,CR02,SQL for Beginners,Data,4
+L265,CR03,Statistics Made Simple,Data,3
+L265,CR06,Intro to Programming,Coding,3
+L265,CR10,Build a Mobile App,Coding,4
+L265,CR11,Design Basics,Design,5
+L265,CR12,Figma for Beginners,Design,4
+L265,CR13,Typography,Design,5
+L265,CR14,Photo Editing,Design,5
+L265,CR15,Drawing for Beginners,Design,5
+L265,CR17,Business Writing,Business,4
+L265,CR23,Beginner Japanese,Languages,4
+L265,CR25,Hindi Grammar Refresher,Languages,5
+L265,CR33,Sleep Better,Wellbeing,2
+L265,CR34,Mindful Study Habits,Wellbeing,2
+L266,CR02,SQL for Beginners,Data,3
+L266,CR32,Healthy Cooking,Wellbeing,5
+L266,CR33,Sleep Better,Wellbeing,4
+L266,CR34,Mindful Study Habits,Wellbeing,4
+L266,CR35,Running for Beginners,Wellbeing,4
+L266,CR39,Photography Basics,Creative,3
+L267,CR01,Spreadsheet Basics,Data,2
+L267,CR03,Statistics Made Simple,Data,4
+L267,CR05,Python for Data,Data,3
+L267,CR06,Intro to Programming,Coding,3
+L267,CR08,JavaScript Essentials,Coding,4
+L267,CR09,Git and GitHub,Coding,4
+L267,CR10,Build a Mobile App,Coding,4
+L267,CR11,Design Basics,Design,2
+L267,CR17,Business Writing,Business,2
+L267,CR19,Starting a Small Business,Business,2
+L267,CR24,Beginner French,Languages,2
+L267,CR26,Public Speaking,Communication,2
+L267,CR32,Healthy Cooking,Wellbeing,4
+L267,CR36,Guitar for Beginners,Creative,2
+L267,CR37,Music Theory,Creative,2
+L268,CR01,Spreadsheet Basics,Data,3
+L268,CR02,SQL for Beginners,Data,5
+L268,CR04,Data Visualisation,Data,3
+L268,CR05,Python for Data,Data,2
+L268,CR06,Intro to Programming,Coding,2
+L268,CR07,Web Pages with HTML and CSS,Coding,4
+L268,CR08,JavaScript Essentials,Coding,4
+L268,CR10,Build a Mobile App,Coding,4
+L268,CR14,Photo Editing,Design,2
+L268,CR28,Storytelling,Communication,3
+L268,CR29,Negotiation Basics,Communication,2
+L268,CR32,Healthy Cooking,Wellbeing,3
+L268,CR33,Sleep Better,Wellbeing,3
+L268,CR34,Mindful Study Habits,Wellbeing,4
+L268,CR38,Video Editing,Creative,3
+L268,CR40,Creative Writing,Creative,2
+L269,CR06,Intro to Programming,Coding,2
+L269,CR11,Design Basics,Design,3
+L269,CR16,Personal Finance,Business,4
+L269,CR17,Business Writing,Business,5
+L269,CR18,Digital Marketing,Business,4
+L269,CR19,Starting a Small Business,Business,5
+L269,CR27,Interview Skills,Communication,3
+L269,CR30,Writing Emails That Work,Communication,3
+L269,CR31,Yoga at Home,Wellbeing,3
+L269,CR33,Sleep Better,Wellbeing,3
+L269,CR36,Guitar for Beginners,Creative,4
+L269,CR37,Music Theory,Creative,4
+L269,CR38,Video Editing,Creative,5
+L269,CR39,Photography Basics,Creative,4
+L269,CR40,Creative Writing,Creative,4
+L270,CR01,Spreadsheet Basics,Data,2
+L270,CR11,Design Basics,Design,5
+L270,CR12,Figma for Beginners,Design,4
+L270,CR13,Typography,Design,5
+L270,CR15,Drawing for Beginners,Design,5
+L270,CR28,Storytelling,Communication,2
+L270,CR33,Sleep Better,Wellbeing,4
+L270,CR34,Mindful Study Habits,Wellbeing,4
+L270,CR36,Guitar for Beginners,Creative,4
+L270,CR40,Creative Writing,Creative,4
+L271,CR01,Spreadsheet Basics,Data,3
+L271,CR02,SQL for Beginners,Data,5
+L271,CR03,Statistics Made Simple,Data,4
+L271,CR04,Data Visualisation,Data,4
+L271,CR05,Python for Data,Data,5
+L271,CR06,Intro to Programming,Coding,4
+L271,CR08,JavaScript Essentials,Coding,4
+L271,CR09,Git and GitHub,Coding,5
+L271,CR10,Build a Mobile App,Coding,4
+L271,CR11,Design Basics,Design,4
+L271,CR14,Photo Editing,Design,4
+L271,CR16,Personal Finance,Business,2
+L271,CR20,Excel for Business,Business,2
+L271,CR29,Negotiation Basics,Communication,3
+L271,CR30,Writing Emails That Work,Communication,4
+L271,CR32,Healthy Cooking,Wellbeing,3
+L271,CR33,Sleep Better,Wellbeing,4
+L271,CR40,Creative Writing,Creative,1
+L272,CR01,Spreadsheet Basics,Data,3
+L272,CR11,Design Basics,Design,5
+L272,CR12,Figma for Beginners,Design,4
+L272,CR13,Typography,Design,5
+L272,CR14,Photo Editing,Design,5
+L272,CR15,Drawing for Beginners,Design,5
+L272,CR20,Excel for Business,Business,2
+L272,CR26,Public Speaking,Communication,2
+L272,CR36,Guitar for Beginners,Creative,4
+L272,CR37,Music Theory,Creative,4
+L272,CR39,Photography Basics,Creative,5
+L272,CR40,Creative Writing,Creative,4
+L273,CR08,JavaScript Essentials,Coding,4
+L273,CR10,Build a Mobile App,Coding,3
+L273,CR18,Digital Marketing,Business,3
+L273,CR19,Starting a Small Business,Business,4
+L273,CR20,Excel for Business,Business,3
+L273,CR23,Beginner Japanese,Languages,2
+L273,CR26,Public Speaking,Communication,3
+L273,CR28,Storytelling,Communication,5
+L273,CR32,Healthy Cooking,Wellbeing,3
+L273,CR34,Mindful Study Habits,Wellbeing,3
+L273,CR36,Guitar for Beginners,Creative,2
+L273,CR37,Music Theory,Creative,3
+L273,CR38,Video Editing,Creative,2
+L274,CR03,Statistics Made Simple,Data,3
+L274,CR05,Python for Data,Data,3
+L274,CR12,Figma for Beginners,Design,2
+L274,CR14,Photo Editing,Design,2
+L274,CR15,Drawing for Beginners,Design,3
+L274,CR16,Personal Finance,Business,4
+L274,CR26,Public Speaking,Communication,4
+L274,CR27,Interview Skills,Communication,5
+L274,CR28,Storytelling,Communication,2
+L274,CR30,Writing Emails That Work,Communication,4
+L274,CR31,Yoga at Home,Wellbeing,3
+L274,CR32,Healthy Cooking,Wellbeing,2
+L274,CR33,Sleep Better,Wellbeing,3
+L274,CR35,Running for Beginners,Wellbeing,4
+L274,CR36,Guitar for Beginners,Creative,2
+L275,CR01,Spreadsheet Basics,Data,4
+L275,CR03,Statistics Made Simple,Data,4
+L275,CR04,Data Visualisation,Data,5
+L275,CR05,Python for Data,Data,3
+L275,CR08,JavaScript Essentials,Coding,4
+L275,CR12,Figma for Beginners,Design,2
+L275,CR20,Excel for Business,Business,2
+L275,CR31,Yoga at Home,Wellbeing,2
+L275,CR32,Healthy Cooking,Wellbeing,2
+L275,CR35,Running for Beginners,Wellbeing,2
+L276,CR10,Build a Mobile App,Coding,3
+L276,CR11,Design Basics,Design,2
+L276,CR12,Figma for Beginners,Design,2
+L276,CR14,Photo Editing,Design,4
+L276,CR16,Personal Finance,Business,4
+L276,CR19,Starting a Small Business,Business,4
+L276,CR23,Beginner Japanese,Languages,3
+L276,CR26,Public Speaking,Communication,4
+L276,CR27,Interview Skills,Communication,4
+L276,CR28,Storytelling,Communication,5
+L276,CR29,Negotiation Basics,Communication,4
+L276,CR30,Writing Emails That Work,Communication,3
+L276,CR32,Healthy Cooking,Wellbeing,4
+L276,CR38,Video Editing,Creative,2
+L277,CR05,Python for Data,Data,3
+L277,CR06,Intro to Programming,Coding,1
+L277,CR13,Typography,Design,3
+L277,CR16,Personal Finance,Business,3
+L277,CR21,Spoken English,Languages,5
+L277,CR22,Beginner German,Languages,3
+L277,CR23,Beginner Japanese,Languages,5
+L277,CR24,Beginner French,Languages,4
+L277,CR26,Public Speaking,Communication,2
+L277,CR27,Interview Skills,Communication,4
+L277,CR39,Photography Basics,Creative,2
+L278,CR01,Spreadsheet Basics,Data,3
+L278,CR09,Git and GitHub,Coding,4
+L278,CR13,Typography,Design,4
+L278,CR14,Photo Editing,Design,4
+L278,CR17,Business Writing,Business,4
+L278,CR21,Spoken English,Languages,2
+L278,CR24,Beginner French,Languages,3
+L278,CR28,Storytelling,Communication,3
+L278,CR33,Sleep Better,Wellbeing,3
+L278,CR34,Mindful Study Habits,Wellbeing,4
+L278,CR36,Guitar for Beginners,Creative,5
+L278,CR37,Music Theory,Creative,4
+L278,CR40,Creative Writing,Creative,3
+L279,CR05,Python for Data,Data,3
+L279,CR09,Git and GitHub,Coding,2
+L279,CR11,Design Basics,Design,2
+L279,CR16,Personal Finance,Business,4
+L279,CR17,Business Writing,Business,5
+L279,CR19,Starting a Small Business,Business,4
+L279,CR20,Excel for Business,Business,3
+L279,CR21,Spoken English,Languages,3
+L279,CR27,Interview Skills,Communication,4
+L279,CR28,Storytelling,Communication,4
+L279,CR30,Writing Emails That Work,Communication,3
+L280,CR02,SQL for Beginners,Data,3
+L280,CR06,Intro to Programming,Coding,2
+L280,CR07,Web Pages with HTML and CSS,Coding,4
+L280,CR09,Git and GitHub,Coding,3
+L280,CR12,Figma for Beginners,Design,3
+L280,CR16,Personal Finance,Business,2
+L280,CR19,Starting a Small Business,Business,2
+L280,CR21,Spoken English,Languages,4
+L280,CR22,Beginner German,Languages,4
+L280,CR23,Beginner Japanese,Languages,5
+L280,CR24,Beginner French,Languages,5
+L280,CR25,Hindi Grammar Refresher,Languages,4
+L280,CR28,Storytelling,Communication,3
+L280,CR29,Negotiation Basics,Communication,4
+L280,CR30,Writing Emails That Work,Communication,4
+L280,CR36,Guitar for Beginners,Creative,2
+L280,CR38,Video Editing,Creative,3
+L280,CR39,Photography Basics,Creative,3
+L281,CR11,Design Basics,Design,3
+L281,CR13,Typography,Design,3
+L281,CR21,Spoken English,Languages,5
+L281,CR23,Beginner Japanese,Languages,4
+L281,CR25,Hindi Grammar Refresher,Languages,4
+L281,CR34,Mindful Study Habits,Wellbeing,3
+L281,CR36,Guitar for Beginners,Creative,3
+L281,CR37,Music Theory,Creative,4
+L281,CR38,Video Editing,Creative,5
+L281,CR39,Photography Basics,Creative,4
+L282,CR02,SQL for Beginners,Data,4
+L282,CR03,Statistics Made Simple,Data,4
+L282,CR13,Typography,Design,4
+L282,CR19,Starting a Small Business,Business,3
+L282,CR22,Beginner German,Languages,3
+L282,CR26,Public Speaking,Communication,5
+L282,CR27,Interview Skills,Communication,5
+L282,CR35,Running for Beginners,Wellbeing,2
+L282,CR36,Guitar for Beginners,Creative,3
+L283,CR05,Python for Data,Data,3
+L283,CR11,Design Basics,Design,4
+L283,CR14,Photo Editing,Design,3
+L283,CR15,Drawing for Beginners,Design,3
+L283,CR17,Business Writing,Business,2
+L283,CR23,Beginner Japanese,Languages,3
+L283,CR24,Beginner French,Languages,3
+L283,CR27,Interview Skills,Communication,3
+L283,CR30,Writing Emails That Work,Communication,4
+L283,CR33,Sleep Better,Wellbeing,2
+L283,CR36,Guitar for Beginners,Creative,4
+L283,CR37,Music Theory,Creative,4
+L283,CR38,Video Editing,Creative,3
+L284,CR01,Spreadsheet Basics,Data,3
+L284,CR02,SQL for Beginners,Data,5
+L284,CR04,Data Visualisation,Data,4
+L284,CR05,Python for Data,Data,4
+L284,CR07,Web Pages with HTML and CSS,Coding,3
+L284,CR08,JavaScript Essentials,Coding,3
+L284,CR09,Git and GitHub,Coding,4
+L284,CR10,Build a Mobile App,Coding,3
+L284,CR15,Drawing for Beginners,Design,3
+L284,CR29,Negotiation Basics,Communication,2
+L284,CR35,Running for Beginners,Wellbeing,1
+L284,CR40,Creative Writing,Creative,1
+L285,CR06,Intro to Programming,Coding,4
+L285,CR08,JavaScript Essentials,Coding,5
+L285,CR09,Git and GitHub,Coding,4
+L285,CR11,Design Basics,Design,4
+L285,CR13,Typography,Design,4
+L285,CR14,Photo Editing,Design,4
+L285,CR15,Drawing for Beginners,Design,3
+L285,CR18,Digital Marketing,Business,3
+L285,CR26,Public Speaking,Communication,2
+L285,CR29,Negotiation Basics,Communication,4
+L285,CR32,Healthy Cooking,Wellbeing,3
+L285,CR37,Music Theory,Creative,2
+L285,CR38,Video Editing,Creative,2
+L286,CR06,Intro to Programming,Coding,3
+L286,CR12,Figma for Beginners,Design,4
+L286,CR13,Typography,Design,5
+L286,CR14,Photo Editing,Design,4
+L286,CR21,Spoken English,Languages,2
+L286,CR28,Storytelling,Communication,3
+L286,CR30,Writing Emails That Work,Communication,5
+L286,CR37,Music Theory,Creative,2
+L287,CR01,Spreadsheet Basics,Data,2
+L287,CR11,Design Basics,Design,4
+L287,CR12,Figma for Beginners,Design,4
+L287,CR13,Typography,Design,5
+L287,CR14,Photo Editing,Design,4
+L287,CR15,Drawing for Beginners,Design,5
+L287,CR16,Personal Finance,Business,3
+L287,CR18,Digital Marketing,Business,2
+L287,CR23,Beginner Japanese,Languages,3
+L287,CR30,Writing Emails That Work,Communication,2
+L287,CR31,Yoga at Home,Wellbeing,2
+L287,CR34,Mindful Study Habits,Wellbeing,3
+L287,CR36,Guitar for Beginners,Creative,3
+L287,CR37,Music Theory,Creative,3
+L287,CR38,Video Editing,Creative,3
+L287,CR40,Creative Writing,Creative,3
+L288,CR09,Git and GitHub,Coding,3
+L288,CR12,Figma for Beginners,Design,2
+L288,CR23,Beginner Japanese,Languages,4
+L288,CR29,Negotiation Basics,Communication,2
+L288,CR32,Healthy Cooking,Wellbeing,4
+L288,CR34,Mindful Study Habits,Wellbeing,4
+L288,CR35,Running for Beginners,Wellbeing,3
+L289,CR06,Intro to Programming,Coding,4
+L289,CR07,Web Pages with HTML and CSS,Coding,4
+L289,CR08,JavaScript Essentials,Coding,5
+L289,CR09,Git and GitHub,Coding,4
+L289,CR10,Build a Mobile App,Coding,5
+L289,CR13,Typography,Design,3
+L289,CR16,Personal Finance,Business,3
+L289,CR17,Business Writing,Business,3
+L289,CR18,Digital Marketing,Business,2
+L289,CR19,Starting a Small Business,Business,4
+L289,CR28,Storytelling,Communication,2
+L289,CR32,Healthy Cooking,Wellbeing,3
+L289,CR34,Mindful Study Habits,Wellbeing,3
+L289,CR36,Guitar for Beginners,Creative,4
+L289,CR37,Music Theory,Creative,5
+L289,CR38,Video Editing,Creative,4
+L289,CR39,Photography Basics,Creative,5
+L289,CR40,Creative Writing,Creative,4
+L290,CR02,SQL for Beginners,Data,3
+L290,CR11,Design Basics,Design,4
+L290,CR12,Figma for Beginners,Design,2
+L290,CR13,Typography,Design,4
+L290,CR16,Personal Finance,Business,4
+L290,CR31,Yoga at Home,Wellbeing,5
+L290,CR33,Sleep Better,Wellbeing,5
+L290,CR35,Running for Beginners,Wellbeing,5
+L290,CR36,Guitar for Beginners,Creative,4
+L290,CR38,Video Editing,Creative,4
+L290,CR40,Creative Writing,Creative,4
+L291,CR11,Design Basics,Design,4
+L291,CR14,Photo Editing,Design,4
+L291,CR16,Personal Finance,Business,3
+L291,CR23,Beginner Japanese,Languages,3
+L291,CR26,Public Speaking,Communication,3
+L291,CR36,Guitar for Beginners,Creative,4
+L291,CR37,Music Theory,Creative,3
+L291,CR38,Video Editing,Creative,4
+L291,CR40,Creative Writing,Creative,3
+L292,CR01,Spreadsheet Basics,Data,3
+L292,CR08,JavaScript Essentials,Coding,5
+L292,CR12,Figma for Beginners,Design,3
+L292,CR15,Drawing for Beginners,Design,3
+L292,CR22,Beginner German,Languages,4
+L292,CR23,Beginner Japanese,Languages,5
+L292,CR32,Healthy Cooking,Wellbeing,4
+L292,CR33,Sleep Better,Wellbeing,4
+L292,CR36,Guitar for Beginners,Creative,5
+L292,CR37,Music Theory,Creative,5
+L292,CR38,Video Editing,Creative,5
+L292,CR39,Photography Basics,Creative,5
+L293,CR01,Spreadsheet Basics,Data,3
+L293,CR04,Data Visualisation,Data,3
+L293,CR07,Web Pages with HTML and CSS,Coding,3
+L293,CR11,Design Basics,Design,5
+L293,CR12,Figma for Beginners,Design,4
+L293,CR13,Typography,Design,4
+L293,CR14,Photo Editing,Design,5
+L293,CR16,Personal Finance,Business,4
+L293,CR19,Starting a Small Business,Business,3
+L293,CR20,Excel for Business,Business,3
+L293,CR33,Sleep Better,Wellbeing,2
+L293,CR36,Guitar for Beginners,Creative,3
+L293,CR37,Music Theory,Creative,5
+L293,CR39,Photography Basics,Creative,5
+L293,CR40,Creative Writing,Creative,4
+L294,CR01,Spreadsheet Basics,Data,2
+L294,CR05,Python for Data,Data,4
+L294,CR08,JavaScript Essentials,Coding,4
+L294,CR13,Typography,Design,2
+L294,CR16,Personal Finance,Business,5
+L294,CR17,Business Writing,Business,4
+L294,CR18,Digital Marketing,Business,4
+L294,CR19,Starting a Small Business,Business,5
+L294,CR20,Excel for Business,Business,4
+L294,CR30,Writing Emails That Work,Communication,3
+L294,CR36,Guitar for Beginners,Creative,3
+L294,CR37,Music Theory,Creative,3
+L295,CR01,Spreadsheet Basics,Data,2
+L295,CR03,Statistics Made Simple,Data,3
+L295,CR06,Intro to Programming,Coding,2
+L295,CR10,Build a Mobile App,Coding,4
+L295,CR11,Design Basics,Design,5
+L295,CR12,Figma for Beginners,Design,5
+L295,CR13,Typography,Design,5
+L295,CR15,Drawing for Beginners,Design,4
+L295,CR25,Hindi Grammar Refresher,Languages,4
+L295,CR29,Negotiation Basics,Communication,3
+L295,CR35,Running for Beginners,Wellbeing,2
+L295,CR36,Guitar for Beginners,Creative,3
+L295,CR37,Music Theory,Creative,5
+L295,CR38,Video Editing,Creative,5
+L295,CR39,Photography Basics,Creative,5
+L295,CR40,Creative Writing,Creative,5
+L296,CR06,Intro to Programming,Coding,2
+L296,CR13,Typography,Design,4
+L296,CR16,Personal Finance,Business,5
+L296,CR17,Business Writing,Business,5
+L296,CR20,Excel for Business,Business,4
+L296,CR27,Interview Skills,Communication,3
+L296,CR38,Video Editing,Creative,4
+L296,CR39,Photography Basics,Creative,5
+L297,CR02,SQL for Beginners,Data,2
+L297,CR07,Web Pages with HTML and CSS,Coding,2
+L297,CR08,JavaScript Essentials,Coding,3
+L297,CR11,Design Basics,Design,4
+L297,CR12,Figma for Beginners,Design,3
+L297,CR13,Typography,Design,3
+L297,CR14,Photo Editing,Design,3
+L297,CR15,Drawing for Beginners,Design,4
+L297,CR16,Personal Finance,Business,3
+L297,CR17,Business Writing,Business,3
+L297,CR23,Beginner Japanese,Languages,3
+L297,CR26,Public Speaking,Communication,2
+L297,CR32,Healthy Cooking,Wellbeing,3
+L297,CR36,Guitar for Beginners,Creative,4
+L297,CR37,Music Theory,Creative,4
+L297,CR38,Video Editing,Creative,4
+L297,CR39,Photography Basics,Creative,5
+L297,CR40,Creative Writing,Creative,4
+L298,CR01,Spreadsheet Basics,Data,2
+L298,CR06,Intro to Programming,Coding,2
+L298,CR10,Build a Mobile App,Coding,4
+L298,CR11,Design Basics,Design,5
+L298,CR12,Figma for Beginners,Design,4
+L298,CR13,Typography,Design,5
+L298,CR14,Photo Editing,Design,5
+L298,CR16,Personal Finance,Business,4
+L298,CR17,Business Writing,Business,4
+L298,CR19,Starting a Small Business,Business,5
+L298,CR21,Spoken English,Languages,3
+L298,CR25,Hindi Grammar Refresher,Languages,3
+L298,CR27,Interview Skills,Communication,4
+L298,CR29,Negotiation Basics,Communication,3
+L298,CR30,Writing Emails That Work,Communication,3
+L298,CR33,Sleep Better,Wellbeing,2
+L298,CR37,Music Theory,Creative,3
+L299,CR05,Python for Data,Data,5
+L299,CR11,Design Basics,Design,5
+L299,CR12,Figma for Beginners,Design,4
+L299,CR13,Typography,Design,5
+L299,CR14,Photo Editing,Design,5
+L299,CR15,Drawing for Beginners,Design,5
+L299,CR18,Digital Marketing,Business,3
+L299,CR19,Starting a Small Business,Business,3
+L299,CR21,Spoken English,Languages,3
+L299,CR28,Storytelling,Communication,3
+L299,CR34,Mindful Study Habits,Wellbeing,3
+L299,CR35,Running for Beginners,Wellbeing,2
+L299,CR36,Guitar for Beginners,Creative,3
+L299,CR37,Music Theory,Creative,5
+L299,CR39,Photography Basics,Creative,4
+L299,CR40,Creative Writing,Creative,4
+L300,CR03,Statistics Made Simple,Data,4
+L300,CR06,Intro to Programming,Coding,3
+L300,CR23,Beginner Japanese,Languages,5
+L300,CR24,Beginner French,Languages,5
+L300,CR28,Storytelling,Communication,4
+L300,CR30,Writing Emails That Work,Communication,5
+L300,CR39,Photography Basics,Creative,4
+L300,CR40,Creative Writing,Creative,2
+L301,CR07,Web Pages with HTML and CSS,Coding,5
+L301,CR09,Git and GitHub,Coding,3
+L301,CR10,Build a Mobile App,Coding,4
+L301,CR12,Figma for Beginners,Design,4
+L301,CR13,Typography,Design,4
+L301,CR14,Photo Editing,Design,4
+L301,CR16,Personal Finance,Business,3
+L301,CR21,Spoken English,Languages,2
+L301,CR22,Beginner German,Languages,4
+L301,CR23,Beginner Japanese,Languages,3
+L301,CR27,Interview Skills,Communication,4
+L301,CR30,Writing Emails That Work,Communication,3
+L301,CR33,Sleep Better,Wellbeing,3
+L301,CR36,Guitar for Beginners,Creative,2
+L302,CR11,Design Basics,Design,4
+L302,CR16,Personal Finance,Business,5
+L302,CR18,Digital Marketing,Business,4
+L302,CR19,Starting a Small Business,Business,5
+L302,CR26,Public Speaking,Communication,3
+L302,CR27,Interview Skills,Communication,5
+L302,CR28,Storytelling,Communication,4
+L302,CR29,Negotiation Basics,Communication,5
+L302,CR30,Writing Emails That Work,Communication,5
+L302,CR33,Sleep Better,Wellbeing,3
+L302,CR35,Running for Beginners,Wellbeing,2
+L303,CR02,SQL for Beginners,Data,3
+L303,CR17,Business Writing,Business,5
+L303,CR18,Digital Marketing,Business,5
+L303,CR23,Beginner Japanese,Languages,5
+L303,CR27,Interview Skills,Communication,4
+L303,CR28,Storytelling,Communication,3
+L303,CR29,Negotiation Basics,Communication,4
+L303,CR40,Creative Writing,Creative,3
+L304,CR02,SQL for Beginners,Data,4
+L304,CR09,Git and GitHub,Coding,4
+L304,CR11,Design Basics,Design,5
+L304,CR14,Photo Editing,Design,4
+L304,CR17,Business Writing,Business,5
+L304,CR18,Digital Marketing,Business,5
+L304,CR19,Starting a Small Business,Business,5
+L304,CR26,Public Speaking,Communication,3
+L304,CR30,Writing Emails That Work,Communication,4
+L305,CR01,Spreadsheet Basics,Data,3
+L305,CR16,Personal Finance,Business,3
+L305,CR19,Starting a Small Business,Business,4
+L305,CR21,Spoken English,Languages,4
+L305,CR22,Beginner German,Languages,5
+L305,CR23,Beginner Japanese,Languages,5
+L305,CR24,Beginner French,Languages,3
+L305,CR25,Hindi Grammar Refresher,Languages,5
+L305,CR29,Negotiation Basics,Communication,4
+L305,CR32,Healthy Cooking,Wellbeing,5
+L305,CR36,Guitar for Beginners,Creative,2
+L305,CR39,Photography Basics,Creative,3
+L306,CR06,Intro to Programming,Coding,3
+L306,CR14,Photo Editing,Design,3
+L306,CR27,Interview Skills,Communication,4
+L306,CR32,Healthy Cooking,Wellbeing,5
+L306,CR33,Sleep Better,Wellbeing,4
+L306,CR34,Mindful Study Habits,Wellbeing,5
+L306,CR35,Running for Beginners,Wellbeing,4
+L306,CR36,Guitar for Beginners,Creative,2
+L307,CR03,Statistics Made Simple,Data,2
+L307,CR05,Python for Data,Data,2
+L307,CR08,JavaScript Essentials,Coding,3
+L307,CR17,Business Writing,Business,3
+L307,CR18,Digital Marketing,Business,3
+L307,CR19,Starting a Small Business,Business,5
+L307,CR20,Excel for Business,Business,3
+L307,CR21,Spoken English,Languages,2
+L307,CR26,Public Speaking,Communication,3
+L307,CR27,Interview Skills,Communication,5
+L307,CR28,Storytelling,Communication,4
+L307,CR29,Negotiation Basics,Communication,4
+L307,CR30,Writing Emails That Work,Communication,4
+L307,CR33,Sleep Better,Wellbeing,2
+L307,CR36,Guitar for Beginners,Creative,3
+L307,CR38,Video Editing,Creative,3
+L308,CR01,Spreadsheet Basics,Data,3
+L308,CR02,SQL for Beginners,Data,5
+L308,CR03,Statistics Made Simple,Data,5
+L308,CR06,Intro to Programming,Coding,2
+L308,CR07,Web Pages with HTML and CSS,Coding,4
+L308,CR08,JavaScript Essentials,Coding,5
+L308,CR10,Build a Mobile App,Coding,4
+L308,CR25,Hindi Grammar Refresher,Languages,3
+L308,CR29,Negotiation Basics,Communication,2
+L308,CR32,Healthy Cooking,Wellbeing,3
+L308,CR35,Running for Beginners,Wellbeing,2
+L308,CR36,Guitar for Beginners,Creative,3
+L309,CR05,Python for Data,Data,4
+L309,CR10,Build a Mobile App,Coding,3
+L309,CR21,Spoken English,Languages,4
+L309,CR24,Beginner French,Languages,3
+L309,CR29,Negotiation Basics,Communication,2
+L309,CR30,Writing Emails That Work,Communication,4
+L309,CR33,Sleep Better,Wellbeing,3
+L309,CR36,Guitar for Beginners,Creative,2
+L310,CR12,Figma for Beginners,Design,4
+L310,CR14,Photo Editing,Design,3
+L310,CR20,Excel for Business,Business,2
+L310,CR23,Beginner Japanese,Languages,4
+L310,CR29,Negotiation Basics,Communication,4
+L310,CR30,Writing Emails That Work,Communication,4
+L311,CR01,Spreadsheet Basics,Data,2
+L311,CR03,Statistics Made Simple,Data,4
+L311,CR05,Python for Data,Data,3
+L311,CR06,Intro to Programming,Coding,3
+L311,CR07,Web Pages with HTML and CSS,Coding,3
+L311,CR15,Drawing for Beginners,Design,4
+L311,CR19,Starting a Small Business,Business,3
+L311,CR20,Excel for Business,Business,3
+L311,CR21,Spoken English,Languages,4
+L311,CR22,Beginner German,Languages,4
+L311,CR23,Beginner Japanese,Languages,5
+L311,CR24,Beginner French,Languages,5
+L311,CR27,Interview Skills,Communication,5
+L311,CR29,Negotiation Basics,Communication,3
+L311,CR30,Writing Emails That Work,Communication,4
+L311,CR35,Running for Beginners,Wellbeing,2
+L312,CR11,Design Basics,Design,4
+L312,CR12,Figma for Beginners,Design,4
+L312,CR13,Typography,Design,4
+L312,CR14,Photo Editing,Design,4
+L312,CR17,Business Writing,Business,1
+L312,CR23,Beginner Japanese,Languages,3
+L312,CR26,Public Speaking,Communication,3
+L312,CR27,Interview Skills,Communication,4
+L312,CR28,Storytelling,Communication,3
+L312,CR29,Negotiation Basics,Communication,4
+L312,CR30,Writing Emails That Work,Communication,4
+L312,CR34,Mindful Study Habits,Wellbeing,2
+L312,CR36,Guitar for Beginners,Creative,2
+L313,CR03,Statistics Made Simple,Data,2
+L313,CR26,Public Speaking,Communication,1
+L313,CR30,Writing Emails That Work,Communication,3
+L313,CR36,Guitar for Beginners,Creative,3
+L313,CR37,Music Theory,Creative,4
+L313,CR38,Video Editing,Creative,5
+L314,CR01,Spreadsheet Basics,Data,5
+L314,CR02,SQL for Beginners,Data,3
+L314,CR05,Python for Data,Data,5
+L314,CR06,Intro to Programming,Coding,3
+L314,CR08,JavaScript Essentials,Coding,5
+L314,CR10,Build a Mobile App,Coding,5
+L314,CR14,Photo Editing,Design,3
+L314,CR19,Starting a Small Business,Business,3
+L314,CR32,Healthy Cooking,Wellbeing,3
+L315,CR04,Data Visualisation,Data,3
+L315,CR08,JavaScript Essentials,Coding,4
+L315,CR11,Design Basics,Design,4
+L315,CR14,Photo Editing,Design,4
+L315,CR16,Personal Finance,Business,5
+L315,CR17,Business Writing,Business,4
+L315,CR25,Hindi Grammar Refresher,Languages,4
+L315,CR26,Public Speaking,Communication,5
+L315,CR27,Interview Skills,Communication,5
+L315,CR28,Storytelling,Communication,5
+L315,CR29,Negotiation Basics,Communication,5
+L315,CR30,Writing Emails That Work,Communication,5
+L315,CR33,Sleep Better,Wellbeing,3
+L315,CR39,Photography Basics,Creative,3
+L316,CR01,Spreadsheet Basics,Data,5
+L316,CR02,SQL for Beginners,Data,4
+L316,CR03,Statistics Made Simple,Data,3
+L316,CR04,Data Visualisation,Data,3
+L316,CR05,Python for Data,Data,5
+L316,CR06,Intro to Programming,Coding,4
+L316,CR07,Web Pages with HTML and CSS,Coding,4
+L316,CR08,JavaScript Essentials,Coding,5
+L316,CR09,Git and GitHub,Coding,4
+L316,CR11,Design Basics,Design,3
+L316,CR18,Digital Marketing,Business,1
+L316,CR22,Beginner German,Languages,2
+L316,CR23,Beginner Japanese,Languages,2
+L316,CR30,Writing Emails That Work,Communication,3
+L316,CR32,Healthy Cooking,Wellbeing,3
+L317,CR01,Spreadsheet Basics,Data,4
+L317,CR02,SQL for Beginners,Data,5
+L317,CR03,Statistics Made Simple,Data,5
+L317,CR05,Python for Data,Data,5
+L317,CR06,Intro to Programming,Coding,4
+L317,CR07,Web Pages with HTML and CSS,Coding,4
+L317,CR08,JavaScript Essentials,Coding,5
+L317,CR15,Drawing for Beginners,Design,2
+L317,CR30,Writing Emails That Work,Communication,3
+L317,CR32,Healthy Cooking,Wellbeing,3
+L317,CR33,Sleep Better,Wellbeing,3
+L317,CR35,Running for Beginners,Wellbeing,2
+L317,CR36,Guitar for Beginners,Creative,3
+L317,CR38,Video Editing,Creative,4
+L318,CR01,Spreadsheet Basics,Data,5
+L318,CR02,SQL for Beginners,Data,4
+L318,CR03,Statistics Made Simple,Data,4
+L318,CR05,Python for Data,Data,4
+L318,CR06,Intro to Programming,Coding,3
+L318,CR10,Build a Mobile App,Coding,5
+L318,CR17,Business Writing,Business,4
+L318,CR26,Public Speaking,Communication,2
+L318,CR27,Interview Skills,Communication,3
+L318,CR31,Yoga at Home,Wellbeing,3
+L318,CR35,Running for Beginners,Wellbeing,2
+L318,CR36,Guitar for Beginners,Creative,3
+L319,CR09,Git and GitHub,Coding,3
+L319,CR18,Digital Marketing,Business,3
+L319,CR22,Beginner German,Languages,3
+L319,CR25,Hindi Grammar Refresher,Languages,4
+L319,CR28,Storytelling,Communication,3
+L319,CR30,Writing Emails That Work,Communication,2
+L319,CR32,Healthy Cooking,Wellbeing,5
+L319,CR33,Sleep Better,Wellbeing,4
+L319,CR36,Guitar for Beginners,Creative,4
+L319,CR37,Music Theory,Creative,3
+L319,CR38,Video Editing,Creative,5
+L320,CR02,SQL for Beginners,Data,3
+L320,CR05,Python for Data,Data,3
+L320,CR11,Design Basics,Design,4
+L320,CR12,Figma for Beginners,Design,4
+L320,CR13,Typography,Design,4
+L320,CR15,Drawing for Beginners,Design,5
+L320,CR16,Personal Finance,Business,3
+L320,CR22,Beginner German,Languages,1
+L320,CR23,Beginner Japanese,Languages,2
+L320,CR25,Hindi Grammar Refresher,Languages,2
+L320,CR30,Writing Emails That Work,Communication,4
+L320,CR36,Guitar for Beginners,Creative,4
+L320,CR37,Music Theory,Creative,4
+L320,CR39,Photography Basics,Creative,3
+L321,CR01,Spreadsheet Basics,Data,2
+L321,CR02,SQL for Beginners,Data,4
+L321,CR07,Web Pages with HTML and CSS,Coding,3
+L321,CR09,Git and GitHub,Coding,4
+L321,CR10,Build a Mobile App,Coding,3
+L321,CR11,Design Basics,Design,3
+L321,CR17,Business Writing,Business,4
+L321,CR18,Digital Marketing,Business,4
+L321,CR19,Starting a Small Business,Business,5
+L321,CR26,Public Speaking,Communication,4
+L321,CR27,Interview Skills,Communication,4
+L321,CR28,Storytelling,Communication,4
+L321,CR30,Writing Emails That Work,Communication,4
+L321,CR31,Yoga at Home,Wellbeing,4
+L321,CR35,Running for Beginners,Wellbeing,3
+L321,CR38,Video Editing,Creative,3
+L322,CR16,Personal Finance,Business,5
+L322,CR26,Public Speaking,Communication,4
+L322,CR28,Storytelling,Communication,4
+L322,CR29,Negotiation Basics,Communication,5
+L322,CR30,Writing Emails That Work,Communication,5
+L322,CR32,Healthy Cooking,Wellbeing,4
+L323,CR02,SQL for Beginners,Data,3
+L323,CR04,Data Visualisation,Data,3
+L323,CR05,Python for Data,Data,3
+L323,CR15,Drawing for Beginners,Design,3
+L323,CR16,Personal Finance,Business,5
+L323,CR17,Business Writing,Business,5
+L323,CR18,Digital Marketing,Business,4
+L323,CR19,Starting a Small Business,Business,5
+L323,CR20,Excel for Business,Business,5
+L323,CR26,Public Speaking,Communication,3
+L323,CR28,Storytelling,Communication,4
+L323,CR30,Writing Emails That Work,Communication,4
+L323,CR36,Guitar for Beginners,Creative,3
+L323,CR37,Music Theory,Creative,3
+L323,CR38,Video Editing,Creative,3
+L324,CR03,Statistics Made Simple,Data,3
+L324,CR04,Data Visualisation,Data,3
+L324,CR05,Python for Data,Data,3
+L324,CR07,Web Pages with HTML and CSS,Coding,3
+L324,CR12,Figma for Beginners,Design,3
+L324,CR14,Photo Editing,Design,3
+L324,CR17,Business Writing,Business,4
+L324,CR19,Starting a Small Business,Business,4
+L324,CR22,Beginner German,Languages,2
+L324,CR28,Storytelling,Communication,4
+L324,CR29,Negotiation Basics,Communication,3
+L324,CR30,Writing Emails That Work,Communication,5
+L324,CR33,Sleep Better,Wellbeing,2
+L324,CR36,Guitar for Beginners,Creative,4
+L324,CR37,Music Theory,Creative,3
+L325,CR01,Spreadsheet Basics,Data,3
+L325,CR02,SQL for Beginners,Data,4
+L325,CR03,Statistics Made Simple,Data,5
+L325,CR04,Data Visualisation,Data,4
+L325,CR05,Python for Data,Data,4
+L325,CR06,Intro to Programming,Coding,3
+L325,CR12,Figma for Beginners,Design,1
+L325,CR19,Starting a Small Business,Business,3
+L325,CR21,Spoken English,Languages,2
+L325,CR22,Beginner German,Languages,1
+L325,CR39,Photography Basics,Creative,3
+L326,CR02,SQL for Beginners,Data,4
+L326,CR03,Statistics Made Simple,Data,4
+L326,CR05,Python for Data,Data,5
+L326,CR06,Intro to Programming,Coding,5
+L326,CR10,Build a Mobile App,Coding,5
+L326,CR11,Design Basics,Design,4
+L326,CR16,Personal Finance,Business,3
+L326,CR24,Beginner French,Languages,3
+L327,CR02,SQL for Beginners,Data,1
+L327,CR06,Intro to Programming,Coding,2
+L327,CR08,JavaScript Essentials,Coding,3
+L327,CR21,Spoken English,Languages,5
+L327,CR22,Beginner German,Languages,3
+L327,CR23,Beginner Japanese,Languages,4
+L327,CR24,Beginner French,Languages,4
+L327,CR27,Interview Skills,Communication,4
+L327,CR28,Storytelling,Communication,4
+L327,CR30,Writing Emails That Work,Communication,3
+L327,CR32,Healthy Cooking,Wellbeing,3
+L327,CR34,Mindful Study Habits,Wellbeing,3
+L327,CR40,Creative Writing,Creative,2
+L328,CR01,Spreadsheet Basics,Data,2
+L328,CR05,Python for Data,Data,3
+L328,CR12,Figma for Beginners,Design,4
+L328,CR13,Typography,Design,4
+L328,CR14,Photo Editing,Design,5
+L328,CR26,Public Speaking,Communication,2
+L328,CR29,Negotiation Basics,Communication,3
+L328,CR36,Guitar for Beginners,Creative,5
+L328,CR37,Music Theory,Creative,5
+L328,CR38,Video Editing,Creative,5
+L328,CR39,Photography Basics,Creative,4
+L328,CR40,Creative Writing,Creative,4
+L329,CR01,Spreadsheet Basics,Data,5
+L329,CR04,Data Visualisation,Data,4
+L329,CR05,Python for Data,Data,5
+L329,CR08,JavaScript Essentials,Coding,4
+L329,CR12,Figma for Beginners,Design,2
+L329,CR13,Typography,Design,4
+L329,CR14,Photo Editing,Design,4
+L329,CR15,Drawing for Beginners,Design,3
+L329,CR21,Spoken English,Languages,1
+L329,CR22,Beginner German,Languages,3
+L329,CR37,Music Theory,Creative,3
+L330,CR01,Spreadsheet Basics,Data,2
+L330,CR06,Intro to Programming,Coding,3
+L330,CR09,Git and GitHub,Coding,4
+L330,CR11,Design Basics,Design,3
+L330,CR15,Drawing for Beginners,Design,3
+L330,CR27,Interview Skills,Communication,5
+L330,CR28,Storytelling,Communication,3
+L330,CR29,Negotiation Basics,Communication,3
+L330,CR30,Writing Emails That Work,Communication,4
+L330,CR38,Video Editing,Creative,3
+L331,CR01,Spreadsheet Basics,Data,3
+L331,CR05,Python for Data,Data,5
+L331,CR06,Intro to Programming,Coding,4
+L331,CR07,Web Pages with HTML and CSS,Coding,4
+L331,CR08,JavaScript Essentials,Coding,4
+L331,CR10,Build a Mobile App,Coding,4
+L331,CR11,Design Basics,Design,3
+L331,CR14,Photo Editing,Design,3
+L331,CR23,Beginner Japanese,Languages,5
+L331,CR25,Hindi Grammar Refresher,Languages,3
+L331,CR27,Interview Skills,Communication,3
+L331,CR32,Healthy Cooking,Wellbeing,4
+L331,CR36,Guitar for Beginners,Creative,2
+L331,CR38,Video Editing,Creative,4
+L332,CR01,Spreadsheet Basics,Data,4
+L332,CR02,SQL for Beginners,Data,5
+L332,CR04,Data Visualisation,Data,4
+L332,CR05,Python for Data,Data,5
+L332,CR12,Figma for Beginners,Design,3
+L332,CR15,Drawing for Beginners,Design,3
+L332,CR19,Starting a Small Business,Business,3
+L332,CR21,Spoken English,Languages,3
+L332,CR27,Interview Skills,Communication,3
+L332,CR34,Mindful Study Habits,Wellbeing,3
+L332,CR35,Running for Beginners,Wellbeing,3
+L332,CR37,Music Theory,Creative,3
+L332,CR38,Video Editing,Creative,4
+L333,CR01,Spreadsheet Basics,Data,4
+L333,CR02,SQL for Beginners,Data,4
+L333,CR07,Web Pages with HTML and CSS,Coding,4
+L333,CR11,Design Basics,Design,3
+L333,CR13,Typography,Design,3
+L333,CR17,Business Writing,Business,4
+L333,CR24,Beginner French,Languages,4
+L333,CR31,Yoga at Home,Wellbeing,3
+L333,CR32,Healthy Cooking,Wellbeing,3
+L334,CR06,Intro to Programming,Coding,5
+L334,CR08,JavaScript Essentials,Coding,5
+L334,CR09,Git and GitHub,Coding,3
+L334,CR12,Figma for Beginners,Design,3
+L334,CR13,Typography,Design,3
+L334,CR14,Photo Editing,Design,2
+L334,CR17,Business Writing,Business,3
+L334,CR23,Beginner Japanese,Languages,3
+L334,CR26,Public Speaking,Communication,4
+L334,CR27,Interview Skills,Communication,5
+L334,CR28,Storytelling,Communication,5
+L334,CR30,Writing Emails That Work,Communication,5
+L334,CR31,Yoga at Home,Wellbeing,4
+L334,CR32,Healthy Cooking,Wellbeing,4
+L334,CR33,Sleep Better,Wellbeing,3
+L334,CR34,Mindful Study Habits,Wellbeing,3
+L335,CR01,Spreadsheet Basics,Data,4
+L335,CR02,SQL for Beginners,Data,4
+L335,CR03,Statistics Made Simple,Data,4
+L335,CR04,Data Visualisation,Data,4
+L335,CR05,Python for Data,Data,4
+L335,CR06,Intro to Programming,Coding,3
+L335,CR07,Web Pages with HTML and CSS,Coding,3
+L335,CR08,JavaScript Essentials,Coding,5
+L335,CR09,Git and GitHub,Coding,4
+L335,CR10,Build a Mobile App,Coding,5
+L335,CR11,Design Basics,Design,2
+L335,CR13,Typography,Design,4
+L335,CR16,Personal Finance,Business,3
+L335,CR19,Starting a Small Business,Business,4
+L335,CR22,Beginner German,Languages,2
+L335,CR24,Beginner French,Languages,3
+L335,CR26,Public Speaking,Communication,3
+L335,CR38,Video Editing,Creative,4
+L336,CR08,JavaScript Essentials,Coding,4
+L336,CR11,Design Basics,Design,5
+L336,CR12,Figma for Beginners,Design,3
+L336,CR13,Typography,Design,5
+L336,CR14,Photo Editing,Design,4
+L336,CR15,Drawing for Beginners,Design,4
+L336,CR17,Business Writing,Business,3
+L336,CR18,Digital Marketing,Business,3
+L336,CR20,Excel for Business,Business,2
+L336,CR22,Beginner German,Languages,2
+L336,CR27,Interview Skills,Communication,3
+L336,CR31,Yoga at Home,Wellbeing,4
+L336,CR36,Guitar for Beginners,Creative,4
+L336,CR38,Video Editing,Creative,3
+L336,CR39,Photography Basics,Creative,4
+L336,CR40,Creative Writing,Creative,3
+L337,CR02,SQL for Beginners,Data,4
+L337,CR04,Data Visualisation,Data,3
+L337,CR05,Python for Data,Data,4
+L337,CR06,Intro to Programming,Coding,4
+L337,CR08,JavaScript Essentials,Coding,5
+L337,CR09,Git and GitHub,Coding,5
+L338,CR12,Figma for Beginners,Design,4
+L338,CR13,Typography,Design,4
+L338,CR14,Photo Editing,Design,5
+L338,CR16,Personal Finance,Business,2
+L338,CR17,Business Writing,Business,3
+L338,CR18,Digital Marketing,Business,2
+L338,CR36,Guitar for Beginners,Creative,3
+L338,CR37,Music Theory,Creative,3
+L338,CR39,Photography Basics,Creative,5
+L339,CR06,Intro to Programming,Coding,2
+L339,CR11,Design Basics,Design,4
+L339,CR12,Figma for Beginners,Design,4
+L339,CR13,Typography,Design,5
+L339,CR15,Drawing for Beginners,Design,3
+L339,CR18,Digital Marketing,Business,2
+L339,CR22,Beginner German,Languages,2
+L339,CR23,Beginner Japanese,Languages,4
+L339,CR29,Negotiation Basics,Communication,2
+L339,CR32,Healthy Cooking,Wellbeing,2
+L339,CR35,Running for Beginners,Wellbeing,1
+L339,CR37,Music Theory,Creative,3
+L339,CR39,Photography Basics,Creative,4
+L339,CR40,Creative Writing,Creative,4
+L340,CR03,Statistics Made Simple,Data,4
+L340,CR05,Python for Data,Data,4
+L340,CR06,Intro to Programming,Coding,4
+L340,CR07,Web Pages with HTML and CSS,Coding,4
+L340,CR08,JavaScript Essentials,Coding,5
+L340,CR09,Git and GitHub,Coding,5
+L340,CR10,Build a Mobile App,Coding,4
+L340,CR26,Public Speaking,Communication,3
+L340,CR32,Healthy Cooking,Wellbeing,3
+L340,CR34,Mindful Study Habits,Wellbeing,4
+L340,CR35,Running for Beginners,Wellbeing,2
+L340,CR36,Guitar for Beginners,Creative,2
+L341,CR05,Python for Data,Data,2
+L341,CR11,Design Basics,Design,4
+L341,CR12,Figma for Beginners,Design,3
+L341,CR21,Spoken English,Languages,4
+L341,CR22,Beginner German,Languages,4
+L341,CR24,Beginner French,Languages,4
+L341,CR25,Hindi Grammar Refresher,Languages,5
+L341,CR26,Public Speaking,Communication,3
+L341,CR28,Storytelling,Communication,4
+L341,CR40,Creative Writing,Creative,2
+L342,CR05,Python for Data,Data,3
+L342,CR06,Intro to Programming,Coding,4
+L342,CR08,JavaScript Essentials,Coding,5
+L342,CR09,Git and GitHub,Coding,4
+L342,CR10,Build a Mobile App,Coding,5
+L342,CR12,Figma for Beginners,Design,2
+L342,CR26,Public Speaking,Communication,3
+L342,CR27,Interview Skills,Communication,4
+L342,CR30,Writing Emails That Work,Communication,4
+L342,CR33,Sleep Better,Wellbeing,4
+L342,CR36,Guitar for Beginners,Creative,2
+L342,CR40,Creative Writing,Creative,2
+L343,CR05,Python for Data,Data,3
+L343,CR08,JavaScript Essentials,Coding,4
+L343,CR16,Personal Finance,Business,4
+L343,CR19,Starting a Small Business,Business,5
+L343,CR26,Public Speaking,Communication,3
+L343,CR27,Interview Skills,Communication,5
+L343,CR28,Storytelling,Communication,5
+L343,CR39,Photography Basics,Creative,3
+L344,CR11,Design Basics,Design,5
+L344,CR12,Figma for Beginners,Design,4
+L344,CR13,Typography,Design,4
+L344,CR22,Beginner German,Languages,2
+L344,CR26,Public Speaking,Communication,2
+L344,CR40,Creative Writing,Creative,4
+L345,CR03,Statistics Made Simple,Data,4
+L345,CR06,Intro to Programming,Coding,4
+L345,CR07,Web Pages with HTML and CSS,Coding,5
+L345,CR08,JavaScript Essentials,Coding,5
+L345,CR12,Figma for Beginners,Design,3
+L345,CR14,Photo Editing,Design,4
+L345,CR17,Business Writing,Business,4
+L345,CR20,Excel for Business,Business,2
+L345,CR21,Spoken English,Languages,4
+L345,CR22,Beginner German,Languages,3
+L345,CR23,Beginner Japanese,Languages,4
+L345,CR26,Public Speaking,Communication,3
+L345,CR28,Storytelling,Communication,2
+L345,CR30,Writing Emails That Work,Communication,3
+L345,CR34,Mindful Study Habits,Wellbeing,3
+L345,CR40,Creative Writing,Creative,2
+L346,CR01,Spreadsheet Basics,Data,3
+L346,CR02,SQL for Beginners,Data,4
+L346,CR03,Statistics Made Simple,Data,4
+L346,CR04,Data Visualisation,Data,5
+L346,CR05,Python for Data,Data,5
+L346,CR06,Intro to Programming,Coding,3
+L346,CR07,Web Pages with HTML and CSS,Coding,4
+L346,CR08,JavaScript Essentials,Coding,4
+L346,CR09,Git and GitHub,Coding,4
+L346,CR10,Build a Mobile App,Coding,5
+L346,CR14,Photo Editing,Design,3
+L346,CR17,Business Writing,Business,1
+L346,CR28,Storytelling,Communication,3
+L346,CR30,Writing Emails That Work,Communication,3
+L346,CR35,Running for Beginners,Wellbeing,2
+L346,CR37,Music Theory,Creative,2
+L347,CR01,Spreadsheet Basics,Data,3
+L347,CR03,Statistics Made Simple,Data,3
+L347,CR06,Intro to Programming,Coding,4
+L347,CR07,Web Pages with HTML and CSS,Coding,5
+L347,CR10,Build a Mobile App,Coding,5
+L347,CR23,Beginner Japanese,Languages,4
+L347,CR29,Negotiation Basics,Communication,3
+L347,CR30,Writing Emails That Work,Communication,3
+L347,CR34,Mindful Study Habits,Wellbeing,3
+L348,CR05,Python for Data,Data,2
+L348,CR07,Web Pages with HTML and CSS,Coding,2
+L348,CR16,Personal Finance,Business,2
+L348,CR19,Starting a Small Business,Business,3
+L348,CR21,Spoken English,Languages,4
+L348,CR23,Beginner Japanese,Languages,3
+L348,CR24,Beginner French,Languages,4
+L348,CR25,Hindi Grammar Refresher,Languages,4
+L348,CR27,Interview Skills,Communication,5
+L348,CR28,Storytelling,Communication,3
+L348,CR30,Writing Emails That Work,Communication,4
+L348,CR36,Guitar for Beginners,Creative,3
+L348,CR37,Music Theory,Creative,2
+L348,CR39,Photography Basics,Creative,4
+L348,CR40,Creative Writing,Creative,3
+L349,CR01,Spreadsheet Basics,Data,4
+L349,CR02,SQL for Beginners,Data,5
+L349,CR03,Statistics Made Simple,Data,5
+L349,CR04,Data Visualisation,Data,5
+L349,CR06,Intro to Programming,Coding,4
+L349,CR07,Web Pages with HTML and CSS,Coding,5
+L349,CR13,Typography,Design,2
+L349,CR30,Writing Emails That Work,Communication,3
+L349,CR33,Sleep Better,Wellbeing,3
+L349,CR38,Video Editing,Creative,4
+L350,CR01,Spreadsheet Basics,Data,4
+L350,CR02,SQL for Beginners,Data,5
+L350,CR03,Statistics Made Simple,Data,5
+L350,CR04,Data Visualisation,Data,5
+L350,CR05,Python for Data,Data,5
+L350,CR21,Spoken English,Languages,5
+L350,CR25,Hindi Grammar Refresher,Languages,5
+L351,CR11,Design Basics,Design,5
+L351,CR12,Figma for Beginners,Design,4
+L351,CR14,Photo Editing,Design,4
+L351,CR21,Spoken English,Languages,4
+L351,CR22,Beginner German,Languages,4
+L351,CR23,Beginner Japanese,Languages,5
+L351,CR25,Hindi Grammar Refresher,Languages,5
+L351,CR28,Storytelling,Communication,2
+L351,CR33,Sleep Better,Wellbeing,3
+L352,CR03,Statistics Made Simple,Data,3
+L352,CR11,Design Basics,Design,4
+L352,CR12,Figma for Beginners,Design,4
+L352,CR13,Typography,Design,4
+L352,CR14,Photo Editing,Design,4
+L352,CR16,Personal Finance,Business,4
+L352,CR17,Business Writing,Business,4
+L352,CR19,Starting a Small Business,Business,5
+L352,CR20,Excel for Business,Business,4
+L352,CR32,Healthy Cooking,Wellbeing,3
+L352,CR35,Running for Beginners,Wellbeing,3
+L352,CR38,Video Editing,Creative,3
+L353,CR01,Spreadsheet Basics,Data,2
+L353,CR19,Starting a Small Business,Business,4
+L353,CR21,Spoken English,Languages,2
+L353,CR22,Beginner German,Languages,2
+L353,CR31,Yoga at Home,Wellbeing,4
+L353,CR32,Healthy Cooking,Wellbeing,5
+L353,CR34,Mindful Study Habits,Wellbeing,5
+L353,CR35,Running for Beginners,Wellbeing,4
+L353,CR36,Guitar for Beginners,Creative,2
+L354,CR02,SQL for Beginners,Data,3
+L354,CR17,Business Writing,Business,3
+L354,CR24,Beginner French,Languages,3
+L354,CR32,Healthy Cooking,Wellbeing,5
+L354,CR33,Sleep Better,Wellbeing,5
+L354,CR34,Mindful Study Habits,Wellbeing,4
+L354,CR35,Running for Beginners,Wellbeing,5
+L354,CR37,Music Theory,Creative,4
+L354,CR40,Creative Writing,Creative,4
+L355,CR06,Intro to Programming,Coding,2
+L355,CR11,Design Basics,Design,4
+L355,CR18,Digital Marketing,Business,2
+L355,CR31,Yoga at Home,Wellbeing,5
+L355,CR32,Healthy Cooking,Wellbeing,4
+L355,CR33,Sleep Better,Wellbeing,3
+L355,CR35,Running for Beginners,Wellbeing,3
+L355,CR36,Guitar for Beginners,Creative,3
+L355,CR37,Music Theory,Creative,5
+L355,CR40,Creative Writing,Creative,4
+L356,CR11,Design Basics,Design,4
+L356,CR14,Photo Editing,Design,4
+L356,CR15,Drawing for Beginners,Design,3
+L356,CR27,Interview Skills,Communication,4
+L356,CR28,Storytelling,Communication,3
+L356,CR30,Writing Emails That Work,Communication,5
+L356,CR34,Mindful Study Habits,Wellbeing,3
+L356,CR36,Guitar for Beginners,Creative,3
+L356,CR39,Photography Basics,Creative,2
+L357,CR01,Spreadsheet Basics,Data,4
+L357,CR03,Statistics Made Simple,Data,3
+L357,CR05,Python for Data,Data,5
+L357,CR11,Design Basics,Design,3
+L357,CR12,Figma for Beginners,Design,4
+L357,CR13,Typography,Design,3
+L357,CR14,Photo Editing,Design,3
+L357,CR15,Drawing for Beginners,Design,3
+L357,CR30,Writing Emails That Work,Communication,2
+L357,CR40,Creative Writing,Creative,2
+L358,CR11,Design Basics,Design,3
+L358,CR12,Figma for Beginners,Design,3
+L358,CR16,Personal Finance,Business,3
+L358,CR21,Spoken English,Languages,4
+L358,CR22,Beginner German,Languages,4
+L358,CR23,Beginner Japanese,Languages,5
+L358,CR24,Beginner French,Languages,5
+L358,CR25,Hindi Grammar Refresher,Languages,4
+L358,CR26,Public Speaking,Communication,4
+L358,CR27,Interview Skills,Communication,4
+L358,CR28,Storytelling,Communication,3
+L358,CR30,Writing Emails That Work,Communication,3
+L359,CR01,Spreadsheet Basics,Data,1
+L359,CR02,SQL for Beginners,Data,4
+L359,CR06,Intro to Programming,Coding,4
+L359,CR07,Web Pages with HTML and CSS,Coding,4
+L359,CR09,Git and GitHub,Coding,3
+L359,CR10,Build a Mobile App,Coding,5
+L359,CR11,Design Basics,Design,3
+L359,CR12,Figma for Beginners,Design,3
+L359,CR14,Photo Editing,Design,2
+L359,CR21,Spoken English,Languages,3
+L359,CR22,Beginner German,Languages,4
+L359,CR23,Beginner Japanese,Languages,4
+L359,CR24,Beginner French,Languages,4
+L359,CR28,Storytelling,Communication,3
+L359,CR32,Healthy Cooking,Wellbeing,3
+L359,CR35,Running for Beginners,Wellbeing,2
+L360,CR06,Intro to Programming,Coding,5
+L360,CR07,Web Pages with HTML and CSS,Coding,5
+L360,CR08,JavaScript Essentials,Coding,5
+L360,CR09,Git and GitHub,Coding,5
+L360,CR10,Build a Mobile App,Coding,5
+L360,CR11,Design Basics,Design,5
+L360,CR19,Starting a Small Business,Business,4
+L360,CR22,Beginner German,Languages,3
+L360,CR26,Public Speaking,Communication,5
+L360,CR27,Interview Skills,Communication,5
+L360,CR28,Storytelling,Communication,4
+L360,CR29,Negotiation Basics,Communication,4
+L360,CR30,Writing Emails That Work,Communication,3
+L360,CR34,Mindful Study Habits,Wellbeing,4
+L360,CR36,Guitar for Beginners,Creative,3
+L360,CR38,Video Editing,Creative,3
+L361,CR08,JavaScript Essentials,Coding,3
+L361,CR09,Git and GitHub,Coding,3
+L361,CR10,Build a Mobile App,Coding,3
+L361,CR16,Personal Finance,Business,5
+L361,CR17,Business Writing,Business,4
+L361,CR18,Digital Marketing,Business,4
+L361,CR20,Excel for Business,Business,4
+L361,CR21,Spoken English,Languages,3
+L361,CR26,Public Speaking,Communication,3
+L361,CR27,Interview Skills,Communication,4
+L361,CR30,Writing Emails That Work,Communication,4
+L361,CR35,Running for Beginners,Wellbeing,2
+L361,CR39,Photography Basics,Creative,2
+L361,CR40,Creative Writing,Creative,1
+L362,CR04,Data Visualisation,Data,3
+L362,CR11,Design Basics,Design,4
+L362,CR12,Figma for Beginners,Design,2
+L362,CR13,Typography,Design,3
+L362,CR14,Photo Editing,Design,2
+L362,CR16,Personal Finance,Business,3
+L362,CR17,Business Writing,Business,3
+L362,CR25,Hindi Grammar Refresher,Languages,3
+L362,CR28,Storytelling,Communication,2
+L362,CR32,Healthy Cooking,Wellbeing,5
+L362,CR34,Mindful Study Habits,Wellbeing,5
+L362,CR35,Running for Beginners,Wellbeing,5
+L362,CR36,Guitar for Beginners,Creative,4
+L362,CR38,Video Editing,Creative,5
+L362,CR40,Creative Writing,Creative,4
+L363,CR11,Design Basics,Design,3
+L363,CR16,Personal Finance,Business,4
+L363,CR26,Public Speaking,Communication,1
+L363,CR33,Sleep Better,Wellbeing,4
+L363,CR34,Mindful Study Habits,Wellbeing,4
+L363,CR35,Running for Beginners,Wellbeing,4
+L363,CR36,Guitar for Beginners,Creative,3
+L364,CR01,Spreadsheet Basics,Data,3
+L364,CR02,SQL for Beginners,Data,4
+L364,CR04,Data Visualisation,Data,3
+L364,CR05,Python for Data,Data,4
+L364,CR10,Build a Mobile App,Coding,3
+L364,CR11,Design Basics,Design,3
+L364,CR17,Business Writing,Business,3
+L364,CR19,Starting a Small Business,Business,3
+L364,CR33,Sleep Better,Wellbeing,3
+L365,CR21,Spoken English,Languages,4
+L365,CR22,Beginner German,Languages,4
+L365,CR24,Beginner French,Languages,4
+L365,CR25,Hindi Grammar Refresher,Languages,5
+L365,CR26,Public Speaking,Communication,3
+L365,CR28,Storytelling,Communication,4
+L365,CR35,Running for Beginners,Wellbeing,2
+L365,CR37,Music Theory,Creative,3
+L366,CR09,Git and GitHub,Coding,2
+L366,CR12,Figma for Beginners,Design,2
+L366,CR13,Typography,Design,2
+L366,CR18,Digital Marketing,Business,3
+L366,CR21,Spoken English,Languages,4
+L366,CR22,Beginner German,Languages,4
+L366,CR23,Beginner Japanese,Languages,4
+L366,CR26,Public Speaking,Communication,1
+L366,CR28,Storytelling,Communication,2
+L366,CR31,Yoga at Home,Wellbeing,4
+L366,CR35,Running for Beginners,Wellbeing,4
+L367,CR06,Intro to Programming,Coding,2
+L367,CR11,Design Basics,Design,3
+L367,CR16,Personal Finance,Business,3
+L367,CR21,Spoken English,Languages,2
+L367,CR31,Yoga at Home,Wellbeing,5
+L367,CR32,Healthy Cooking,Wellbeing,5
+L367,CR33,Sleep Better,Wellbeing,4
+L367,CR34,Mindful Study Habits,Wellbeing,4
+L367,CR36,Guitar for Beginners,Creative,4
+L367,CR39,Photography Basics,Creative,3
+L367,CR40,Creative Writing,Creative,3
+L368,CR06,Intro to Programming,Coding,2
+L368,CR07,Web Pages with HTML and CSS,Coding,3
+L368,CR08,JavaScript Essentials,Coding,3
+L368,CR11,Design Basics,Design,3
+L368,CR13,Typography,Design,3
+L368,CR18,Digital Marketing,Business,2
+L368,CR23,Beginner Japanese,Languages,2
+L368,CR26,Public Speaking,Communication,4
+L368,CR27,Interview Skills,Communication,5
+L368,CR28,Storytelling,Communication,4
+L368,CR31,Yoga at Home,Wellbeing,5
+L368,CR33,Sleep Better,Wellbeing,5
+L368,CR36,Guitar for Beginners,Creative,3
+L369,CR06,Intro to Programming,Coding,3
+L369,CR12,Figma for Beginners,Design,3
+L369,CR21,Spoken English,Languages,4
+L369,CR22,Beginner German,Languages,4
+L369,CR24,Beginner French,Languages,4
+L369,CR26,Public Speaking,Communication,3
+L369,CR28,Storytelling,Communication,4
+L369,CR29,Negotiation Basics,Communication,4
+L369,CR30,Writing Emails That Work,Communication,5
+L369,CR38,Video Editing,Creative,3
+L370,CR01,Spreadsheet Basics,Data,4
+L370,CR03,Statistics Made Simple,Data,5
+L370,CR05,Python for Data,Data,5
+L370,CR06,Intro to Programming,Coding,4
+L370,CR10,Build a Mobile App,Coding,4
+L370,CR17,Business Writing,Business,3
+L371,CR02,SQL for Beginners,Data,3
+L371,CR03,Statistics Made Simple,Data,4
+L371,CR19,Starting a Small Business,Business,4
+L371,CR26,Public Speaking,Communication,4
+L371,CR27,Interview Skills,Communication,5
+L371,CR28,Storytelling,Communication,5
+L371,CR33,Sleep Better,Wellbeing,3
+L371,CR34,Mindful Study Habits,Wellbeing,3
+L372,CR11,Design Basics,Design,5
+L372,CR13,Typography,Design,4
+L372,CR14,Photo Editing,Design,4
+L372,CR17,Business Writing,Business,3
+L372,CR25,Hindi Grammar Refresher,Languages,2
+L372,CR26,Public Speaking,Communication,3
+L372,CR32,Healthy Cooking,Wellbeing,3
+L373,CR02,SQL for Beginners,Data,3
+L373,CR06,Intro to Programming,Coding,5
+L373,CR07,Web Pages with HTML and CSS,Coding,5
+L373,CR08,JavaScript Essentials,Coding,5
+L373,CR09,Git and GitHub,Coding,5
+L373,CR11,Design Basics,Design,5
+L373,CR12,Figma for Beginners,Design,4
+L373,CR13,Typography,Design,5
+L373,CR14,Photo Editing,Design,4
+L373,CR15,Drawing for Beginners,Design,5
+L373,CR19,Starting a Small Business,Business,4
+L373,CR23,Beginner Japanese,Languages,3
+L373,CR25,Hindi Grammar Refresher,Languages,4
+L373,CR26,Public Speaking,Communication,3
+L373,CR28,Storytelling,Communication,3
+L373,CR32,Healthy Cooking,Wellbeing,3
+L373,CR36,Guitar for Beginners,Creative,2
+L374,CR02,SQL for Beginners,Data,4
+L374,CR04,Data Visualisation,Data,5
+L374,CR05,Python for Data,Data,5
+L374,CR06,Intro to Programming,Coding,5
+L374,CR07,Web Pages with HTML and CSS,Coding,4
+L374,CR08,JavaScript Essentials,Coding,5
+L374,CR09,Git and GitHub,Coding,4
+L374,CR13,Typography,Design,3
+L374,CR14,Photo Editing,Design,4
+L374,CR19,Starting a Small Business,Business,4
+L374,CR22,Beginner German,Languages,3
+L374,CR23,Beginner Japanese,Languages,4
+L374,CR26,Public Speaking,Communication,2
+L374,CR31,Yoga at Home,Wellbeing,2
+L374,CR38,Video Editing,Creative,3
+L375,CR05,Python for Data,Data,4
+L375,CR07,Web Pages with HTML and CSS,Coding,3
+L375,CR12,Figma for Beginners,Design,3
+L375,CR13,Typography,Design,5
+L375,CR26,Public Speaking,Communication,2
+L375,CR33,Sleep Better,Wellbeing,3
+L375,CR36,Guitar for Beginners,Creative,4
+L375,CR37,Music Theory,Creative,5
+L376,CR05,Python for Data,Data,4
+L376,CR14,Photo Editing,Design,3
+L376,CR16,Personal Finance,Business,5
+L376,CR17,Business Writing,Business,5
+L376,CR18,Digital Marketing,Business,5
+L376,CR19,Starting a Small Business,Business,4
+L376,CR23,Beginner Japanese,Languages,2
+L376,CR25,Hindi Grammar Refresher,Languages,3
+L376,CR26,Public Speaking,Communication,3
+L376,CR27,Interview Skills,Communication,4
+L376,CR28,Storytelling,Communication,4
+L376,CR30,Writing Emails That Work,Communication,3
+L376,CR33,Sleep Better,Wellbeing,3
+L376,CR35,Running for Beginners,Wellbeing,1
+L377,CR01,Spreadsheet Basics,Data,5
+L377,CR02,SQL for Beginners,Data,4
+L377,CR03,Statistics Made Simple,Data,4
+L377,CR05,Python for Data,Data,4
+L377,CR06,Intro to Programming,Coding,3
+L377,CR07,Web Pages with HTML and CSS,Coding,3
+L377,CR08,JavaScript Essentials,Coding,5
+L377,CR09,Git and GitHub,Coding,4
+L377,CR10,Build a Mobile App,Coding,4
+L377,CR12,Figma for Beginners,Design,3
+L377,CR15,Drawing for Beginners,Design,3
+L377,CR20,Excel for Business,Business,1
+L377,CR21,Spoken English,Languages,2
+L377,CR22,Beginner German,Languages,2
+L377,CR24,Beginner French,Languages,3
+L377,CR32,Healthy Cooking,Wellbeing,3
+L377,CR37,Music Theory,Creative,4
+L378,CR01,Spreadsheet Basics,Data,2
+L378,CR11,Design Basics,Design,4
+L378,CR12,Figma for Beginners,Design,2
+L378,CR14,Photo Editing,Design,2
+L378,CR16,Personal Finance,Business,5
+L378,CR18,Digital Marketing,Business,3
+L378,CR19,Starting a Small Business,Business,4
+L378,CR22,Beginner German,Languages,3
+L378,CR26,Public Speaking,Communication,4
+L378,CR27,Interview Skills,Communication,4
+L378,CR28,Storytelling,Communication,4
+L378,CR29,Negotiation Basics,Communication,5
+L378,CR30,Writing Emails That Work,Communication,5
+L379,CR01,Spreadsheet Basics,Data,4
+L379,CR02,SQL for Beginners,Data,5
+L379,CR03,Statistics Made Simple,Data,5
+L379,CR08,JavaScript Essentials,Coding,5
+L379,CR10,Build a Mobile App,Coding,5
+L379,CR11,Design Basics,Design,4
+L379,CR19,Starting a Small Business,Business,5
+L379,CR28,Storytelling,Communication,3
+L379,CR36,Guitar for Beginners,Creative,3
+L379,CR40,Creative Writing,Creative,1
+L380,CR01,Spreadsheet Basics,Data,4
+L380,CR02,SQL for Beginners,Data,4
+L380,CR04,Data Visualisation,Data,5
+L380,CR05,Python for Data,Data,5
+L380,CR11,Design Basics,Design,4
+L380,CR13,Typography,Design,5
+L380,CR14,Photo Editing,Design,4
+L380,CR17,Business Writing,Business,3
+L380,CR23,Beginner Japanese,Languages,4
+L380,CR28,Storytelling,Communication,3
+L380,CR33,Sleep Better,Wellbeing,3
+L380,CR34,Mindful Study Habits,Wellbeing,4
+L380,CR36,Guitar for Beginners,Creative,4
+L380,CR40,Creative Writing,Creative,2
+L381,CR13,Typography,Design,5
+L381,CR14,Photo Editing,Design,3
+L381,CR16,Personal Finance,Business,4
+L381,CR17,Business Writing,Business,4
+L381,CR21,Spoken English,Languages,4
+L381,CR27,Interview Skills,Communication,5
+L381,CR32,Healthy Cooking,Wellbeing,5
+L381,CR33,Sleep Better,Wellbeing,5
+L381,CR34,Mindful Study Habits,Wellbeing,5
+L381,CR35,Running for Beginners,Wellbeing,5
+L381,CR36,Guitar for Beginners,Creative,3
+L382,CR06,Intro to Programming,Coding,2
+L382,CR16,Personal Finance,Business,4
+L382,CR17,Business Writing,Business,4
+L382,CR18,Digital Marketing,Business,4
+L382,CR19,Starting a Small Business,Business,4
+L382,CR20,Excel for Business,Business,3
+L382,CR26,Public Speaking,Communication,4
+L382,CR27,Interview Skills,Communication,4
+L382,CR28,Storytelling,Communication,5
+L382,CR30,Writing Emails That Work,Communication,5
+L382,CR35,Running for Beginners,Wellbeing,3
+L383,CR06,Intro to Programming,Coding,3
+L383,CR09,Git and GitHub,Coding,3
+L383,CR11,Design Basics,Design,2
+L383,CR12,Figma for Beginners,Design,3
+L383,CR16,Personal Finance,Business,5
+L383,CR17,Business Writing,Business,5
+L383,CR18,Digital Marketing,Business,5
+L383,CR19,Starting a Small Business,Business,5
+L383,CR20,Excel for Business,Business,2
+L383,CR21,Spoken English,Languages,2
+L383,CR23,Beginner Japanese,Languages,4
+L383,CR26,Public Speaking,Communication,3
+L383,CR27,Interview Skills,Communication,4
+L383,CR28,Storytelling,Communication,4
+L383,CR29,Negotiation Basics,Communication,4
+L383,CR30,Writing Emails That Work,Communication,5
+L383,CR34,Mindful Study Habits,Wellbeing,4
+L384,CR01,Spreadsheet Basics,Data,3
+L384,CR02,SQL for Beginners,Data,4
+L384,CR06,Intro to Programming,Coding,3
+L384,CR07,Web Pages with HTML and CSS,Coding,5
+L384,CR08,JavaScript Essentials,Coding,5
+L384,CR11,Design Basics,Design,2
+L384,CR13,Typography,Design,4
+L384,CR19,Starting a Small Business,Business,3
+L384,CR22,Beginner German,Languages,3
+L384,CR26,Public Speaking,Communication,3
+L384,CR27,Interview Skills,Communication,4
+L384,CR30,Writing Emails That Work,Communication,4
+L384,CR37,Music Theory,Creative,2
+L385,CR02,SQL for Beginners,Data,3
+L385,CR12,Figma for Beginners,Design,2
+L385,CR21,Spoken English,Languages,4
+L385,CR22,Beginner German,Languages,3
+L385,CR26,Public Speaking,Communication,3
+L385,CR28,Storytelling,Communication,4
+L385,CR30,Writing Emails That Work,Communication,4
+L386,CR02,SQL for Beginners,Data,2
+L386,CR05,Python for Data,Data,4
+L386,CR08,JavaScript Essentials,Coding,5
+L386,CR09,Git and GitHub,Coding,3
+L386,CR13,Typography,Design,3
+L386,CR14,Photo Editing,Design,2
+L386,CR16,Personal Finance,Business,3
+L386,CR17,Business Writing,Business,4
+L386,CR18,Digital Marketing,Business,3
+L386,CR19,Starting a Small Business,Business,4
+L386,CR26,Public Speaking,Communication,3
+L386,CR27,Interview Skills,Communication,4
+L386,CR28,Storytelling,Communication,3
+L386,CR29,Negotiation Basics,Communication,4
+L386,CR30,Writing Emails That Work,Communication,4
+L386,CR32,Healthy Cooking,Wellbeing,2
+L386,CR37,Music Theory,Creative,1
+L386,CR38,Video Editing,Creative,4
+L387,CR01,Spreadsheet Basics,Data,2
+L387,CR02,SQL for Beginners,Data,3
+L387,CR03,Statistics Made Simple,Data,3
+L387,CR04,Data Visualisation,Data,4
+L387,CR05,Python for Data,Data,3
+L387,CR06,Intro to Programming,Coding,4
+L387,CR08,JavaScript Essentials,Coding,4
+L387,CR09,Git and GitHub,Coding,4
+L387,CR10,Build a Mobile App,Coding,5
+L387,CR12,Figma for Beginners,Design,4
+L387,CR14,Photo Editing,Design,3
+L387,CR15,Drawing for Beginners,Design,2
+L387,CR18,Digital Marketing,Business,1
+L387,CR19,Starting a Small Business,Business,2
+L387,CR21,Spoken English,Languages,1
+L387,CR36,Guitar for Beginners,Creative,3
+L387,CR40,Creative Writing,Creative,1
+L388,CR05,Python for Data,Data,4
+L388,CR11,Design Basics,Design,5
+L388,CR13,Typography,Design,5
+L388,CR14,Photo Editing,Design,4
+L388,CR21,Spoken English,Languages,3
+L388,CR23,Beginner Japanese,Languages,3
+L388,CR36,Guitar for Beginners,Creative,4
+L388,CR38,Video Editing,Creative,5
+L388,CR39,Photography Basics,Creative,4
+L389,CR01,Spreadsheet Basics,Data,3
+L389,CR10,Build a Mobile App,Coding,3
+L389,CR12,Figma for Beginners,Design,1
+L389,CR16,Personal Finance,Business,5
+L389,CR19,Starting a Small Business,Business,4
+L389,CR26,Public Speaking,Communication,3
+L389,CR27,Interview Skills,Communication,4
+L389,CR28,Storytelling,Communication,4
+L390,CR01,Spreadsheet Basics,Data,4
+L390,CR02,SQL for Beginners,Data,5
+L390,CR03,Statistics Made Simple,Data,5
+L390,CR04,Data Visualisation,Data,4
+L390,CR05,Python for Data,Data,5
+L390,CR06,Intro to Programming,Coding,2
+L390,CR08,JavaScript Essentials,Coding,4
+L390,CR09,Git and GitHub,Coding,3
+L390,CR10,Build a Mobile App,Coding,4
+L390,CR11,Design Basics,Design,4
+L390,CR12,Figma for Beginners,Design,2
+L390,CR17,Business Writing,Business,4
+L390,CR18,Digital Marketing,Business,3
+L391,CR16,Personal Finance,Business,3
+L391,CR17,Business Writing,Business,3
+L391,CR23,Beginner Japanese,Languages,2
+L391,CR30,Writing Emails That Work,Communication,4
+L391,CR32,Healthy Cooking,Wellbeing,5
+L391,CR33,Sleep Better,Wellbeing,3
+L391,CR34,Mindful Study Habits,Wellbeing,4
+L391,CR35,Running for Beginners,Wellbeing,3
+L391,CR37,Music Theory,Creative,4
+L391,CR38,Video Editing,Creative,5
+L391,CR40,Creative Writing,Creative,3
+L392,CR12,Figma for Beginners,Design,2
+L392,CR13,Typography,Design,4
+L392,CR30,Writing Emails That Work,Communication,3
+L392,CR36,Guitar for Beginners,Creative,4
+L392,CR38,Video Editing,Creative,4
+L392,CR39,Photography Basics,Creative,5
+L392,CR40,Creative Writing,Creative,3
+L393,CR08,JavaScript Essentials,Coding,3
+L393,CR11,Design Basics,Design,5
+L393,CR12,Figma for Beginners,Design,5
+L393,CR13,Typography,Design,4
+L393,CR14,Photo Editing,Design,4
+L393,CR22,Beginner German,Languages,2
+L393,CR26,Public Speaking,Communication,2
+L393,CR33,Sleep Better,Wellbeing,2
+L393,CR34,Mindful Study Habits,Wellbeing,4
+L393,CR35,Running for Beginners,Wellbeing,2
+L393,CR36,Guitar for Beginners,Creative,4
+L393,CR38,Video Editing,Creative,4
+L393,CR39,Photography Basics,Creative,5
+L393,CR40,Creative Writing,Creative,3
+L394,CR03,Statistics Made Simple,Data,5
+L394,CR04,Data Visualisation,Data,5
+L394,CR09,Git and GitHub,Coding,5
+L394,CR10,Build a Mobile App,Coding,5
+L394,CR12,Figma for Beginners,Design,3
+L394,CR30,Writing Emails That Work,Communication,4
+L394,CR32,Healthy Cooking,Wellbeing,4
+L395,CR01,Spreadsheet Basics,Data,3
+L395,CR02,SQL for Beginners,Data,4
+L395,CR03,Statistics Made Simple,Data,4
+L395,CR06,Intro to Programming,Coding,5
+L395,CR07,Web Pages with HTML and CSS,Coding,3
+L395,CR08,JavaScript Essentials,Coding,5
+L395,CR09,Git and GitHub,Coding,4
+L395,CR10,Build a Mobile App,Coding,5
+L395,CR12,Figma for Beginners,Design,3
+L395,CR13,Typography,Design,3
+L395,CR14,Photo Editing,Design,3
+L395,CR21,Spoken English,Languages,3
+L395,CR22,Beginner German,Languages,2
+L395,CR32,Healthy Cooking,Wellbeing,3
+L395,CR34,Mindful Study Habits,Wellbeing,4
+L395,CR35,Running for Beginners,Wellbeing,4
+L395,CR38,Video Editing,Creative,3
+L395,CR40,Creative Writing,Creative,1
+L396,CR05,Python for Data,Data,4
+L396,CR06,Intro to Programming,Coding,2
+L396,CR08,JavaScript Essentials,Coding,4
+L396,CR09,Git and GitHub,Coding,3
+L396,CR12,Figma for Beginners,Design,1
+L396,CR17,Business Writing,Business,5
+L396,CR18,Digital Marketing,Business,5
+L396,CR19,Starting a Small Business,Business,5
+L396,CR28,Storytelling,Communication,4
+L396,CR40,Creative Writing,Creative,2
+L397,CR03,Statistics Made Simple,Data,4
+L397,CR06,Intro to Programming,Coding,3
+L397,CR13,Typography,Design,4
+L397,CR16,Personal Finance,Business,5
+L397,CR26,Public Speaking,Communication,4
+L397,CR28,Storytelling,Communication,5
+L397,CR29,Negotiation Basics,Communication,5
+L397,CR30,Writing Emails That Work,Communication,5
+L397,CR32,Healthy Cooking,Wellbeing,3
+L397,CR35,Running for Beginners,Wellbeing,3
+L398,CR06,Intro to Programming,Coding,4
+L398,CR07,Web Pages with HTML and CSS,Coding,4
+L398,CR08,JavaScript Essentials,Coding,5
+L398,CR09,Git and GitHub,Coding,5
+L398,CR11,Design Basics,Design,4
+L398,CR14,Photo Editing,Design,4
+L398,CR17,Business Writing,Business,3
+L398,CR30,Writing Emails That Work,Communication,4
+L399,CR01,Spreadsheet Basics,Data,4
+L399,CR03,Statistics Made Simple,Data,5
+L399,CR05,Python for Data,Data,5
+L399,CR06,Intro to Programming,Coding,3
+L399,CR07,Web Pages with HTML and CSS,Coding,4
+L399,CR08,JavaScript Essentials,Coding,4
+L399,CR12,Figma for Beginners,Design,3
+L399,CR16,Personal Finance,Business,3
+L399,CR21,Spoken English,Languages,3
+L399,CR34,Mindful Study Habits,Wellbeing,3
+L399,CR36,Guitar for Beginners,Creative,3
+L399,CR37,Music Theory,Creative,2
+L400,CR01,Spreadsheet Basics,Data,2
+L400,CR06,Intro to Programming,Coding,2
+L400,CR10,Build a Mobile App,Coding,3
+L400,CR19,Starting a Small Business,Business,4
+L400,CR23,Beginner Japanese,Languages,4
+L400,CR29,Negotiation Basics,Communication,4
+L400,CR30,Writing Emails That Work,Communication,3
+L400,CR31,Yoga at Home,Wellbeing,5
+L400,CR32,Healthy Cooking,Wellbeing,5
+L400,CR33,Sleep Better,Wellbeing,5
+L400,CR35,Running for Beginners,Wellbeing,4
+L400,CR36,Guitar for Beginners,Creative,4
+L400,CR37,Music Theory,Creative,4
+L400,CR38,Video Editing,Creative,5
+L400,CR39,Photography Basics,Creative,4
+L400,CR40,Creative Writing,Creative,4
