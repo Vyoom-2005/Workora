@@ -1,0 +1,10 @@
+metric,value
+test_deliveries,400.0
+model_mae_minutes,5.171302070759101
+baseline_mae_minutes,8.5561875
+mae_reduction_percent,39.560673830966174
+r_squared,0.6340343758985669
+risk_group_n,94.0
+risk_group_mae_minutes,8.261805900954835
+other_group_n,306.0
+other_group_mae_minutes,4.221931613117274
